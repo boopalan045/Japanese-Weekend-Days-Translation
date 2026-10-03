@@ -2963,8 +2963,9 @@
       </div>
 
       <div class="inspector-search-row">
-        <input type="text" id="inspectorSearchInput" class="inspector-search-input" placeholder="漢字・単語を入力して分析..." onkeydown="if(event.key==='Enter') inspectWord(this.value)">
+        <input type="text" id="inspectorSearchInput" class="inspector-search-input" placeholder="漢字・単語・会話文をコピーまたは入力..." onkeydown="if(event.key==='Enter') inspectWord(this.value)" oninput="if(this.value.trim().length>=2) inspectWord(this.value)">
         <button class="btn-sound" onclick="inspectWord(document.getElementById('inspectorSearchInput').value)" style="flex-shrink:0;">分析</button>
+        <button class="btn-sound" onclick="pasteFromClipboardAndInspect()" style="flex-shrink:0; background:rgba(16,185,129,0.18); border-color:var(--emerald-core); color:var(--emerald-core);" title="クリップボードから貼付 (Paste from Clipboard)">📋 貼付</button>
       </div>
 
       <div class="inspector-body" id="inspectorBody">
@@ -9260,57 +9261,125 @@
       renderInspectorVocabList('all');
     }
 
-    function inspectWord(rawText, hintHira, hintEn) {
+    function inspectWord(rawText, hintHira, hintEn, options = {}) {
       if (!rawText) return;
-      const clean = rawText.replace(/[、。！？「」『』〜（）\(\)\s]/g, '').trim();
-      if (!clean) return;
+      const originalText = String(rawText).trim();
+      if (!originalText) return;
+
+      const isCopySource = options && options.source === 'copy';
+      const isPasteSource = options && options.source === 'paste';
 
       openInspector();
       const body = document.getElementById('inspectorBody');
       const searchBox = document.getElementById('inspectorSearchInput');
-      if (searchBox) searchBox.value = clean;
+      if (searchBox && searchBox !== document.activeElement) {
+        searchBox.value = originalText;
+      }
 
-      // Check exact match in CURATED_DICT
-      let data = CURATED_DICT[clean];
+      // Check language characteristics
+      const hasJapanese = /[\u4e00-\u9faf\u3040-\u309f\u30a0-\u30ff]/.test(originalText);
+      const isEnglishOnly = /^[a-zA-Z0-9\s.,!?'"()~—–:;/\\-]+$/.test(originalText);
+      const clean = originalText.replace(/[、。！？「」『』〜（）\(\)\s\r\n\t]/g, '').trim();
 
-      // Find in curriculum vocab across APP_DATABASE
+      // Master lookup collections
+      let data = CURATED_DICT[clean] || CURATED_DICT[originalText];
       let vocabMatch = null;
+      let dialogueMatch = null;
+      let dialogueMeta = null;
+      let extraDrillMatch = null;
+      let memoryMapMatch = null;
+
+      // 1. Search vocabulary across APP_DATABASE
       APP_DATABASE.forEach(d => {
         (d.vocab || []).forEach(v => {
-          if (v.jp === clean) {
-            vocabMatch = { ...v, date: d.date, day: d.day };
-          } else if (!vocabMatch && (v.hiragana === clean || clean.includes(v.jp) || v.jp.includes(clean))) {
-            vocabMatch = { ...v, date: d.date, day: d.day };
+          if (!vocabMatch) {
+            if (v.jp === clean || v.jp === originalText || v.hiragana === clean) {
+              vocabMatch = { ...v, date: d.date, day: d.day };
+            } else if (clean.length >= 2 && (v.jp.includes(clean) || clean.includes(v.jp))) {
+              vocabMatch = { ...v, date: d.date, day: d.day };
+            } else if (isEnglishOnly && v.en && v.en.toLowerCase().includes(originalText.toLowerCase())) {
+              vocabMatch = { ...v, date: d.date, day: d.day };
+            }
           }
         });
       });
 
-      // Find in dialogue anchors or memory map anchors
-      let anchorMatch = null;
+      // 2. Search dialogue lines across APP_DATABASE (Full sentence matches)
       APP_DATABASE.forEach(d => {
         (d.dialogue || []).forEach(dlg => {
-          if (dlg.golden_anchor && (dlg.golden_anchor.jp === clean || clean.includes(dlg.golden_anchor.jp) || dlg.golden_anchor.jp.includes(clean))) {
-            if (!anchorMatch) anchorMatch = dlg.golden_anchor;
-          }
-        });
-        if (d.memory_map) {
-          (d.memory_map.decision_flow || []).forEach(st => {
-            if (st.jp && (st.jp === clean || clean.includes(st.jp) || st.jp.includes(clean))) {
-              if (!anchorMatch) anchorMatch = st;
+          (dlg.lines || []).forEach(line => {
+            if (!dialogueMatch) {
+              const lineJpClean = (line.jp || '').replace(/[、。！？「」『』〜（）\(\)\s]/g, '');
+              if (line.jp === originalText || (clean.length >= 3 && (lineJpClean === clean || lineJpClean.includes(clean) || clean.includes(lineJpClean)))) {
+                dialogueMatch = line;
+                dialogueMeta = { day: d.day, date: d.date, title: dlg.title, setup: dlg.setup, anchor: dlg.golden_anchor };
+              } else if (isEnglishOnly && line.en && (line.en.toLowerCase().includes(originalText.toLowerCase()) || originalText.toLowerCase().includes(line.en.toLowerCase()))) {
+                dialogueMatch = line;
+                dialogueMeta = { day: d.day, date: d.date, title: dlg.title, setup: dlg.setup, anchor: dlg.golden_anchor };
+              }
             }
           });
-          (d.memory_map.golden_anchors || []).forEach(anc => {
-            if (anc.jp && (anc.jp === clean || clean.includes(anc.jp) || anc.jp.includes(clean))) {
-              if (!anchorMatch) anchorMatch = anc;
+
+          if (!dialogueMatch && dlg.golden_anchor) {
+            const ancJpClean = (dlg.golden_anchor.jp || '').replace(/[、。！？「」『』〜（）\(\)\s]/g, '');
+            if (ancJpClean && (ancJpClean === clean || clean.includes(ancJpClean) || ancJpClean.includes(clean))) {
+              dialogueMatch = {
+                jp: dlg.golden_anchor.jp,
+                hiragana: dlg.golden_anchor.hira || dlg.golden_anchor.hiragana,
+                en: dlg.golden_anchor.en
+              };
+              dialogueMeta = { day: d.day, date: d.date, title: dlg.title, setup: dlg.setup, anchor: dlg.golden_anchor };
+            }
+          }
+        });
+
+        // Search Extra Drills
+        (d.extra_drills || []).forEach(drill => {
+          if (!extraDrillMatch && drill.jp) {
+            const drillClean = drill.jp.replace(/[、。！？「」『』〜（）\(\)\s]/g, '');
+            if (drill.jp === originalText || (clean.length >= 3 && (drillClean === clean || drillClean.includes(clean) || clean.includes(drillClean)))) {
+              extraDrillMatch = { ...drill, day: d.day, date: d.date };
+            } else if (isEnglishOnly && drill.en && drill.en.toLowerCase().includes(originalText.toLowerCase())) {
+              extraDrillMatch = { ...drill, day: d.day, date: d.date };
+            }
+          }
+        });
+
+        // Search Memory Map Flow
+        if (d.memory_map) {
+          (d.memory_map.flow || []).forEach(st => {
+            if (!memoryMapMatch && st.jp) {
+              const stClean = st.jp.replace(/[、。！？「」『』〜（）\(\)\s]/g, '');
+              if (st.jp === originalText || (clean.length >= 3 && (stClean === clean || stClean.includes(clean) || clean.includes(stClean)))) {
+                memoryMapMatch = { ...st, day: d.day, date: d.date, title: "Memory Map Decision Flow" };
+              }
             }
           });
         }
       });
 
-      // Extract kanji characters
-      const kanjiChars = (clean.match(/[\u4e00-\u9faf]/g) || []);
+      // 3. Extract all constituent vocabulary words present in the sentence
+      const detectedVocabs = [];
+      const seenVocabs = new Set();
       
-      // Determine JLPT level rank
+      APP_DATABASE.forEach(d => {
+        (d.vocab || []).forEach(v => {
+          if (v.jp && v.jp.length >= 2 && originalText.includes(v.jp) && !seenVocabs.has(v.jp)) {
+            seenVocabs.add(v.jp);
+            detectedVocabs.push(v);
+          }
+        });
+      });
+      Object.keys(CURATED_DICT).forEach(k => {
+        if (k.length >= 2 && originalText.includes(k) && !seenVocabs.has(k)) {
+          seenVocabs.add(k);
+          const c = CURATED_DICT[k];
+          detectedVocabs.push({ jp: c.word, hiragana: c.hiragana, en: c.nuance_en, jlpt: c.jlpt });
+        }
+      });
+
+      // 4. Extract individual Kanji characters
+      const kanjiChars = Array.from(new Set(originalText.match(/[\u4e00-\u9faf]/g) || []));
       const ranks = { "N1": 5, "N2": 4, "N3": 3, "N4": 2, "N5": 1 };
       const rankNames = ["", "N5", "N4", "N3", "N2", "N1"];
       let maxRank = 2; // Default N4
@@ -9328,58 +9397,133 @@
         };
       });
 
-      // Priority of JLPT level resolution: data.jlpt -> vocabMatch.jlpt -> kanji breakdown -> default
+      // 5. Detect 7 Universal Speaking Formulas
+      const detectedFormulas = [];
+      if (/ておき|ておく|ておいた|ておきました/.test(originalText)) {
+        detectedFormulas.push({
+          title: "公式 1：【事前準備・自発的貢献】「〜ておきました」",
+          en: "Advance Initiative (te okimashita) - Completed beforehand for future readiness",
+          usage: "上司や同僚に「言われる前に自発的に準備した」プロ意識を伝える最頻出表現。"
+        });
+      }
+      if (/恐れ入ります|いただけないでしょうか|いただけませんでしょうか|いただけますでしょうか|いただけますか/.test(originalText)) {
+        detectedFormulas.push({
+          title: "公式 2：【最上級の依頼】「お忙しいところ恐れ入りますが、〜ていただけないでしょうか」",
+          en: "Cushion Request - Ultra-polite request softening the burden on the listener",
+          usage: "目上の人や顧客に依頼・相談・再調整をお願いする時の最高峰敬語。"
+        });
+      }
+      if (/ところなん|ところです|なもので|都合がございまして/.test(originalText)) {
+        detectedFormulas.push({
+          title: "公式 3：【角を立てない断り・言い訳】「今〜ところなんです / 実は〜なもので」",
+          en: "Diplomatic Refusal - Softens refusal using objective situation rather than direct rejection",
+          usage: "外出直前、先約、予算都合などで角を立てずに代替案を提示する構文。"
+        });
+      }
+      if (/させていただけ|させていただき|させてほしい/.test(originalText)) {
+        detectedFormulas.push({
+          title: "公式 4：【自己動作の許可申請】「〜させていただけますでしょうか」",
+          en: "Seeking Permission (Causative + Itadaku) - Asking for permission for one's own action",
+          usage: "早退、社用車利用、発言など自分の都合を通す際の謙譲表現。"
+        });
+      }
+      if (/お取り次ぎ|取り次ぎ|申し伝えます|伝言|不在/.test(originalText)) {
+        detectedFormulas.push({
+          title: "公式 5：【社外取次ぎ・不在伝言】「〜様にお取り次ぎいただけますでしょうか」",
+          en: "Professional Reception & Message Relay - Front desk and phone transfer protocol",
+          usage: "訪問先の受付や不在時の折り返し電話復唱で必須となる標準ビジネス構文。"
+        });
+      }
+      if (/お詫び申し上げ|ご迷惑をおかけ|大変失礼|申し訳ございません/.test(originalText)) {
+        detectedFormulas.push({
+          title: "公式 6：【トラブル・苦情の初動鎮火】「大変ご迷惑をおかけし、深くお詫び申し上げます」",
+          en: "Crisis Mitigation & Sincere Apology - Immediate resolution protocol",
+          usage: "システム障害や納品ミスへの真摯な謝罪と緊急一次対応の提示。"
+        });
+      }
+      if (/頂戴いたします|と申します|よろしくお願い申し上げます/.test(originalText)) {
+        detectedFormulas.push({
+          title: "公式 7：【名刺交換・初対面挨拶】「〜の [名前] と申します。頂戴いたします」",
+          en: "Business Card Exchange & Self-Introduction - Professional first impressions",
+          usage: "両手で名刺を受け取り「頂戴いたします」、名前の読み方確認と挨拶の定型。"
+        });
+      }
+
+      // Determine Master JLPT level rank
       const determinedJlpt = data ? data.jlpt : (vocabMatch && vocabMatch.jlpt ? vocabMatch.jlpt : (kanjiChars.length > 0 ? rankNames[maxRank] : "N3"));
       const jlptClass = determinedJlpt.toLowerCase();
 
-      const displayHira = data ? data.hiragana : (hintHira || (vocabMatch ? vocabMatch.hiragana : (anchorMatch ? (anchorMatch.hiragana || anchorMatch.hira) : clean)));
-      
-      // English resolution: Visible & clear
+      // Determine display hiragana
+      let displayHira = '';
+      if (dialogueMatch) {
+        displayHira = dialogueMatch.hiragana || dialogueMatch.hira || '';
+      } else if (extraDrillMatch) {
+        displayHira = extraDrillMatch.hiragana || extraDrillMatch.hira || '';
+      } else if (memoryMapMatch) {
+        displayHira = memoryMapMatch.hira || memoryMapMatch.hiragana || '';
+      } else if (vocabMatch) {
+        displayHira = vocabMatch.hiragana;
+      } else if (data) {
+        displayHira = data.hiragana;
+      } else if (hintHira) {
+        displayHira = hintHira;
+      } else {
+        displayHira = clean;
+      }
+
+      // Determine Primary English Translation (ALWAYS PROMINENT ON RIGHT SIDE)
       let primaryEnglish = '';
-      if (vocabMatch && vocabMatch.en) {
+      let translationSourceType = 'AI Analysis';
+
+      if (dialogueMatch && dialogueMatch.en) {
+        primaryEnglish = dialogueMatch.en;
+        translationSourceType = `Dialogue Line Translation (${dialogueMeta ? dialogueMeta.day : 'Curriculum'})`;
+      } else if (extraDrillMatch && extraDrillMatch.en) {
+        primaryEnglish = extraDrillMatch.en;
+        translationSourceType = `Business Drill Translation (${extraDrillMatch.day})`;
+      } else if (memoryMapMatch && memoryMapMatch.en) {
+        primaryEnglish = memoryMapMatch.en;
+        translationSourceType = `Memory Map Decision Flow (${memoryMapMatch.day})`;
+      } else if (vocabMatch && vocabMatch.en) {
         primaryEnglish = vocabMatch.en;
-      } else if (anchorMatch && anchorMatch.en) {
-        primaryEnglish = anchorMatch.en;
+        translationSourceType = `Curriculum Vocabulary (${vocabMatch.day})`;
       } else if (data && data.nuance_en) {
         primaryEnglish = data.nuance_en;
+        translationSourceType = 'Executive Corporate Dictionary';
       } else if (hintEn) {
         primaryEnglish = hintEn;
+        translationSourceType = 'Direct Context';
       } else if (charBreakdown.length === 1) {
         primaryEnglish = charBreakdown[0].meaning;
-      } else if (charBreakdown.length > 1) {
+        translationSourceType = 'Single Kanji Meaning';
+      } else if (charBreakdown.length > 1 && clean.length <= 4) {
         primaryEnglish = charBreakdown.map(c => c.meaning).join(' / ');
+        translationSourceType = 'Compound Kanji Literal Meaning';
+      } else if (detectedVocabs.length > 0) {
+        primaryEnglish = detectedVocabs.map(v => `${v.jp}: ${v.en}`).join(' • ');
+        translationSourceType = 'Constituent Vocabulary Synthesis';
+      } else if (isEnglishOnly) {
+        primaryEnglish = originalText;
+        translationSourceType = 'English Query';
       } else {
-        primaryEnglish = `Key business expression involving「${clean}」`;
+        primaryEnglish = `Key executive business expression involving「${clean}」`;
+        translationSourceType = 'Synthesized Expression';
       }
 
-      let kanjiCompoundSummary = '';
-      if (charBreakdown.length > 1) {
-        kanjiCompoundSummary = charBreakdown.map(c => `
-          <span style="display:inline-block; margin-right:10px; margin-bottom:4px;">
-            <strong style="color:#ffffff; font-family:var(--font-jp); font-size:0.95rem;">${c.char}</strong>
-            <span class="jlpt-badge ${c.jlpt.toLowerCase()}" style="font-size:0.60rem; padding:1px 5px; margin:0 3px;">${c.jlpt}</span>
-            <span style="color:var(--emerald-core); font-weight:600;">${c.meaning}</span>
-          </span>
-        `).join('');
+      // Compose Badge Status
+      let sourceBadge = '';
+      if (isCopySource) {
+        sourceBadge = `<span style="background:var(--emerald-core); color:#000000; font-weight:800; font-size:0.68rem; padding:3px 8px; border-radius:6px; display:inline-flex; align-items:center; gap:4px; box-shadow:0 0 12px rgba(16,185,129,0.5);">📋 COPIED & TRANSLATED</span>`;
+      } else if (isPasteSource) {
+        sourceBadge = `<span style="background:var(--cyan-core); color:#000000; font-weight:800; font-size:0.68rem; padding:3px 8px; border-radius:6px; display:inline-flex; align-items:center; gap:4px;">📋 PASTED & TRANSLATED</span>`;
+      } else {
+        sourceBadge = `<span style="background:rgba(255,255,255,0.12); color:var(--text-sub); font-size:0.68rem; padding:3px 8px; border-radius:6px;">🔍 INSPECTED</span>`;
       }
 
-      const nuanceJp = data ? data.nuance : (vocabMatch ? `「${clean}」(${vocabMatch.day})は本教材の重要語彙です。ビジネス実務および会話で頻繁に使われます。` : `「${clean}」は日本のビジネス現場や会話で頻出する重要な語彙・表現です。`);
-      const nuanceEn = data ? data.nuance_en : (hintEn || (vocabMatch ? vocabMatch.en : (anchorMatch ? anchorMatch.en : `Key business vocabulary term involving ${clean}`)));
+      // Compose Audio button target text
+      const audioSpeakTarget = (dialogueMatch ? dialogueMatch.jp : (vocabMatch ? vocabMatch.jp : originalText)).replace(/'/g, "\\'");
 
-      // Generate AI Examples
-      let aiExamples = (data && data.ai_examples) ? data.ai_examples : [
-        {
-          jp: `こちらの件につきまして、${clean}の上で至急ご対応させていただきます。`,
-          hiragana: `こちらのけんにつきまして、${displayHira}のうえでしきゅうごたいおうさせていただきます。`,
-          en: `Regarding this matter, we will urgently respond upon confirming ${clean}.`
-        },
-        {
-          jp: `恐れ入りますが、${clean}について詳しい状況をご教示いただけますでしょうか。`,
-          hiragana: `おそれいりますが、${displayHira}についてくわしいじょうきょうをごきょうじいただけますでしょうか。`,
-          en: `Excuse me, but could you please provide us with more details regarding ${clean}?`
-        }
-      ];
-
+      // Compose Kanji Table
       let breakdownBlock = '';
       if (charBreakdown.length > 0) {
         const breakdownRows = charBreakdown.map(c => `
@@ -9393,9 +9537,10 @@
         `).join('');
 
         breakdownBlock = `
-          <div style="margin-top:10px;">
-            <div style="font-size:0.76rem; font-weight:700; color:var(--text-dim); text-transform:uppercase; letter-spacing:0.05em; margin-bottom:6px;">
-              漢字の構成とレベル分析 (Kanji Breakdown)
+          <div style="margin-top:12px;">
+            <div style="font-size:0.76rem; font-weight:700; color:var(--text-dim); text-transform:uppercase; letter-spacing:0.05em; margin-bottom:6px; display:flex; justify-content:space-between; align-items:center;">
+              <span>🈁 漢字の構成とレベル分析 (Kanji Breakdown)</span>
+              <span style="font-size:0.70rem; color:var(--text-dim);">${charBreakdown.length} Kanji</span>
             </div>
             <table class="inspector-breakdown-table">
               <thead>
@@ -9413,84 +9558,121 @@
             </table>
           </div>
         `;
-      } else {
-        breakdownBlock = `
-          <div style="margin-top:10px; background:rgba(255,255,255,0.03); border:1px solid var(--card-border); border-radius:var(--radius-md); padding:10px 12px;">
-            <div style="font-size:0.75rem; color:var(--cyan-core); font-weight:700; text-transform:uppercase; letter-spacing:0.04em;">
-              語彙分類 (Word Classification)
+      }
+
+      // Compose Constituent Vocabs Block
+      let detectedVocabsBlock = '';
+      if (detectedVocabs.length > 0 && originalText.length >= 3) {
+        detectedVocabsBlock = `
+          <div style="margin-top:12px; background:rgba(0,0,0,0.25); border:1px solid var(--card-border); border-radius:var(--radius-md); padding:12px;">
+            <div style="font-size:0.76rem; font-weight:700; color:var(--cyan-core); text-transform:uppercase; letter-spacing:0.05em; margin-bottom:8px; display:flex; align-items:center; gap:6px;">
+              <span>📚</span> センテンス内の重要語彙 (${detectedVocabs.length} Words)
             </div>
-            <div style="font-size:0.86rem; color:var(--text-hero); font-weight:600; margin-top:3px;">
-              ${clean.includes('お') || clean.includes('ご') || clean.endsWith('ます') || clean.endsWith('る') ? '敬語・ビジネス動詞 / 定型表現 (Keigo / Standard Business Phrase)' : 'かな表記語彙 / 慣用表現 (Kana Vocabulary / Phrase)'}
-            </div>
-            <div style="font-size:0.76rem; color:var(--text-dim); margin-top:2px;">
-              漢字表記を伴わず、ひらがな・カタカナで広く使われる重要ビジネス語彙です。
+            <div style="display:flex; flex-direction:column; gap:6px;">
+              ${detectedVocabs.map(v => `
+                <div style="display:flex; justify-content:space-between; align-items:center; background:rgba(255,255,255,0.03); border:1px solid rgba(255,255,255,0.07); padding:6px 10px; border-radius:6px; cursor:pointer;" onclick="inspectWord('${(v.jp||'').replace(/'/g, "\\'")}', '${(v.hiragana||'').replace(/'/g, "\\'")}', '${(v.en||'').replace(/'/g, "\\'")}')" title="Click to inspect this word">
+                  <div style="display:flex; align-items:center; gap:8px;">
+                    <span class="jlpt-badge ${(v.jlpt||'N3').toLowerCase()}" style="font-size:0.62rem; padding:1px 5px;">${v.jlpt||'N3'}</span>
+                    <strong style="color:#ffffff; font-family:var(--font-jp); font-size:0.92rem;">${v.jp}</strong>
+                    <span style="font-size:0.75rem; color:var(--text-dim);">(${v.hiragana})</span>
+                  </div>
+                  <div style="font-size:0.80rem; color:var(--emerald-core); font-weight:600; text-align:right;">
+                    ${v.en}
+                  </div>
+                </div>
+              `).join('')}
             </div>
           </div>
         `;
       }
 
+      // Compose Formulas Block
+      let formulasBlock = '';
+      if (detectedFormulas.length > 0) {
+        formulasBlock = `
+          <div style="margin-top:12px; background:rgba(234,179,8,0.08); border-left:3px solid #eab308; border-radius:0 8px 8px 0; padding:10px 12px;">
+            <div style="font-size:0.72rem; font-weight:800; color:#eab308; text-transform:uppercase; letter-spacing:0.06em; margin-bottom:4px;">
+              ⚡ 検出された7大スピーキング公式 (Speaking Formula)
+            </div>
+            ${detectedFormulas.map(f => `
+              <div style="margin-bottom:6px;">
+                <div style="font-size:0.86rem; font-weight:700; color:#ffffff;">${f.title}</div>
+                <div style="font-size:0.78rem; color:#fde047; margin-top:2px;">${f.en}</div>
+                <div style="font-size:0.75rem; color:var(--text-sub); margin-top:2px;">${f.usage}</div>
+              </div>
+            `).join('')}
+          </div>
+        `;
+      }
+
+      // Context Curriculum Block
+      let contextCurriculumBlock = '';
+      if (dialogueMeta) {
+        contextCurriculumBlock = `
+          <div style="font-size:0.78rem; color:var(--text-dim); background:rgba(0,0,0,0.3); border:1px solid rgba(255,255,255,0.07); padding:8px 12px; border-radius:8px; margin-top:10px; display:flex; justify-content:space-between; align-items:center;">
+            <div>
+              <span style="color:var(--text-hero); font-weight:700;">📅 出典:</span> ${dialogueMeta.day} (${dialogueMeta.date}) ➔ <strong>${dialogueMeta.title}</strong>
+              ${dialogueMatch && dialogueMatch.speaker ? `<div><span style="color:var(--cyan-core); font-weight:600;">🗣️ 話者:</span> ${dialogueMatch.speaker}</div>` : ''}
+            </div>
+          </div>
+        `;
+      }
+
+      // AI Examples
+      const aiExamples = (data && data.ai_examples) ? data.ai_examples : [
+        {
+          jp: `こちらの件につきまして、${clean}の上で至急ご対応させていただきます。`,
+          hiragana: `こちらのけんにつきまして、${displayHira}のうえでしきゅうごたいおうさせていただきます。`,
+          en: `Regarding this matter, we will urgently respond upon confirming ${clean}.`
+        },
+        {
+          jp: `恐れ入りますが、${clean}について詳しい状況をご教示いただけますでしょうか。`,
+          hiragana: `おそれいりますが、${displayHira}についてくわしいじょうきょうをごきょうじいただけますでしょうか。`,
+          en: `Excuse me, but could you please provide us with more details regarding ${clean}?`
+        }
+      ];
+
+      // Final HTML injection
       body.innerHTML = `
         <div class="inspector-kanji-card">
           <div class="inspector-top-row">
-            <span class="jlpt-badge ${jlptClass}">JLPT ${determinedJlpt}</span>
-            <button class="btn-sound" onclick="speakJP('${clean.replace(/'/g, "\'")}')" title="音声再生">
+            <div style="display:flex; align-items:center; gap:6px;">
+              <span class="jlpt-badge ${jlptClass}">JLPT ${determinedJlpt}</span>
+              ${sourceBadge}
+            </div>
+            <button class="btn-sound" onclick="speakJP('${audioSpeakTarget}')" title="音声再生">
               🔊 聴く (Listen)
             </button>
           </div>
           
-          <div class="inspector-main-kanji">${clean}</div>
-          <div class="inspector-hira">${displayHira}</div>
+          <div class="inspector-main-kanji" style="font-size:${originalText.length > 20 ? '1.25rem' : (originalText.length > 10 ? '1.5rem' : '2.0rem')}; line-height:1.35; word-break:break-all;">
+            ${originalText}
+          </div>
+          ${displayHira ? `<div class="inspector-hira" style="font-size:0.95rem; word-break:break-all;">${displayHira}</div>` : ''}
 
-          <!-- ENGLISH TRANSLATION & MEANING - ALWAYS VISIBLE ON RIGHT SIDE -->
-          <div class="inspector-english-banner" style="margin-top:12px; background:linear-gradient(135deg, rgba(16,185,129,0.15), rgba(14,165,233,0.12)); border:1.5px solid rgba(16,185,129,0.45); border-radius:10px; padding:12px 14px; text-align:left;">
-            <div style="display:flex; align-items:center; justify-content:space-between; margin-bottom:5px;">
-              <span style="font-size:0.72rem; font-weight:800; color:var(--emerald-core); text-transform:uppercase; letter-spacing:0.06em; display:flex; align-items:center; gap:5px;">
-                <span>🇬🇧</span> English Meaning & Definition
+          <!-- ALWAYS PROMINENT RIGHT-SIDE ENGLISH TRANSLATION BANNER -->
+          <div class="inspector-english-banner" style="margin-top:12px; background:linear-gradient(135deg, rgba(16,185,129,0.18), rgba(14,165,233,0.15)); border:2px solid rgba(16,185,129,0.55); border-radius:10px; padding:14px; text-align:left; box-shadow:0 4px 20px rgba(0,0,0,0.35);">
+            <div style="display:flex; align-items:center; justify-content:space-between; margin-bottom:6px;">
+              <span style="font-size:0.74rem; font-weight:800; color:var(--emerald-core); text-transform:uppercase; letter-spacing:0.06em; display:flex; align-items:center; gap:5px;">
+                <span>🇬🇧</span> English Translation & Meaning
               </span>
-              <span style="font-size:0.65rem; font-weight:700; background:rgba(16,185,129,0.22); color:var(--emerald-core); padding:2px 7px; border-radius:10px;">
-                VISIBLE
+              <span style="font-size:0.65rem; font-weight:700; background:rgba(16,185,129,0.25); color:var(--emerald-core); padding:2px 7px; border-radius:6px;">
+                ${translationSourceType}
               </span>
             </div>
-            <div style="font-size:1.05rem; font-weight:700; color:#ffffff; line-height:1.4; font-family:var(--font-display);">
+            <div style="font-size:1.10rem; font-weight:700; color:#ffffff; line-height:1.45; font-family:var(--font-display);">
               ${primaryEnglish}
             </div>
-            ${kanjiCompoundSummary ? `
-              <div style="font-size:0.76rem; color:var(--text-sub); margin-top:8px; padding-top:8px; border-top:1px dashed rgba(255,255,255,0.12); line-height:1.5;">
-                <div style="font-size:0.68rem; color:var(--text-dim); text-transform:uppercase; margin-bottom:3px; letter-spacing:0.04em;">Kanji Breakdown Summary:</div>
-                ${kanjiCompoundSummary}
-              </div>
-            ` : ''}
           </div>
 
-          ${vocabMatch ? `
-            <div style="font-size:0.78rem; color:var(--text-dim); background:rgba(0,0,0,0.25); padding:6px 10px; border-radius:6px; margin-top:8px;">
-              📅 本教材出現: <strong>${vocabMatch.day} (${vocabMatch.date})</strong>
-            </div>
-          ` : ''}
-
+          ${contextCurriculumBlock}
+          ${formulasBlock}
+          ${detectedVocabsBlock}
           ${breakdownBlock}
         </div>
 
-        <!-- Business Etiquette Nuance -->
-        <div style="background:var(--card-bg); border:1px solid var(--card-border); border-radius:var(--radius-md); padding:14px;">
-          <div style="display:flex; align-items:center; gap:8px; font-size:0.86rem; font-weight:700; color:var(--cyan-core); margin-bottom:6px;">
-            <span>💼</span> ビジネス実務マナー・使われ方
-          </div>
-          <div style="font-size:0.86rem; color:var(--text-hero); line-height:1.5; font-family:var(--font-jp);">
-            ${nuanceJp}
-          </div>
-          <div style="margin-top:10px; background:rgba(14,165,233,0.08); border-left:3px solid var(--cyan-core); border-radius:0 8px 8px 0; padding:10px 12px;">
-            <div style="font-size:0.70rem; font-weight:700; color:var(--cyan-core); text-transform:uppercase; letter-spacing:0.06em; margin-bottom:3px;">
-              🇬🇧 English Context & Practical Usage
-            </div>
-            <div style="font-size:0.86rem; color:var(--text-sub); line-height:1.45;">
-              ${nuanceEn}
-            </div>
-          </div>
-        </div>
-
         <!-- AI Real-World Corporate Example Sentences -->
-        <div class="ai-examples-section">
+        <div class="ai-examples-section" style="margin-top:14px;">
           <div style="display:flex; align-items:center; justify-content:space-between;">
             <div style="font-family:var(--font-display); font-size:0.88rem; font-weight:700; color:var(--text-hero); display:flex; align-items:center; gap:6px;">
               <span>🤖</span> AI 実務ビジネス例文 (Corporate Examples)
@@ -9502,7 +9684,7 @@
             <div class="ai-example-card">
               <div class="ai-card-top">
                 <span class="keycard-tag" style="background:var(--indigo-core); font-size:0.64rem;">例文 0${exIdx + 1}</span>
-                <button class="btn-sound" onclick="speakJP('${ex.jp.replace(/'/g, "\'")}')" title="音声を聴く">🔊 聴く</button>
+                <button class="btn-sound" onclick="speakJP('${ex.jp.replace(/'/g, "\\'")}')" title="音声を聴く">🔊 聴く</button>
               </div>
               <div class="ai-sentence-jp">${ex.jp}</div>
               <div class="ai-sentence-hira">${ex.hiragana}</div>
@@ -9515,7 +9697,7 @@
         </div>
 
         <!-- 全226語彙 クイック探検 -->
-        <div style="text-align:left; background:rgba(0,0,0,0.22); border:1px solid var(--card-border); border-radius:var(--radius-md); padding:12px; margin-top:4px;">
+        <div style="text-align:left; background:rgba(0,0,0,0.22); border:1px solid var(--card-border); border-radius:var(--radius-md); padding:12px; margin-top:12px;">
           <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px; flex-wrap:wrap; gap:6px;">
             <div style="font-size:0.78rem; font-weight:700; color:var(--text-hero); display:flex; align-items:center; gap:5px;">
               <span>📚</span> 全226語彙 クイック探検
@@ -9534,6 +9716,53 @@
       renderInspectorVocabList('all');
     }
 
+    // 📋 Dedicated Clipboard Paste & Inspect Function
+    window.pasteFromClipboardAndInspect = async function() {
+      try {
+        if (navigator.clipboard && navigator.clipboard.readText) {
+          const clipText = await navigator.clipboard.readText();
+          if (clipText && clipText.trim()) {
+            inspectWord(clipText.trim(), null, null, { source: 'paste' });
+            return;
+          }
+        }
+      } catch (err) {
+        console.warn('Clipboard read error:', err);
+      }
+      const manual = prompt('翻訳したい日本語または英文を貼り付けてください (Paste text to translate):');
+      if (manual && manual.trim()) {
+        inspectWord(manual.trim(), null, null, { source: 'paste' });
+      }
+    };
+
+    // 📋 Global Copy Event Listener: Whatever is copied inside the page is instantly translated on the right side!
+    document.addEventListener('copy', (e) => {
+      try {
+        const selection = window.getSelection();
+        const copiedText = selection ? selection.toString().trim() : '';
+        if (copiedText) {
+          setTimeout(() => {
+            inspectWord(copiedText, null, null, { source: 'copy' });
+          }, 15);
+        }
+      } catch (err) {
+        console.warn('Copy event inspection error:', err);
+      }
+    });
+
+    // 📋 Global Shortcut Listener (Cmd+C / Ctrl+C)
+    document.addEventListener('keydown', (e) => {
+      if ((e.metaKey || e.ctrlKey) && (e.key === 'c' || e.key === 'C')) {
+        setTimeout(() => {
+          const selection = window.getSelection();
+          const copiedText = selection ? selection.toString().trim() : '';
+          if (copiedText) {
+            inspectWord(copiedText, null, null, { source: 'copy' });
+          }
+        }, 30);
+      }
+    });
+
     // Global text selection listener for Kanji and Vocab
     let lastInspectedSelection = '';
     
@@ -9549,11 +9778,11 @@
         return;
       }
       
-      // Check if selection contains Kanji or Japanese characters (1 to 40 characters)
-      if (/[\u4e00-\u9faf\u3040-\u309f\u30a0-\u30ff]/.test(sel) && sel.length >= 1 && sel.length <= 40) {
+      // Check if selection contains Kanji or Japanese characters (1 to 120 characters)
+      if (/[\u4e00-\u9faf\u3040-\u309f\u30a0-\u30ff]/.test(sel) && sel.length >= 1 && sel.length <= 120) {
         if (sel !== lastInspectedSelection) {
           lastInspectedSelection = sel;
-          inspectWord(sel);
+          inspectWord(sel, null, null, { source: 'select' });
         }
       }
     }
