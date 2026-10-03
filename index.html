@@ -4115,15 +4115,39 @@
     let completedDays = JSON.parse(localStorage.getItem('completedDays') || '[]');
 
     // Audio TTS Synthesis
-    function speakJP(text) {
+    function speakJP(text, onFinish) {
       if (!('speechSynthesis' in window)) {
         showToast('Speech audio not supported on this browser.');
+        if (onFinish) onFinish();
         return;
       }
-      window.speechSynthesis.cancel();
-      const utterance = new SpeechSynthesisUtterance(text);
+      try {
+        window.speechSynthesis.cancel();
+        window.speechSynthesis.resume(); // Fix Chrome TTS background sleep/freeze bug
+      } catch (e) {}
+
+      const utterance = new SpeechSynthesisUtterance(text || '');
       utterance.lang = 'ja-JP';
-      utterance.rate = 0.9;
+      utterance.rate = 0.92;
+
+      let called = false;
+      function done() {
+        if (!called) {
+          called = true;
+          if (onFinish) onFinish();
+        }
+      }
+
+      utterance.onend = done;
+      utterance.onerror = (e) => {
+        console.warn('Speech synthesis error:', e);
+        done();
+      };
+
+      // Watchdog timeout to prevent voice loop freeze
+      const safetyTimeout = Math.max(3000, (text || '').length * 250);
+      setTimeout(done, safetyTimeout);
+
       window.speechSynthesis.speak(utterance);
     }
 
@@ -10851,12 +10875,50 @@
     }
 
     // ─── COMPLETE AI EVALUATION ENGINE (Neural Keigo + Optional Gemini API) ───
+    function calculateSimilarity(str1, str2) {
+      if (!str1 || !str2) return 0;
+      if (str1 === str2) return 1.0;
+      const len1 = str1.length;
+      const len2 = str2.length;
+      if (len1 < 2 || len2 < 2) return str1 === str2 ? 1.0 : 0.0;
+      const bigrams1 = new Map();
+      for (let i = 0; i < len1 - 1; i++) {
+        const bigram = str1.substr(i, 2);
+        bigrams1.set(bigram, (bigrams1.get(bigram) || 0) + 1);
+      }
+      let intersection = 0;
+      for (let i = 0; i < len2 - 1; i++) {
+        const bigram = str2.substr(i, 2);
+        const count = bigrams1.get(bigram) || 0;
+        if (count > 0) {
+          bigrams1.set(bigram, count - 1);
+          intersection++;
+        }
+      }
+      return (2.0 * intersection) / (len1 + len2 - 2);
+    }
+
     async function evaluateWithAI(userText, targetJp, targetHira, keywords, missionEn, partnerContext) {
       const cleanUser = (userText || '').replace(/[、。！？「」『』〜\s]/g, '').toLowerCase();
-      const cleanTarget = (targetJp || '').replace(/[、。！？「」『』〜\s]/g, '').toLowerCase();
-      const cleanHira = (targetHira || '').replace(/[、。！？「」『』〜\s]/g, '').toLowerCase();
 
-      // 1. Check if user configured a Google Gemini API Key
+      // Guard: Empty or extremely short input
+      if (!cleanUser || cleanUser.length < 3) {
+        return {
+          engine: 'Built-in Neural Keigo AI',
+          passed: false,
+          score: 15,
+          keigo_score: 20,
+          politeness_score: 20,
+          grammar_score: 15,
+          fluency_score: 10,
+          feedback_en: 'No distinct speech detected. Please speak your answer clearly in Japanese into the microphone.',
+          strengths: [],
+          improvements: ['Voice input was too faint, silent, or too short. Speak clearly in Japanese.'],
+          audio_feedback_jp: '音声が検出されませんでした。日本語でもう一度お話しください。'
+        };
+      }
+
+      // 1. Try Google Gemini API if user configured an API key
       const geminiKey = localStorage.getItem('gemini_api_key');
       if (geminiKey && geminiKey.trim().length > 10) {
         try {
@@ -10920,23 +10982,45 @@ Respond ONLY with a valid JSON object matching this schema:
       const cleanTarget = (targetJp || '').replace(/[、。！？「」『』〜\s]/g, '').toLowerCase();
       const cleanHira = (targetHira || '').replace(/[、。！？「」『』〜\s]/g, '').toLowerCase();
 
-      // Keyword Matching
+      // Guard: Empty input
+      if (!cleanUser || cleanUser.length < 3) {
+        return {
+          engine: 'Built-in Neural Keigo AI',
+          passed: false,
+          score: 15,
+          keigo_score: 20,
+          politeness_score: 20,
+          grammar_score: 15,
+          fluency_score: 10,
+          feedback_en: 'No distinct speech detected. Please speak your answer clearly in Japanese into the microphone.',
+          strengths: [],
+          improvements: ['Voice input was too faint, silent, or too short. Speak clearly in Japanese.'],
+          audio_feedback_jp: '音声が検出されませんでした。日本語でもう一度お話しください。'
+        };
+      }
+
+      // 1. Text Similarity against Target Kanji & Hiragana
+      const simKanji = calculateSimilarity(cleanUser, cleanTarget);
+      const simHira = calculateSimilarity(cleanUser, cleanHira);
+      const maxSimilarity = Math.max(simKanji, simHira);
+
+      // 2. Keyword Matching
       const kwList = keywords || [];
       let kwHits = 0;
       let matchedKws = [];
       let missedKws = [];
       kwList.forEach(kw => {
         const ckw = kw.replace(/[、。！？「」『』〜\s]/g, '').toLowerCase();
-        if (cleanUser.includes(ckw) || ckw.includes(cleanUser)) {
+        if (ckw.length >= 2 && (cleanUser.includes(ckw) || ckw.includes(cleanUser))) {
           kwHits++;
           matchedKws.push(kw);
         } else {
           missedKws.push(kw);
         }
       });
-      const kwRatio = kwList.length > 0 ? (kwHits / kwList.length) : 0.8;
+      const kwRatio = kwList.length > 0 ? (kwHits / kwList.length) : (maxSimilarity >= 0.5 ? 0.9 : maxSimilarity);
 
-      // Keigo Feature Extraction
+      // 3. Keigo Feature Extraction
       const kenjouFeatures = ['いたし', '申し上げ', '伺い', '拝見', '参り', 'おりま', '存じ', '承り', 'いただき', 'もらっ', 'させていただ'];
       let kenjouHits = kenjouFeatures.filter(f => cleanUser.includes(f)).length;
 
@@ -10949,26 +11033,39 @@ Respond ONLY with a valid JSON object matching this schema:
       const cushionFeatures = ['恐れ入り', 'お手数', 'あいにく', '申し訳', '失礼', '恐縮'];
       let cushionHits = cushionFeatures.filter(f => cleanUser.includes(f)).length;
 
-      let grammarMatch = cleanTarget.includes(cleanUser) || cleanUser.includes(cleanTarget) || cleanHira.includes(cleanUser);
+      // Casual ending check (corporate penalty)
+      const isCasualEnding = (cleanUser.endsWith('だ') || cleanUser.endsWith('する') || cleanUser.endsWith('行く') || cleanUser.endsWith('ない')) && teineiHits === 0;
 
-      // Multi-metric computation
-      let keigoScore = 50;
-      if (teineiHits > 0) keigoScore += 20;
-      if (kenjouHits > 0) keigoScore += 18;
-      if (cushionHits > 0) keigoScore += 12;
-      keigoScore = Math.min(100, Math.max(35, keigoScore));
+      // Substring inclusion (Strict: user must be >= 5 chars to prevent false positives)
+      let grammarMatch = (cleanUser.length >= 5 && cleanTarget.includes(cleanUser)) ||
+                         (cleanTarget.length >= 5 && cleanUser.includes(cleanTarget)) ||
+                         (cleanUser.length >= 5 && cleanHira.includes(cleanUser));
 
-      let grammarScore = Math.round(kwRatio * 60) + (cleanUser.length >= 6 ? 25 : 10) + (grammarMatch ? 15 : 0);
-      grammarScore = Math.min(100, Math.max(40, grammarScore));
+      // 4. Compute Multi-metric Scores
+      let keigoScore = 40;
+      if (teineiHits > 0) keigoScore += 25;
+      if (kenjouHits > 0) keigoScore += 20;
+      if (cushionHits > 0) keigoScore += 15;
+      if (isCasualEnding) keigoScore = Math.max(20, keigoScore - 30);
+      keigoScore = Math.min(100, Math.max(25, keigoScore));
 
-      let fluencyScore = Math.min(100, Math.max(45, (cleanUser.length >= 8 ? 85 : 65) + (kwHits * 5)));
-      let overallScore = Math.round((keigoScore * 0.4) + (grammarScore * 0.4) + (fluencyScore * 0.2));
+      let grammarScore = Math.round(kwRatio * 50) + Math.round(maxSimilarity * 35) + (grammarMatch ? 15 : 0);
+      if (isCasualEnding) grammarScore = Math.max(25, grammarScore - 20);
+      grammarScore = Math.min(100, Math.max(30, grammarScore));
 
-      const passed = (kwRatio >= 0.5 && teineiHits > 0) || grammarMatch || (overallScore >= 72);
+      let fluencyScore = Math.min(100, Math.max(35, (cleanUser.length >= 8 ? 80 : 55) + Math.round(maxSimilarity * 20)));
+      let overallScore = Math.round((keigoScore * 0.35) + (grammarScore * 0.45) + (fluencyScore * 0.20));
+
+      // Passing condition: must not be casual, must have polite register or similarity
+      const passed = !isCasualEnding && (
+        (kwRatio >= 0.5 && teineiHits > 0 && overallScore >= 68) ||
+        (maxSimilarity >= 0.55 && overallScore >= 68) ||
+        grammarMatch
+      );
 
       let strengths = [];
       let improvements = [];
-      if (matchedKws.length > 0) strengths.push(`Accurately utilized key terminology: "${matchedKws.join(', ')}"`);
+      if (matchedKws.length > 0) strengths.push(`Accurately utilized key corporate terminology: "${matchedKws.join(', ')}"`);
       if (kenjouHits > 0) strengths.push(`Properly employed Kenjōgo (humble form) to lower self in business hierarchy.`);
       if (cushionHits > 0) strengths.push(`Used an appropriate business cushion word (クッション言葉).`);
       if (teineiHits > 0) strengths.push(`Concluded with formal Desu/Masu/Gozaimasu register.`);
@@ -10976,10 +11073,10 @@ Respond ONLY with a valid JSON object matching this schema:
       if (missedKws.length > 0) improvements.push(`Missed required target phrase: "${missedKws.join(', ')}".`);
       if (kenjouHits === 0 && cleanTarget.includes('いたし')) improvements.push(`Use humble itashimasu (いたします) instead of basic shimasu.`);
       if (cushionHits === 0 && cleanTarget.includes('恐れ入りますが')) improvements.push(`Add a cushion word like "恐れ入りますが" (Osoreirimasu ga) before requests.`);
-      if (cleanUser.endsWith('だ') || cleanUser.endsWith('する') || cleanUser.endsWith('ある')) improvements.push(`Avoid casual plain forms in office communication; ensure ~masu/desu.`);
+      if (isCasualEnding) improvements.push(`Avoid casual plain forms in office communication; ensure ~masu/desu endings.`);
 
-      if (strengths.length === 0) strengths.push('Clear communication attempt.');
-      if (improvements.length === 0) improvements.push('Flawless phrasing! Continue practicing for spontaneous fluency.');
+      if (strengths.length === 0 && passed) strengths.push('Clear oral intent communicated.');
+      if (improvements.length === 0 && passed) improvements.push('Flawless phrasing! Continue practicing for spontaneous fluency.');
 
       let feedbackEn = passed
         ? `Excellent execution! Your spoken response demonstrates strong corporate Keigo fluency, proper honorific alignment, and accurately conveys the required scenario intent.`
@@ -11032,29 +11129,15 @@ Respond ONLY with a valid JSON object matching this schema:
         try { currentSpeechRecognition.stop(); } catch(e){}
         isRecordingVoice = false;
       }
-      if ('speechSynthesis' in window) {
-        window.speechSynthesis.cancel();
-      }
 
-      if ('speechSynthesis' in window) {
-        const utterance = new SpeechSynthesisUtterance(rt.partner_jp);
-        utterance.lang = 'ja-JP';
-        utterance.rate = 0.92;
-        utterance.onend = () => {
-          setTimeout(() => {
-            if (liveBar) {
-              liveBar.innerHTML = `🎙️ <span style="color:#ef4444; font-weight:700;">あなたの番です！</span> 日本語でお話しください（自動判定します）...`;
-            }
-            startAutomaticMicForTest(did);
-          }, 400);
-        };
-        utterance.onerror = () => {
+      speakJP(rt.partner_jp, () => {
+        setTimeout(() => {
+          if (liveBar) {
+            liveBar.innerHTML = `🎙️ <span style="color:#ef4444; font-weight:700;">あなたの番です！</span> 日本語でお話しください（自動判定します）...`;
+          }
           startAutomaticMicForTest(did);
-        };
-        window.speechSynthesis.speak(utterance);
-      } else {
-        startAutomaticMicForTest(did);
-      }
+        }, 350);
+      });
     }
 
     function startAutomaticMicForTest(did) {
@@ -12254,44 +12337,20 @@ KPITテクノロジーズ
         try { activeCallRecognition.stop(); } catch(e){}
         activeCallRecognition = null;
       }
-      if ('speechSynthesis' in window) {
-        window.speechSynthesis.cancel();
-      }
 
       isAISpeaking = true;
       isUserTurnListening = false;
       setVoiceCallStatus('speaking', turn.ai_jp);
 
-      if (!('speechSynthesis' in window)) {
-        setTimeout(() => {
-          isAISpeaking = false;
-          if (onFinish) onFinish();
-        }, 1500);
-        return;
-      }
-
-      const utterance = new SpeechSynthesisUtterance(turn.ai_jp);
-      utterance.lang = 'ja-JP';
-      utterance.rate = 0.92;
-
-      utterance.onend = () => {
+      speakJP(turn.ai_jp, () => {
         isAISpeaking = false;
         if (!isVoiceCallActive) return;
         setTimeout(() => {
           if (onFinish) onFinish();
-        }, 400);
-      };
-
-      utterance.onerror = (e) => {
-        console.warn('AI speech error:', e);
-        isAISpeaking = false;
-        if (onFinish) onFinish();
-      };
-
-      window.speechSynthesis.speak(utterance);
+        }, 350);
+      });
     }
 
-    // ─── Continuous Live Voice Recognition for User Turn ───
     function startUserTurnVoiceRecognition() {
       if (!isVoiceCallActive || isAISpeaking) return;
 
