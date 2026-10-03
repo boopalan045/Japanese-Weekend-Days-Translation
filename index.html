@@ -2754,6 +2754,125 @@
       box-shadow: 0 0 16px rgba(16, 185, 129, 0.6) !important;
     }
 
+  
+    /* ==========================================================================
+       Floating Instant Selection Tooltip (English Meaning & Readings)
+       ========================================================================== */
+    .selection-floating-tooltip {
+      position: absolute;
+      z-index: 999999;
+      max-width: 380px;
+      min-width: 250px;
+      background: #0f172a;
+      background: linear-gradient(145deg, #091322, #0f172a);
+      border: 2px solid #10b981;
+      border-radius: 12px;
+      box-shadow: 0 12px 35px rgba(0, 0, 0, 0.65), 0 0 20px rgba(16, 185, 129, 0.4);
+      padding: 12px 14px;
+      color: #ffffff;
+      font-family: var(--font-sans);
+      pointer-events: auto;
+      transition: opacity 0.15s ease, transform 0.15s ease;
+      animation: sftFadeIn 0.18s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    @keyframes sftFadeIn {
+      from { opacity: 0; transform: translateY(6px) scale(0.96); }
+      to { opacity: 1; transform: translateY(0) scale(1); }
+    }
+
+    .sft-top-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 6px;
+    }
+
+    .sft-badge {
+      font-size: 0.65rem;
+      font-weight: 800;
+      padding: 2px 7px;
+      border-radius: 4px;
+      background: rgba(16, 185, 129, 0.25);
+      color: #34d399;
+      border: 1px solid #10b981;
+    }
+
+    .sft-hira {
+      font-size: 0.88rem;
+      color: #38bdf8;
+      font-family: var(--font-jp);
+      font-weight: 700;
+      flex: 1;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    .sft-sound {
+      background: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      color: #ffffff;
+      border-radius: 6px;
+      padding: 3px 8px;
+      cursor: pointer;
+      font-size: 0.82rem;
+      font-weight: 600;
+      display: inline-flex;
+      align-items: center;
+      gap: 3px;
+    }
+    .sft-sound:hover { background: rgba(16, 185, 129, 0.35); }
+
+    .sft-close {
+      background: transparent;
+      border: none;
+      color: #94a3b8;
+      cursor: pointer;
+      font-size: 1rem;
+      padding: 0 4px;
+      line-height: 1;
+    }
+    .sft-close:hover { color: #ffffff; }
+
+    .sft-en {
+      font-size: 1.05rem;
+      font-weight: 800;
+      color: #ecfdf5;
+      line-height: 1.42;
+      margin-bottom: 8px;
+      font-family: var(--font-display);
+      word-break: break-word;
+      text-shadow: 0 1px 2px rgba(0, 0, 0, 0.4);
+    }
+
+    .sft-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-top: 1px dashed rgba(255, 255, 255, 0.15);
+      padding-top: 6px;
+      font-size: 0.74rem;
+      color: #94a3b8;
+    }
+
+    .sft-more-btn {
+      background: rgba(16, 185, 129, 0.2);
+      border: 1px solid #10b981;
+      color: #34d399;
+      border-radius: 6px;
+      font-size: 0.72rem;
+      font-weight: 700;
+      padding: 3px 10px;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .sft-more-btn:hover {
+      background: #10b981;
+      color: #022c22;
+    }
+
   </style>
 </head>
 <body>
@@ -9261,6 +9380,276 @@
       renderInspectorVocabList('all');
     }
 
+    function resolveTextTranslation(originalText) {
+      if (!originalText) return null;
+      const clean = originalText.replace(/[、。！？「」『』〜（）\(\)\s\r\n\t]/g, '').trim();
+      const isEnglishOnly = /^[a-zA-Z0-9\s.,!?'"()~—–:;/\\-]+$/.test(originalText);
+
+      // Check CURATED_DICT
+      if (CURATED_DICT[clean] || CURATED_DICT[originalText]) {
+        const c = CURATED_DICT[clean] || CURATED_DICT[originalText];
+        return {
+          jp: c.word,
+          hira: c.hiragana,
+          en: c.nuance_en || c.nuance,
+          jlpt: c.jlpt || 'N3',
+          source: 'Executive Business Dictionary',
+          nuance: c.nuance,
+          examples: c.ai_examples
+        };
+      }
+
+      // Check APP_DATABASE (d.vocab, d.kaiwa, d.grammar, d.extra_drills, d.memory_map)
+      let bestMatch = null;
+      let matchScore = 0;
+
+      for (const d of APP_DATABASE) {
+        // 1. Check Vocab
+        for (const v of (d.vocab || [])) {
+          const vClean = (v.jp || '').replace(/[、。！？「」『』〜（）\(\)\s]/g, '');
+          if (vClean === clean || v.jp === originalText || v.hiragana === clean) {
+            return {
+              jp: v.jp,
+              hira: v.hiragana,
+              en: v.en,
+              jlpt: v.jlpt || 'N3',
+              source: `Curriculum Vocab (${d.day})`
+            };
+          }
+          if (isEnglishOnly && v.en && v.en.toLowerCase() === originalText.toLowerCase()) {
+            return {
+              jp: v.jp,
+              hira: v.hiragana,
+              en: v.en,
+              jlpt: v.jlpt || 'N3',
+              source: `Curriculum Vocab (${d.day})`
+            };
+          }
+          if (clean.length >= 2 && (vClean.includes(clean) || clean.includes(vClean))) {
+            if (matchScore < 8) {
+              matchScore = 8;
+              bestMatch = { jp: v.jp, hira: v.hiragana, en: v.en, jlpt: v.jlpt || 'N3', source: `Curriculum Vocab (${d.day})` };
+            }
+          }
+        }
+
+        // 2. Check Kaiwa (48 Dialogues, 224 lines)
+        for (const k of (d.kaiwa || [])) {
+          for (const line of (k.lines || [])) {
+            const lineClean = (line.jp || '').replace(/[、。！？「」『』〜（）\(\)\s]/g, '');
+            if (lineClean === clean || line.jp === originalText) {
+              return {
+                jp: line.jp,
+                hira: line.hiragana,
+                en: line.en,
+                jlpt: 'N3',
+                source: `${d.day} 会話: ${k.title_jp} (${line.speaker || 'Dialogue'})`
+              };
+            }
+            if (isEnglishOnly && line.en && line.en.toLowerCase() === originalText.toLowerCase()) {
+              return {
+                jp: line.jp,
+                hira: line.hiragana,
+                en: line.en,
+                jlpt: 'N3',
+                source: `${d.day} 会話: ${k.title_jp}`
+              };
+            }
+            if (clean.length >= 4 && (lineClean.includes(clean) || clean.includes(lineClean))) {
+              if (matchScore < 9) {
+                matchScore = 9;
+                bestMatch = { jp: line.jp, hira: line.hiragana, en: line.en, jlpt: 'N3', source: `${d.day} 会話: ${k.title_jp}` };
+              }
+            }
+          }
+        }
+
+        // 3. Check Grammar Points
+        for (const g of (d.grammar || [])) {
+          const patClean = (g.pattern || '').replace(/[〜（）\(\)\s]/g, '');
+          if (patClean && (clean.includes(patClean) || patClean.includes(clean))) {
+            if (matchScore < 10) {
+              matchScore = 10;
+              bestMatch = {
+                jp: g.pattern,
+                hira: g.example_hiragana || '',
+                en: `${g.meaning}: ${g.example_en || ''}`,
+                jlpt: 'N3',
+                source: `Grammar Pattern (${d.day})`
+              };
+            }
+          }
+          const exClean = (g.example_jp || '').replace(/[、。！？「」『』〜（）\(\)\s]/g, '');
+          if (exClean && (exClean === clean || (clean.length >= 4 && (exClean.includes(clean) || clean.includes(exClean))))) {
+            return {
+              jp: g.example_jp,
+              hira: g.example_hiragana,
+              en: g.example_en,
+              jlpt: 'N3',
+              source: `Grammar Example (${d.day})`
+            };
+          }
+        }
+
+        // 4. Check Extra Drills
+        for (const drill of (d.extra_drills || [])) {
+          const drillClean = (drill.jp || '').replace(/[、。！？「」『』〜（）\(\)\s]/g, '');
+          if (drillClean === clean || drill.jp === originalText) {
+            return {
+              jp: drill.jp,
+              hira: drill.hiragana,
+              en: drill.en,
+              jlpt: 'N3',
+              source: `Business Drill (${d.day})`
+            };
+          }
+          if (clean.length >= 4 && (drillClean.includes(clean) || clean.includes(drillClean))) {
+            if (matchScore < 7) {
+              matchScore = 7;
+              bestMatch = { jp: drill.jp, hira: drill.hiragana, en: drill.en, jlpt: 'N3', source: `Business Drill (${d.day})` };
+            }
+          }
+        }
+
+        // 5. Check Memory Map Flow & Anchors
+        if (d.memory_map) {
+          for (const st of (d.memory_map.flow || [])) {
+            const stClean = (st.jp || '').replace(/[、。！？「」『』〜（）\(\)\s]/g, '');
+            if (stClean === clean || st.jp === originalText) {
+              return {
+                jp: st.jp,
+                hira: st.hira,
+                en: st.en,
+                jlpt: 'N3',
+                source: `Memory Map Decision Flow (${d.day})`
+              };
+            }
+            if (clean.length >= 4 && (stClean.includes(clean) || clean.includes(stClean))) {
+              if (matchScore < 6) {
+                matchScore = 6;
+                bestMatch = { jp: st.jp, hira: st.hira, en: st.en, jlpt: 'N3', source: `Memory Map Flow (${d.day})` };
+              }
+            }
+          }
+          for (const anc of (d.memory_map.golden_anchors || [])) {
+            const ancClean = (anc.jp || '').replace(/[〜、。！？「」『』〜（）\(\)\s]/g, '');
+            if (ancClean && (ancClean === clean || clean.includes(ancClean) || ancClean.includes(clean))) {
+              if (matchScore < 8) {
+                matchScore = 8;
+                bestMatch = { jp: anc.jp, hira: anc.hira, en: anc.en, jlpt: 'N3', source: `Golden Anchor (${d.day})` };
+              }
+            }
+          }
+        }
+      }
+
+      if (bestMatch) return bestMatch;
+
+      // Extract single or multiple kanji characters
+      const kanjiChars = Array.from(new Set(originalText.match(/[\u4e00-\u9faf]/g) || []));
+      if (kanjiChars.length === 1) {
+        const kInfo = KANJI_MAP[kanjiChars[0]] || { meaning: 'Corporate Kanji', jlpt: 'N3', on: '-', kun: '-' };
+        return {
+          jp: kanjiChars[0],
+          hira: `${kInfo.kun} / ${kInfo.on}`,
+          en: kInfo.meaning,
+          jlpt: kInfo.jlpt || 'N3',
+          source: 'Kanji Radical & Concept Meaning'
+        };
+      } else if (kanjiChars.length > 1 && clean.length <= 4) {
+        const meanings = kanjiChars.map(ch => (KANJI_MAP[ch] ? KANJI_MAP[ch].meaning : '')).filter(Boolean).join(' • ');
+        return {
+          jp: originalText,
+          hira: clean,
+          en: meanings || 'Business Kanji Compound',
+          jlpt: 'N3',
+          source: 'Compound Kanji Meaning'
+        };
+      }
+
+      // Check sub-vocabulary tokens
+      const subVocabs = [];
+      APP_DATABASE.forEach(d => {
+        (d.vocab || []).forEach(v => {
+          if (v.jp && v.jp.length >= 2 && originalText.includes(v.jp)) {
+            subVocabs.push(v);
+          }
+        });
+      });
+
+      if (subVocabs.length > 0) {
+        return {
+          jp: originalText,
+          hira: subVocabs.map(v => v.hiragana).join(' '),
+          en: subVocabs.map(v => `${v.jp}: ${v.en}`).join(' | '),
+          jlpt: subVocabs[0].jlpt || 'N3',
+          source: `Vocab Synthesis (${subVocabs.length} words found)`
+        };
+      }
+
+      return {
+        jp: originalText,
+        hira: clean,
+        en: `Selected text: ${originalText}`,
+        jlpt: 'N3',
+        source: 'Selection Analysis'
+      };
+    }
+
+    let floatingTextToSpeak = '';
+
+    function showFloatingTooltip(rect, info) {
+      const tt = document.getElementById('selectionFloatingTooltip');
+      if (!tt || !info) return;
+
+      floatingTextToSpeak = info.jp || '';
+
+      document.getElementById('sftBadge').textContent = info.jlpt ? `JLPT ${info.jlpt}` : 'JLPT N3';
+      document.getElementById('sftHira').textContent = info.hira || info.jp || '';
+      document.getElementById('sftEn').textContent = info.en || 'Meaning';
+      document.getElementById('sftSrc').textContent = info.source || 'Curriculum Reference';
+
+      tt.style.display = 'block';
+
+      // Position tooltip right above or below the selection
+      const ttHeight = tt.offsetHeight || 120;
+      const ttWidth = tt.offsetWidth || 300;
+
+      let top = rect.top + window.scrollY - ttHeight - 12;
+      let left = rect.left + window.scrollX + (rect.width / 2) - (ttWidth / 2);
+
+      // Boundary checks
+      if (top < window.scrollY + 10) {
+        top = rect.bottom + window.scrollY + 12; // Flip below
+      }
+      if (left < 10) left = 10;
+      if (left + ttWidth > window.innerWidth - 10) {
+        left = window.innerWidth - ttWidth - 10;
+      }
+
+      tt.style.top = `${Math.max(10, top)}px`;
+      tt.style.left = `${Math.max(10, left)}px`;
+    }
+
+    function closeFloatingTooltip() {
+      const tt = document.getElementById('selectionFloatingTooltip');
+      if (tt) tt.style.display = 'none';
+    }
+
+    function speakFloatingText() {
+      if (floatingTextToSpeak) {
+        speakJP(floatingTextToSpeak);
+      }
+    }
+
+    function openSidebarFromTooltip() {
+      openInspector();
+      if (floatingTextToSpeak) {
+        inspectWord(floatingTextToSpeak, null, null, { source: 'tooltip' });
+      }
+      closeFloatingTooltip();
+    }
+
     function inspectWord(rawText, hintHira, hintEn, options = {}) {
       if (!rawText) return;
       const originalText = String(rawText).trim();
@@ -9276,92 +9665,20 @@
         searchBox.value = originalText;
       }
 
-      // Check language characteristics
-      const hasJapanese = /[\u4e00-\u9faf\u3040-\u309f\u30a0-\u30ff]/.test(originalText);
-      const isEnglishOnly = /^[a-zA-Z0-9\s.,!?'"()~—–:;/\\-]+$/.test(originalText);
+      // Fast resolve using unified lookup
+      const resolved = resolveTextTranslation(originalText);
       const clean = originalText.replace(/[、。！？「」『』〜（）\(\)\s\r\n\t]/g, '').trim();
 
-      // Master lookup collections
+      // Master details
       let data = CURATED_DICT[clean] || CURATED_DICT[originalText];
-      let vocabMatch = null;
-      let dialogueMatch = null;
-      let dialogueMeta = null;
-      let extraDrillMatch = null;
-      let memoryMapMatch = null;
+      let displayHira = (resolved && resolved.hira) ? resolved.hira : (hintHira || clean);
+      let primaryEnglish = (resolved && resolved.en) ? resolved.en : (hintEn || `Selected text: ${originalText}`);
+      let determinedJlpt = (resolved && resolved.jlpt) ? resolved.jlpt : 'N3';
+      let translationSourceType = (resolved && resolved.source) ? resolved.source : 'Classroom Curriculum Reference';
 
-      // 1. Search vocabulary across APP_DATABASE
-      APP_DATABASE.forEach(d => {
-        (d.vocab || []).forEach(v => {
-          if (!vocabMatch) {
-            if (v.jp === clean || v.jp === originalText || v.hiragana === clean) {
-              vocabMatch = { ...v, date: d.date, day: d.day };
-            } else if (clean.length >= 2 && (v.jp.includes(clean) || clean.includes(v.jp))) {
-              vocabMatch = { ...v, date: d.date, day: d.day };
-            } else if (isEnglishOnly && v.en && v.en.toLowerCase().includes(originalText.toLowerCase())) {
-              vocabMatch = { ...v, date: d.date, day: d.day };
-            }
-          }
-        });
-      });
-
-      // 2. Search dialogue lines across APP_DATABASE (Full sentence matches)
-      APP_DATABASE.forEach(d => {
-        (d.dialogue || []).forEach(dlg => {
-          (dlg.lines || []).forEach(line => {
-            if (!dialogueMatch) {
-              const lineJpClean = (line.jp || '').replace(/[、。！？「」『』〜（）\(\)\s]/g, '');
-              if (line.jp === originalText || (clean.length >= 3 && (lineJpClean === clean || lineJpClean.includes(clean) || clean.includes(lineJpClean)))) {
-                dialogueMatch = line;
-                dialogueMeta = { day: d.day, date: d.date, title: dlg.title, setup: dlg.setup, anchor: dlg.golden_anchor };
-              } else if (isEnglishOnly && line.en && (line.en.toLowerCase().includes(originalText.toLowerCase()) || originalText.toLowerCase().includes(line.en.toLowerCase()))) {
-                dialogueMatch = line;
-                dialogueMeta = { day: d.day, date: d.date, title: dlg.title, setup: dlg.setup, anchor: dlg.golden_anchor };
-              }
-            }
-          });
-
-          if (!dialogueMatch && dlg.golden_anchor) {
-            const ancJpClean = (dlg.golden_anchor.jp || '').replace(/[、。！？「」『』〜（）\(\)\s]/g, '');
-            if (ancJpClean && (ancJpClean === clean || clean.includes(ancJpClean) || ancJpClean.includes(clean))) {
-              dialogueMatch = {
-                jp: dlg.golden_anchor.jp,
-                hiragana: dlg.golden_anchor.hira || dlg.golden_anchor.hiragana,
-                en: dlg.golden_anchor.en
-              };
-              dialogueMeta = { day: d.day, date: d.date, title: dlg.title, setup: dlg.setup, anchor: dlg.golden_anchor };
-            }
-          }
-        });
-
-        // Search Extra Drills
-        (d.extra_drills || []).forEach(drill => {
-          if (!extraDrillMatch && drill.jp) {
-            const drillClean = drill.jp.replace(/[、。！？「」『』〜（）\(\)\s]/g, '');
-            if (drill.jp === originalText || (clean.length >= 3 && (drillClean === clean || drillClean.includes(clean) || clean.includes(drillClean)))) {
-              extraDrillMatch = { ...drill, day: d.day, date: d.date };
-            } else if (isEnglishOnly && drill.en && drill.en.toLowerCase().includes(originalText.toLowerCase())) {
-              extraDrillMatch = { ...drill, day: d.day, date: d.date };
-            }
-          }
-        });
-
-        // Search Memory Map Flow
-        if (d.memory_map) {
-          (d.memory_map.flow || []).forEach(st => {
-            if (!memoryMapMatch && st.jp) {
-              const stClean = st.jp.replace(/[、。！？「」『』〜（）\(\)\s]/g, '');
-              if (st.jp === originalText || (clean.length >= 3 && (stClean === clean || stClean.includes(clean) || clean.includes(stClean)))) {
-                memoryMapMatch = { ...st, day: d.day, date: d.date, title: "Memory Map Decision Flow" };
-              }
-            }
-          });
-        }
-      });
-
-      // 3. Extract all constituent vocabulary words present in the sentence
+      // Extract all constituent vocabulary words present in the sentence
       const detectedVocabs = [];
       const seenVocabs = new Set();
-      
       APP_DATABASE.forEach(d => {
         (d.vocab || []).forEach(v => {
           if (v.jp && v.jp.length >= 2 && originalText.includes(v.jp) && !seenVocabs.has(v.jp)) {
@@ -9378,7 +9695,7 @@
         }
       });
 
-      // 4. Extract individual Kanji characters
+      // Extract individual Kanji characters
       const kanjiChars = Array.from(new Set(originalText.match(/[\u4e00-\u9faf]/g) || []));
       const ranks = { "N1": 5, "N2": 4, "N3": 3, "N4": 2, "N5": 1 };
       const rankNames = ["", "N5", "N4", "N3", "N2", "N1"];
@@ -9397,13 +9714,18 @@
         };
       });
 
-      // 5. Detect 7 Universal Speaking Formulas
+      if (charBreakdown.length > 0 && !data && (!resolved || !resolved.jlpt)) {
+        determinedJlpt = rankNames[maxRank];
+      }
+      const jlptClass = determinedJlpt.toLowerCase();
+
+      // Detect 7 Universal Speaking Formulas
       const detectedFormulas = [];
       if (/ておき|ておく|ておいた|ておきました/.test(originalText)) {
         detectedFormulas.push({
           title: "公式 1：【事前準備・自発的貢献】「〜ておきました」",
           en: "Advance Initiative (te okimashita) - Completed beforehand for future readiness",
-          usage: "上司や同僚に「言われる前に自発的に準備した」プロ意識を伝える最頻出表現。"
+          usage: "上司や同僚に自発的な準備・配慮を伝える最重要構文。"
         });
       }
       if (/恐れ入ります|いただけないでしょうか|いただけませんでしょうか|いただけますでしょうか|いただけますか/.test(originalText)) {
@@ -9449,67 +9771,6 @@
         });
       }
 
-      // Determine Master JLPT level rank
-      const determinedJlpt = data ? data.jlpt : (vocabMatch && vocabMatch.jlpt ? vocabMatch.jlpt : (kanjiChars.length > 0 ? rankNames[maxRank] : "N3"));
-      const jlptClass = determinedJlpt.toLowerCase();
-
-      // Determine display hiragana
-      let displayHira = '';
-      if (dialogueMatch) {
-        displayHira = dialogueMatch.hiragana || dialogueMatch.hira || '';
-      } else if (extraDrillMatch) {
-        displayHira = extraDrillMatch.hiragana || extraDrillMatch.hira || '';
-      } else if (memoryMapMatch) {
-        displayHira = memoryMapMatch.hira || memoryMapMatch.hiragana || '';
-      } else if (vocabMatch) {
-        displayHira = vocabMatch.hiragana;
-      } else if (data) {
-        displayHira = data.hiragana;
-      } else if (hintHira) {
-        displayHira = hintHira;
-      } else {
-        displayHira = clean;
-      }
-
-      // Determine Primary English Translation (ALWAYS PROMINENT ON RIGHT SIDE)
-      let primaryEnglish = '';
-      let translationSourceType = 'AI Analysis';
-
-      if (dialogueMatch && dialogueMatch.en) {
-        primaryEnglish = dialogueMatch.en;
-        translationSourceType = `Dialogue Line Translation (${dialogueMeta ? dialogueMeta.day : 'Curriculum'})`;
-      } else if (extraDrillMatch && extraDrillMatch.en) {
-        primaryEnglish = extraDrillMatch.en;
-        translationSourceType = `Business Drill Translation (${extraDrillMatch.day})`;
-      } else if (memoryMapMatch && memoryMapMatch.en) {
-        primaryEnglish = memoryMapMatch.en;
-        translationSourceType = `Memory Map Decision Flow (${memoryMapMatch.day})`;
-      } else if (vocabMatch && vocabMatch.en) {
-        primaryEnglish = vocabMatch.en;
-        translationSourceType = `Curriculum Vocabulary (${vocabMatch.day})`;
-      } else if (data && data.nuance_en) {
-        primaryEnglish = data.nuance_en;
-        translationSourceType = 'Executive Corporate Dictionary';
-      } else if (hintEn) {
-        primaryEnglish = hintEn;
-        translationSourceType = 'Direct Context';
-      } else if (charBreakdown.length === 1) {
-        primaryEnglish = charBreakdown[0].meaning;
-        translationSourceType = 'Single Kanji Meaning';
-      } else if (charBreakdown.length > 1 && clean.length <= 4) {
-        primaryEnglish = charBreakdown.map(c => c.meaning).join(' / ');
-        translationSourceType = 'Compound Kanji Literal Meaning';
-      } else if (detectedVocabs.length > 0) {
-        primaryEnglish = detectedVocabs.map(v => `${v.jp}: ${v.en}`).join(' • ');
-        translationSourceType = 'Constituent Vocabulary Synthesis';
-      } else if (isEnglishOnly) {
-        primaryEnglish = originalText;
-        translationSourceType = 'English Query';
-      } else {
-        primaryEnglish = `Key executive business expression involving「${clean}」`;
-        translationSourceType = 'Synthesized Expression';
-      }
-
       // Compose Badge Status
       let sourceBadge = '';
       if (isCopySource) {
@@ -9517,11 +9778,10 @@
       } else if (isPasteSource) {
         sourceBadge = `<span style="background:var(--cyan-core); color:#000000; font-weight:800; font-size:0.68rem; padding:3px 8px; border-radius:6px; display:inline-flex; align-items:center; gap:4px;">📋 PASTED & TRANSLATED</span>`;
       } else {
-        sourceBadge = `<span style="background:rgba(255,255,255,0.12); color:var(--text-sub); font-size:0.68rem; padding:3px 8px; border-radius:6px;">🔍 INSPECTED</span>`;
+        sourceBadge = `<span style="background:rgba(255,255,255,0.12); color:var(--text-sub); font-size:0.68rem; padding:3px 8px; border-radius:6px;">🔍 SELECTED & TRANSLATED</span>`;
       }
 
-      // Compose Audio button target text
-      const audioSpeakTarget = (dialogueMatch ? dialogueMatch.jp : (vocabMatch ? vocabMatch.jp : originalText)).replace(/'/g, "\\'");
+      const audioSpeakTarget = originalText.replace(/'/g, "\\'");
 
       // Compose Kanji Table
       let breakdownBlock = '';
@@ -9573,7 +9833,7 @@
                 <div style="display:flex; justify-content:space-between; align-items:center; background:rgba(255,255,255,0.03); border:1px solid rgba(255,255,255,0.07); padding:6px 10px; border-radius:6px; cursor:pointer;" onclick="inspectWord('${(v.jp||'').replace(/'/g, "\\'")}', '${(v.hiragana||'').replace(/'/g, "\\'")}', '${(v.en||'').replace(/'/g, "\\'")}')" title="Click to inspect this word">
                   <div style="display:flex; align-items:center; gap:8px;">
                     <span class="jlpt-badge ${(v.jlpt||'N3').toLowerCase()}" style="font-size:0.62rem; padding:1px 5px;">${v.jlpt||'N3'}</span>
-                    <strong style="color:#ffffff; font-family:var(--font-jp); font-size:0.92rem;">${v.jp}</strong>
+                    <strong style="color:var(--text-hero); font-family:var(--font-jp); font-size:0.92rem;">${v.jp}</strong>
                     <span style="font-size:0.75rem; color:var(--text-dim);">(${v.hiragana})</span>
                   </div>
                   <div style="font-size:0.80rem; color:var(--emerald-core); font-weight:600; text-align:right;">
@@ -9596,24 +9856,11 @@
             </div>
             ${detectedFormulas.map(f => `
               <div style="margin-bottom:6px;">
-                <div style="font-size:0.86rem; font-weight:700; color:#ffffff;">${f.title}</div>
+                <div style="font-size:0.86rem; font-weight:700; color:var(--text-hero);">${f.title}</div>
                 <div style="font-size:0.78rem; color:#fde047; margin-top:2px;">${f.en}</div>
                 <div style="font-size:0.75rem; color:var(--text-sub); margin-top:2px;">${f.usage}</div>
               </div>
             `).join('')}
-          </div>
-        `;
-      }
-
-      // Context Curriculum Block
-      let contextCurriculumBlock = '';
-      if (dialogueMeta) {
-        contextCurriculumBlock = `
-          <div style="font-size:0.78rem; color:var(--text-dim); background:rgba(0,0,0,0.3); border:1px solid rgba(255,255,255,0.07); padding:8px 12px; border-radius:8px; margin-top:10px; display:flex; justify-content:space-between; align-items:center;">
-            <div>
-              <span style="color:var(--text-hero); font-weight:700;">📅 出典:</span> ${dialogueMeta.day} (${dialogueMeta.date}) ➔ <strong>${dialogueMeta.title}</strong>
-              ${dialogueMatch && dialogueMatch.speaker ? `<div><span style="color:var(--cyan-core); font-weight:600;">🗣️ 話者:</span> ${dialogueMatch.speaker}</div>` : ''}
-            </div>
           </div>
         `;
       }
@@ -9632,7 +9879,7 @@
         }
       ];
 
-      // Final HTML injection
+      // Final HTML injection with 100% visible high-contrast English banner
       body.innerHTML = `
         <div class="inspector-kanji-card">
           <div class="inspector-top-row">
@@ -9650,22 +9897,21 @@
           </div>
           ${displayHira ? `<div class="inspector-hira" style="font-size:0.95rem; word-break:break-all;">${displayHira}</div>` : ''}
 
-          <!-- ALWAYS PROMINENT RIGHT-SIDE ENGLISH TRANSLATION BANNER -->
-          <div class="inspector-english-banner" style="margin-top:12px; background:linear-gradient(135deg, rgba(16,185,129,0.18), rgba(14,165,233,0.15)); border:2px solid rgba(16,185,129,0.55); border-radius:10px; padding:14px; text-align:left; box-shadow:0 4px 20px rgba(0,0,0,0.35);">
-            <div style="display:flex; align-items:center; justify-content:space-between; margin-bottom:6px;">
-              <span style="font-size:0.74rem; font-weight:800; color:var(--emerald-core); text-transform:uppercase; letter-spacing:0.06em; display:flex; align-items:center; gap:5px;">
+          <!-- ALWAYS PROMINENT RIGHT-SIDE ENGLISH TRANSLATION BANNER (DARK CONTRAST IN ALL THEMES) -->
+          <div class="inspector-english-banner" style="margin-top:12px; background:linear-gradient(135deg, #064e3b, #0f172a); border:2.5px solid #10b981; border-radius:12px; padding:16px; text-align:left; box-shadow:0 6px 25px rgba(0,0,0,0.45);">
+            <div style="display:flex; align-items:center; justify-content:space-between; margin-bottom:8px;">
+              <span style="font-size:0.76rem; font-weight:900; color:#34d399; text-transform:uppercase; letter-spacing:0.07em; display:flex; align-items:center; gap:6px;">
                 <span>🇬🇧</span> English Translation & Meaning
               </span>
-              <span style="font-size:0.65rem; font-weight:700; background:rgba(16,185,129,0.25); color:var(--emerald-core); padding:2px 7px; border-radius:6px;">
+              <span style="font-size:0.68rem; font-weight:800; background:#10b981; color:#022c22; padding:3px 8px; border-radius:6px; letter-spacing:0.04em;">
                 ${translationSourceType}
               </span>
             </div>
-            <div style="font-size:1.10rem; font-weight:700; color:#ffffff; line-height:1.45; font-family:var(--font-display);">
+            <div style="font-size:1.18rem; font-weight:800; color:#ffffff; line-height:1.45; font-family:var(--font-display); text-shadow:0 1px 3px rgba(0,0,0,0.6);">
               ${primaryEnglish}
             </div>
           </div>
 
-          ${contextCurriculumBlock}
           ${formulasBlock}
           ${detectedVocabsBlock}
           ${breakdownBlock}
@@ -9735,7 +9981,7 @@
       }
     };
 
-    // 📋 Global Copy Event Listener: Whatever is copied inside the page is instantly translated on the right side!
+    // 📋 Global Copy Event Listener
     document.addEventListener('copy', (e) => {
       try {
         const selection = window.getSelection();
@@ -9763,28 +10009,56 @@
       }
     });
 
-    // Global text selection listener for Kanji and Vocab
-    let lastInspectedSelection = '';
-    
+    // 🔍 Global Text Selection Listener with Floating Instant Tooltip + Right Sidebar
+    let selectionTimeout = null;
+
     function handleTextSelection() {
-      const selection = window.getSelection();
-      if (!selection) return;
-      const sel = selection.toString().trim();
-      if (!sel) return;
-      
-      // Do not trigger if selection is inside search inputs or textareas
-      const activeEl = document.activeElement;
-      if (activeEl && (activeEl.tagName === 'INPUT' || activeEl.tagName === 'TEXTAREA') && activeEl.id === 'inspectorSearchInput') {
-        return;
-      }
-      
-      // Check if selection contains Kanji or Japanese characters (1 to 120 characters)
-      if (/[\u4e00-\u9faf\u3040-\u309f\u30a0-\u30ff]/.test(sel) && sel.length >= 1 && sel.length <= 120) {
-        if (sel !== lastInspectedSelection) {
-          lastInspectedSelection = sel;
-          inspectWord(sel, null, null, { source: 'select' });
+      clearTimeout(selectionTimeout);
+      selectionTimeout = setTimeout(() => {
+        const selection = window.getSelection();
+        if (!selection || selection.isCollapsed) {
+          closeFloatingTooltip();
+          return;
         }
-      }
+
+        const sel = selection.toString().trim();
+        if (!sel || sel.length < 1) {
+          closeFloatingTooltip();
+          return;
+        }
+
+        const activeEl = document.activeElement;
+        if (activeEl && (activeEl.tagName === 'INPUT' || activeEl.tagName === 'TEXTAREA')) {
+          return;
+        }
+
+        // Check if selection contains Japanese characters or English query
+        const hasJP = /[\u4e00-\u9faf\u3040-\u309f\u30a0-\u30ff]/.test(sel);
+        const hasEn = /^[a-zA-Z0-9\s.,!?'"()~—–:;/\\-]+$/.test(sel);
+
+        if (!hasJP && !hasEn) {
+          closeFloatingTooltip();
+          return;
+        }
+
+        // Get selection coordinates for floating tooltip
+        let rect = null;
+        if (selection.rangeCount > 0) {
+          const range = selection.getRangeAt(0);
+          rect = range.getBoundingClientRect();
+        }
+
+        // Resolve translation
+        const resolved = resolveTextTranslation(sel);
+
+        // 1. Show Floating Tooltip directly above/below selection
+        if (rect && rect.width > 0 && rect.height > 0) {
+          showFloatingTooltip(rect, resolved);
+        }
+
+        // 2. Also update and open Right Sidebar Inspector
+        inspectWord(sel, resolved.hira, resolved.en, { source: 'select' });
+      }, 60);
     }
 
     document.addEventListener('mouseup', handleTextSelection);
@@ -9794,8 +10068,13 @@
         handleTextSelection();
       }
     });
-    document.addEventListener('mousedown', () => {
-      lastInspectedSelection = '';
+
+    // Close floating tooltip when clicking elsewhere
+    document.addEventListener('mousedown', (e) => {
+      const tt = document.getElementById('selectionFloatingTooltip');
+      if (tt && !tt.contains(e.target) && !e.target.closest('#selectionFloatingTooltip')) {
+        closeFloatingTooltip();
+      }
     });
     
     function toggleTheme() {
@@ -13045,5 +13324,25 @@ KPITテクノロジーズ
       renderActiveDay();
     });
   </script>
+
+  <!-- Floating Instant Selection Tooltip -->
+  <div id="selectionFloatingTooltip" class="selection-floating-tooltip" style="display:none;">
+    <div class="sft-top-row">
+      <div style="display:flex; align-items:center; gap:6px;">
+        <span class="sft-badge" id="sftBadge">JLPT N3</span>
+        <span class="sft-hira" id="sftHira">読み仮名</span>
+      </div>
+      <div style="display:flex; align-items:center; gap:6px;">
+        <button class="sft-sound" id="sftSoundBtn" onclick="speakFloatingText()" title="音声を聴く">🔊 聴く</button>
+        <button class="sft-close" onclick="closeFloatingTooltip()" title="閉じる">✕</button>
+      </div>
+    </div>
+    <div class="sft-en" id="sftEn">English Meaning</div>
+    <div class="sft-footer">
+      <span id="sftSrc" style="color:#38bdf8; font-weight:600;">出典情報</span>
+      <button class="sft-more-btn" onclick="openSidebarFromTooltip()">👉 右パネルで詳しく見る (Inspector)</button>
+    </div>
+  </div>
+
 </body>
 </html>
