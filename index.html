@@ -4117,6 +4117,59 @@
           </div>
         </div>
 
+        <!-- Japanese TTS Voice Engine Settings -->
+        <div style="border-top:1px solid var(--card-border); padding-top:14px; display:flex; flex-direction:column; gap:12px;">
+          <div style="font-size:0.85rem; font-weight:800; color:var(--text-hero); display:flex; align-items:center; justify-content:space-between;">
+            <div style="display:flex; align-items:center; gap:8px;">
+              <span>🔊</span>
+              <span>高音質・日本語音声エンジン (Japanese TTS Voice Engine):</span>
+            </div>
+            <span id="detectedVoicesCount" style="font-size:0.72rem; color:#38bdf8; font-weight:700;">検出中...</span>
+          </div>
+
+          <div>
+            <label style="font-size:0.80rem; font-weight:700; color:var(--text-hero); display:block; margin-bottom:6px;">
+              優先音声 (Select Japanese Voice):
+            </label>
+            <select id="ttsVoiceSelect" style="width:100%; background:var(--card-bg); border:1px solid var(--card-border); color:var(--text-hero); padding:9px 12px; border-radius:6px; font-size:0.84rem;">
+              <option value="">⭐ 自動選択 (推奨・最高品質ニューラル音声を自動優先)</option>
+            </select>
+            <div style="font-size:0.72rem; color:var(--text-dim); margin-top:4px;">
+              ※ お使いの端末（iOS/macOS: Kyoko/Siri, Android/Chrome: Google 日本語, Windows: Nanami/Keita）で最も自然な発音・抑揚の音声を自動選択します。
+            </div>
+          </div>
+
+          <div style="display:grid; grid-template-columns: 1fr 1fr; gap:12px;">
+            <div>
+              <label style="font-size:0.80rem; font-weight:700; color:var(--text-hero); display:block; margin-bottom:6px;">
+                ⚡ 読み上げ速度 (Speech Speed):
+              </label>
+              <select id="ttsRateSelect" style="width:100%; background:var(--card-bg); border:1px solid var(--card-border); color:var(--text-hero); padding:8px 12px; border-radius:6px; font-size:0.84rem;">
+                <option value="0.85">0.85x (ゆっくり - Careful)</option>
+                <option value="0.92">0.92x (ややゆっくり - Steady)</option>
+                <option value="0.98" selected>1.0x (標準推奨 - Natural Native)</option>
+                <option value="1.10">1.10x (速め - Fast Conversational)</option>
+              </select>
+            </div>
+            <div>
+              <label style="font-size:0.80rem; font-weight:700; color:var(--text-hero); display:block; margin-bottom:6px;">
+                🎵 声のトーン (Tone & Pitch):
+              </label>
+              <select id="ttsPitchSelect" style="width:100%; background:var(--card-bg); border:1px solid var(--card-border); color:var(--text-hero); padding:8px 12px; border-radius:6px; font-size:0.84rem;">
+                <option value="0.95">落ち着いた低め (Low / Serious)</option>
+                <option value="1.02" selected>標準・クリア (Natural Clear)</option>
+                <option value="1.12">高め・明るい (Upbeat / Cheerful)</option>
+              </select>
+            </div>
+          </div>
+
+          <div style="display:flex; justify-content:flex-start; margin-top:2px;">
+            <button type="button" class="nav-btn" onclick="testCurrentVoice()" style="background:rgba(56,189,248,0.15); border-color:#38bdf8; color:#38bdf8; font-weight:700; font-size:0.82rem; padding:6px 14px; display:flex; align-items:center; gap:6px;">
+              <span>🔊</span> <span>音声を試聴する (Test Sample Voice)</span>
+            </button>
+          </div>
+        </div>
+
         <!-- Action Buttons -->
         <div style="display:flex; justify-content:flex-end; gap:10px; margin-top:6px;">
           <button class="nav-btn" onclick="saveAIConfig()" style="background:#10b981; color:#fff; font-weight:700; padding:8px 20px;">
@@ -4235,21 +4288,176 @@
     let globalEnglishVisible = false; // Pure active recall by default
     let completedDays = JSON.parse(localStorage.getItem('completedDays') || '[]');
 
-    // Audio TTS Synthesis
-    function speakJP(text, onFinish) {
+    // ==========================================
+    // Master Japanese TTS Voice & Audio Engine
+    // Prioritizes Premium Neural / Natural voices (Kyoko, Google 日本語, Nanami)
+    // Sanitizes speech text to remove English, brackets, tags, and awkward symbols
+    // ==========================================
+
+    let cachedJapaneseVoices = [];
+    let isVoicesInitialized = false;
+
+    // Text Sanitizer: extracts pure Japanese utterance for crystal-clear natural speech
+    function cleanJapaneseForSpeech(text) {
+      if (!text) return '';
+      let s = String(text).trim();
+
+      // Strip HTML tags
+      s = s.replace(/<[^>]+>/g, '');
+
+      // Pronunciation replacements for acronyms commonly encountered
+      const acronyms = {
+        'KPIT': 'ケイピーアイティー',
+        'AI': 'エーアイ',
+        'IT': 'アイティー',
+        'PC': 'ピーシー',
+        'B2B': 'ビートゥービー',
+        'SNS': 'エスエヌエス',
+        'CEO': 'シーイーオー',
+        'JLPT': 'ジェイエルピーティー',
+        'N1': 'エヌワン',
+        'N2': 'エヌツー',
+        'N3': 'エヌスリー',
+        'N4': 'エヌフォー',
+        'N5': 'エヌファイブ'
+      };
+      for (const [k, v] of Object.entries(acronyms)) {
+        const regex = new RegExp(`\\b${k}\\b`, 'gi');
+        s = s.replace(regex, v);
+      }
+
+      // Remove parenthetical English translations or notes: e.g. (to spend time), (spent / passed), [N3], etc.
+      s = s.replace(/\([^)]*[a-zA-Z]{2,}[^)]*\)/g, '');
+      s = s.replace(/（[^）]*[a-zA-Z]{2,}[^）]*）/g, '');
+      s = s.replace(/\[[^\]]*\]/g, '');
+      s = s.replace(/【[^】]*】/g, '');
+
+      // Remove trailing slash glosses: ' / passed (time)' or ' / to start'
+      s = s.replace(/\s*\/.*$/, '');
+
+      // Remove Markdown syntax (*, **, _, #, `, ~)
+      s = s.replace(/[\*_#`~〜]/g, '');
+
+      // Replace middle dot with natural pause comma
+      s = s.replace(/・/g, '、');
+
+      // Remove trailing/leading quotes, brackets, and colons
+      s = s.replace(/^[「『"\(\[\{【]+|[」』"'\)\]\}】]+$/g, '');
+
+      // Collapse multiple commas/spaces
+      s = s.replace(/、+/g, '、');
+      s = s.replace(/\s+/g, ' ').trim();
+
+      return s || String(text).trim();
+    }
+
+    // Rank and score available voices
+    function scoreJapaneseVoice(v) {
+      let score = 0;
+      const name = (v.name || '').toLowerCase();
+      const lang = (v.lang || '').toLowerCase().replace(/_/g, '-');
+
+      // Check if voice can speak Japanese
+      const isJpLang = lang === 'ja' || lang.startsWith('ja-') || lang.startsWith('jp-');
+      const isJpName = name.includes('japanese') || name.includes('日本語') || 
+                       name.includes('kyoko') || name.includes('otoya') || 
+                       name.includes('nanami') || name.includes('keita') ||
+                       name.includes('haruka') || name.includes('ayumi') ||
+                       name.includes('ichiro') || name.includes('siri');
+
+      if (!isJpLang && !isJpName) return -1000; // Definitely not Japanese!
+
+      // Exact language match
+      if (lang === 'ja-jp') score += 100;
+      else if (lang.startsWith('ja')) score += 80;
+
+      // Ultra-high quality neural & natural voices
+      if (name.includes('natural') || name.includes('online (natural)')) score += 320;
+      if (name.includes('google') && (name.includes('日本語') || name.includes('japanese'))) score += 300;
+      if (name.includes('premium') || name.includes('enhanced')) score += 280;
+      if (name.includes('siri')) score += 250;
+      if (name.includes('kyoko')) score += 230;
+      if (name.includes('otoya')) score += 210;
+      if (name.includes('nanami') || name.includes('keita')) score += 200;
+      if (name.includes('neural')) score += 180;
+      if (name.includes('haruka') || name.includes('ayumi') || name.includes('ichiro')) score += 50;
+
+      // Penalize old robotic compact voices if better ones exist
+      if (name.includes('compact')) score -= 40;
+
+      if (v.default) score += 20;
+
+      return score;
+    }
+
+    function loadJapaneseVoices() {
+      if (!('speechSynthesis' in window)) return [];
+      const all = window.speechSynthesis.getVoices() || [];
+      const jp = all.filter(v => scoreJapaneseVoice(v) > 0);
+      jp.sort((a, b) => scoreJapaneseVoice(b) - scoreJapaneseVoice(a));
+      cachedJapaneseVoices = jp;
+      return jp;
+    }
+
+    function getSelectedJapaneseVoice() {
+      const voices = loadJapaneseVoices();
+      if (!voices || voices.length === 0) return null;
+
+      // 1. Check user preference in localStorage
+      const prefURI = localStorage.getItem('preferred_jp_voice');
+      if (prefURI) {
+        const found = voices.find(v => v.voiceURI === prefURI || v.name === prefURI);
+        if (found) return found;
+      }
+
+      // 2. Return highest ranked natural voice
+      return voices[0];
+    }
+
+    // Initialize voice listening
+    if ('speechSynthesis' in window) {
+      loadJapaneseVoices();
+      window.speechSynthesis.onvoiceschanged = () => {
+        loadJapaneseVoices();
+        populateVoiceDropdown();
+      };
+    }
+
+    // Master speakJP function
+    function speakJP(text, onFinish, options = {}) {
       if (!('speechSynthesis' in window)) {
-        showToast('Speech audio not supported on this browser.');
+        showToast('お使いのブラウザは音声合成に対応していません。(Speech synthesis not supported)');
         if (onFinish) onFinish();
         return;
       }
+
+      const cleanText = cleanJapaneseForSpeech(text);
+      if (!cleanText) {
+        if (onFinish) onFinish();
+        return;
+      }
+
       try {
         window.speechSynthesis.cancel();
-        window.speechSynthesis.resume(); // Fix Chrome TTS background sleep/freeze bug
+        window.speechSynthesis.resume(); // Fix Chrome TTS background freeze bug
       } catch (e) {}
 
-      const utterance = new SpeechSynthesisUtterance(text || '');
+      const utterance = new SpeechSynthesisUtterance(cleanText);
       utterance.lang = 'ja-JP';
-      utterance.rate = 0.92;
+
+      const voice = getSelectedJapaneseVoice();
+      if (voice) {
+        utterance.voice = voice;
+        utterance.lang = voice.lang || 'ja-JP';
+      }
+
+      // Playback speed: default to natural conversational 0.98x
+      const savedRate = parseFloat(localStorage.getItem('tts_playback_rate') || '0.98');
+      utterance.rate = (options && options.rate) || savedRate || 0.98;
+
+      // Pitch: default to lively native 1.02
+      const savedPitch = parseFloat(localStorage.getItem('tts_pitch') || '1.02');
+      utterance.pitch = (options && options.pitch) || savedPitch || 1.02;
 
       let called = false;
       function done() {
@@ -4266,7 +4474,7 @@
       };
 
       // Watchdog timeout to prevent voice loop freeze
-      const safetyTimeout = Math.max(3000, (text || '').length * 250);
+      const safetyTimeout = Math.max(3000, cleanText.length * 350);
       setTimeout(done, safetyTimeout);
 
       window.speechSynthesis.speak(utterance);
@@ -4278,26 +4486,23 @@
       if (isPlayingFullKaiwa) {
         window.speechSynthesis.cancel();
         isPlayingFullKaiwa = false;
-        showToast('Dialogue playback stopped.');
+        showToast('対話再生を停止しました。(Dialogue playback stopped)');
         return;
       }
       const lines = APP_DATABASE[dayIdx].kaiwa[kaiwaIdx].lines;
       isPlayingFullKaiwa = true;
-      showToast(`▶ Playing Dialogue (${lines.length} lines)...`);
+      showToast(`▶ 対話連続再生を開始 (${lines.length} 行)...`);
 
       for (let i = 0; i < lines.length; i++) {
         if (!isPlayingFullKaiwa) break;
         await new Promise((resolve) => {
-          const utterance = new SpeechSynthesisUtterance(lines[i].jp);
-          utterance.lang = 'ja-JP';
-          utterance.rate = 0.88;
-          utterance.onend = () => setTimeout(resolve, 800);
-          utterance.onerror = resolve;
-          window.speechSynthesis.speak(utterance);
+          speakJP(lines[i].jp, () => {
+            setTimeout(resolve, 650);
+          });
         });
       }
       isPlayingFullKaiwa = false;
-      showToast('✓ Dialogue playback completed.');
+      showToast('✓ 対話の再生が完了しました。(Playback finished)');
     }
 
     function copyToClipboard(text) {
@@ -12100,14 +12305,64 @@ Respond ONLY with a valid JSON object matching this schema:
       // Speak AI verdict aloud!
       const shouldSpeak = localStorage.getItem('auto_speak_verdict') !== 'false';
       if (shouldSpeak && 'speechSynthesis' in window && evalResult.audio_feedback_jp) {
-        const u = new SpeechSynthesisUtterance(evalResult.audio_feedback_jp);
-        u.lang = 'ja-JP';
-        u.rate = 1.0;
-        window.speechSynthesis.speak(u);
+        speakJP(evalResult.audio_feedback_jp);
       }
     }
 
     // AI Config Modal Methods
+    function populateVoiceDropdown() {
+      const select = document.getElementById('ttsVoiceSelect');
+      const countBadge = document.getElementById('detectedVoicesCount');
+      if (!select) return;
+
+      const voices = loadJapaneseVoices();
+      const currentPref = localStorage.getItem('preferred_jp_voice') || '';
+
+      if (countBadge) {
+        countBadge.innerText = `${voices.length} 種類の日本語音声を検出`;
+      }
+
+      let html = `<option value="">⭐ 自動選択 (推奨・最高品質ニューラル音声を自動適用)</option>`;
+      voices.forEach(v => {
+        const isSelected = (v.voiceURI === currentPref || v.name === currentPref) ? 'selected' : '';
+        let badge = '';
+        const lower = (v.name || '').toLowerCase();
+        if (lower.includes('natural') || lower.includes('google') || lower.includes('enhanced') || lower.includes('premium')) {
+          badge = ' [✨ 高音質 Neural]';
+        } else if (lower.includes('siri')) {
+          badge = ' [🍎 Siri]';
+        } else if (lower.includes('kyoko')) {
+          badge = ' [🇯🇵 Kyoko]';
+        }
+        html += `<option value="${v.voiceURI || v.name}" ${isSelected}>${v.name} (${v.lang})${badge}</option>`;
+      });
+
+      select.innerHTML = html;
+    }
+
+    function testCurrentVoice() {
+      const voiceSelect = document.getElementById('ttsVoiceSelect');
+      const rateSelect = document.getElementById('ttsRateSelect');
+      const pitchSelect = document.getElementById('ttsPitchSelect');
+
+      const prefVoice = voiceSelect ? voiceSelect.value : '';
+      const prefRate = parseFloat(rateSelect ? rateSelect.value : '0.98');
+      const prefPitch = parseFloat(pitchSelect ? pitchSelect.value : '1.02');
+
+      if (prefVoice) {
+        localStorage.setItem('preferred_jp_voice', prefVoice);
+      } else {
+        localStorage.removeItem('preferred_jp_voice');
+      }
+      localStorage.setItem('tts_playback_rate', String(prefRate));
+      localStorage.setItem('tts_pitch', String(prefPitch));
+
+      showToast('🔊 テスト音声を再生中...');
+      speakJP('こんにちは！日本語の音声エンジンを最適化しました。発音やイントネーションはいかがでしょうか？', () => {
+        showToast('✓ テスト再生が完了しました。');
+      }, { rate: prefRate, pitch: prefPitch });
+    }
+
     function openAIConfigModal() {
       const modal = document.getElementById('aiConfigModalBackdrop');
       if (modal) modal.classList.add('is-active');
@@ -12124,6 +12379,13 @@ Respond ONLY with a valid JSON object matching this schema:
       const silenceSel = document.getElementById('silenceThresholdSelect');
       if (silenceSel) silenceSel.value = localStorage.getItem('silence_threshold') || '1800';
 
+      const rateSel = document.getElementById('ttsRateSelect');
+      if (rateSel) rateSel.value = localStorage.getItem('tts_playback_rate') || '0.98';
+
+      const pitchSel = document.getElementById('ttsPitchSelect');
+      if (pitchSel) pitchSel.value = localStorage.getItem('tts_pitch') || '1.02';
+
+      populateVoiceDropdown();
       updateAIConfigStatusDisplay();
     }
 
@@ -12150,9 +12412,22 @@ Respond ONLY with a valid JSON object matching this schema:
       const silenceSel = document.getElementById('silenceThresholdSelect');
       if (silenceSel) localStorage.setItem('silence_threshold', silenceSel.value);
 
+      const voiceSel = document.getElementById('ttsVoiceSelect');
+      if (voiceSel && voiceSel.value) {
+        localStorage.setItem('preferred_jp_voice', voiceSel.value);
+      } else {
+        localStorage.removeItem('preferred_jp_voice');
+      }
+
+      const rateSel = document.getElementById('ttsRateSelect');
+      if (rateSel) localStorage.setItem('tts_playback_rate', rateSel.value);
+
+      const pitchSel = document.getElementById('ttsPitchSelect');
+      if (pitchSel) localStorage.setItem('tts_pitch', pitchSel.value);
+
       updateAIConfigStatusDisplay();
       closeAIConfigModal();
-      showToast('✅ AI エンジン設定を保存しました！');
+      showToast('✅ AI & 高音質音声エンジン設定を保存しました！');
     }
 
     function updateAIConfigStatusDisplay() {
@@ -13218,16 +13493,9 @@ KPITテクノロジーズ
       // Spoken AI Feedback + Next Turn Transition
       if (isVoiceCallActive && 'speechSynthesis' in window) {
         const feedbackPhrase = evalResult.audio_feedback_jp || (evalResult.passed ? 'すばらしいです！' : 'おしいです！模範回答を確認しましょう。');
-        const feedbackUtterance = new SpeechSynthesisUtterance(feedbackPhrase);
-        feedbackUtterance.lang = 'ja-JP';
-        feedbackUtterance.rate = 1.0;
-        feedbackUtterance.onend = () => {
+        speakJP(feedbackPhrase, () => {
           proceedToNextChatTurn(sc);
-        };
-        feedbackUtterance.onerror = () => {
-          proceedToNextChatTurn(sc);
-        };
-        window.speechSynthesis.speak(feedbackUtterance);
+        });
       } else {
         setTimeout(() => {
           proceedToNextChatTurn(sc);
@@ -13254,9 +13522,7 @@ KPITテクノロジーズ
         updateChatFormulaHint("対話完了！別のシナリオを選択してください。");
         setVoiceCallStatus('speaking', '全ターン合格完了！');
         if (isVoiceCallActive && 'speechSynthesis' in window) {
-          const finishUtterance = new SpeechSynthesisUtterance('すべての対話試験が完了しました！お疲れ様でした。');
-          finishUtterance.lang = 'ja-JP';
-          window.speechSynthesis.speak(finishUtterance);
+          speakJP('すべての対話試験が完了しました！お疲れ様でした。');
         }
       }
     }
