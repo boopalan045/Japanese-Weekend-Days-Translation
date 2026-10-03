@@ -16,3 +16,4 @@ __pycache__/
 # Environment & archives
 .env
 *.zip
+mobile_qr.png

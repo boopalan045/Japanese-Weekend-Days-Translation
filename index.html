@@ -9381,12 +9381,212 @@
       renderInspectorVocabList('all');
     }
 
+    // Master Japanese Verb, Conjugation & Etiquette Lexicon
+    const JAPANESE_CONJUGATION_LEXICON = {
+      // 過ごす (to spend time, pass time)
+      "すごしました": { base: "過ごす", hira: "すごす", en: "spent (time) / passed (time)", grammar: "Polite past (丁寧語・過去形: 〜ました) of 過ごす (to spend/pass time)", jlpt: "N3", exJp: "週末は何をして過ごしましたか。", exHira: "しゅうまつはなにをしてすごしましたか。", exEn: "How did you spend your weekend?" },
+      "過ごしました": { base: "過ごす", hira: "すごす", en: "spent (time) / passed (time)", grammar: "Polite past (丁寧語・過去形: 〜ました) of 過ごす (to spend/pass time)", jlpt: "N3", exJp: "週末は何をして過ごしましたか。", exHira: "しゅうまつはなにをしてすごしましたか。", exEn: "How did you spend your weekend?" },
+      "すごします": { base: "過ごす", hira: "すごす", en: "spend (time) / pass (time)", grammar: "Polite present of 過ごす", jlpt: "N3", exJp: "週末は家でゆっくり過ごします。", exHira: "しゅうまつはいえでゆっくりすごします。", exEn: "I will spend the weekend relaxing at home." },
+      "過ごします": { base: "過ごす", hira: "すごす", en: "spend (time) / pass (time)", grammar: "Polite present of 過ごす", jlpt: "N3", exJp: "週末は家でゆっくり過ごします。", exHira: "しゅうまつはいえでゆっくりすごします。", exEn: "I will spend the weekend relaxing at home." },
+      "すごして": { base: "過ごす", hira: "すごす", en: "spending (time) / pass and...", grammar: "Te-form of 過ごす", jlpt: "N3", exJp: "何をして過ごしましたか。", exHira: "なにをしてすごしましたか。", exEn: "What did you do and how did you spend your time?" },
+      "過ごして": { base: "過ごす", hira: "すごす", en: "spending (time) / pass and...", grammar: "Te-form of 過ごす", jlpt: "N3", exJp: "何をして過ごしましたか。", exHira: "なにをしてすごしましたか。", exEn: "What did you do and how did you spend your time?" },
+      "すごす": { base: "過ごす", hira: "すごす", en: "to spend (time) / pass (time)", grammar: "Dictionary form (五段動詞)", jlpt: "N3", exJp: "週末を有意義に過ごす。", exHira: "しゅうまつをゆういぎにすごす。", exEn: "To spend the weekend meaningfully." },
+      "過ごす": { base: "過ごす", hira: "すごす", en: "to spend (time) / pass (time)", grammar: "Dictionary form (五段動詞)", jlpt: "N3", exJp: "週末を有意義に過ごす。", exHira: "しゅうまつをゆういぎにすごす。", exEn: "To spend the weekend meaningfully." },
+
+      // 始める / はじめる / 書き始める
+      "はじめました": { base: "始める", hira: "はじめる", en: "started / began", grammar: "Polite past of 始める (to start / begin)", jlpt: "N4", exJp: "土曜日にブログを書き始めました。", exHira: "どようびにぶろぐをかきはじめました。", exEn: "I started writing a blog on Saturday." },
+      "始めました": { base: "始める", hira: "はじめる", en: "started / began", grammar: "Polite past of 始める (to start / begin)", jlpt: "N4", exJp: "土曜日にブログを書き始めました。", exHira: "どようびにぶろぐをかきはじめました。", exEn: "I started writing a blog on Saturday." },
+      "かきはじめました": { base: "書き始める", hira: "かきはじめる", en: "started writing", grammar: "Compound verb (書く + 始める)", jlpt: "N3", exJp: "土曜日にブログを書き始めました。", exHira: "どようびにぶろぐをかきはじめました。", exEn: "I started writing a blog on Saturday." },
+      "書き始めました": { base: "書き始める", hira: "かきはじめる", en: "started writing", grammar: "Compound verb (書く + 始める)", jlpt: "N3", exJp: "土曜日にブログを書き始めました。", exHira: "どようびにぶろぐをかきはじめました。", exEn: "I started writing a blog on Saturday." },
+
+      // 準備する / 〜ておきました
+      "じゅんびしておきました": { base: "準備する", hira: "じゅんびする", en: "prepared in advance (for future use)", grammar: "Advance Action Formula (~ておきました: te okimashita)", jlpt: "N4", exJp: "来週のコンテンツを準備しておきました。", exHira: "らいしゅうのこんてんつをじゅんびしておきました。", exEn: "I prepared next week's content in advance." },
+      "準備しておきました": { base: "準備する", hira: "じゅんびする", en: "prepared in advance (for future use)", grammar: "Advance Action Formula (~ておきました: te okimashita)", jlpt: "N4", exJp: "来週のコンテンツを準備しておきました。", exHira: "らいしゅうのこんてんつをじゅんびしておきました。", exEn: "I prepared next week's content in advance." },
+      "かくにんしておきました": { base: "確認する", hira: "かくにんする", en: "checked / confirmed in advance", grammar: "Advance Action Formula (~ておきました)", jlpt: "N3", exJp: "仕様書を確認しておきました。", exHira: "しようしょをかくにんしておきました。", exEn: "I confirmed the specifications in advance." },
+      "確認しておきました": { base: "確認する", hira: "かくにんする", en: "checked / confirmed in advance", grammar: "Advance Action Formula (~ておきました)", jlpt: "N3", exJp: "仕様書を確認しておきました。", exHira: "しようしょをかくにんしておきました。", exEn: "I confirmed the specifications in advance." },
+
+      // お待ちしておりました
+      "おまちしておりました": { base: "待つ", hira: "まつ", en: "have been expecting you / waiting for you", grammar: "Humble continuous past (お〜する + ておる)", jlpt: "N2", exJp: "ボーパラン様ですね。お待ちしておりました。", exHira: "ボーパランさまですね。おまちしておりました。", exEn: "Ah, Mr. Boopalan! We have been expecting you." },
+      "お待ちしておりました": { base: "待つ", hira: "まつ", en: "have been expecting you / waiting for you", grammar: "Humble continuous past (お〜する + ておる)", jlpt: "N2", exJp: "ボーパラン様ですね。お待ちしておりました。", exHira: "ボーパランさまですね。おまちしておりました。", exEn: "Ah, Mr. Boopalan! We have been expecting you." },
+
+      // ちょうだいいたします
+      "ちょうだいいたします": { base: "頂戴する", hira: "ちょうだいする", en: "I gratefully receive it (business card etiquette)", grammar: "Humble business formula when receiving business cards or gifts", jlpt: "N2", exJp: "頂戴いたします。よろしくお願いいたします。", exHira: "ちょうだいいたします。よろしくおねがいいたします。", exEn: "I gratefully receive your card. Pleased to meet you." },
+      "頂戴いたします": { base: "頂戴する", hira: "ちょうだいする", en: "I gratefully receive it (business card etiquette)", grammar: "Humble business formula when receiving business cards or gifts", jlpt: "N2", exJp: "頂戴いたします。よろしくお願いいたします。", exHira: "ちょうだいいたします。よろしくおねがいいたします。", exEn: "I gratefully receive your card. Pleased to meet you." },
+
+      // もうします / 申します
+      "もうします": { base: "申す", hira: "もうす", en: "my name is... / I state (humble)", grammar: "Humble form of 言う (to say / introduce oneself)", jlpt: "N3", exJp: "私、KPITのボーパランと申します。", exHira: "わたくし、ケイピーアイティーのボーパランともうします。", exEn: "I am Boopalan from KPIT." },
+      "申します": { base: "申す", hira: "もうす", en: "my name is... / I state (humble)", grammar: "Humble form of 言う (to say / introduce oneself)", jlpt: "N3", exJp: "私、KPITのボーパランと申します。", exHira: "わたくし、ケイピーアイティーのボーパランともうします。", exEn: "I am Boopalan from KPIT." },
+
+      // お願いしたいのですが
+      "おねがいしたいのですが": { base: "お願いする", hira: "おねがいする", en: "I would like to request... / I have an appointment to see...", grammar: "Polite opening request formula (~たいのですが)", jlpt: "N3", exJp: "開発部の佐藤課長にお願いしたいのですが。", exHira: "かいはつぶのさとうかちょうにおねがいしたいのですが。", exEn: "I have an appointment to see Section Chief Sato of Development." },
+      "お願いしたいのですが": { base: "お願いする", hira: "おねがいする", en: "I would like to request... / I have an appointment to see...", grammar: "Polite opening request formula (~たいのですが)", jlpt: "N3", exJp: "開発部の佐藤課長にお願いしたいのですが。", exHira: "かいはつぶのさとうかちょうにおねがいしたいのですが。", exEn: "I have an appointment to see Section Chief Sato of Development." },
+
+      // 目を通していただけないでしょうか
+      "めをとおしていただけないでしょうか": { base: "目を通す", hira: "めをとおす", en: "could you please look over / glance through this?", grammar: "Cushion request formula (目を通す + いただけないでしょうか)", jlpt: "N2", exJp: "こちらの企画書にお昼までに目を通していただけないでしょうか。", exHira: "こちらのきかくしょにおひるまでにめをとおしていただけないでしょうか。", exEn: "Could you please look over this proposal before noon?" },
+      "目を通していただけないでしょうか": { base: "目を通す", hira: "めをとおす", en: "could you please look over / glance through this?", grammar: "Cushion request formula (目を通す + いただけないでしょうか)", jlpt: "N2", exJp: "こちらの企画書にお昼までに目を通していただけないでしょうか。", exHira: "こちらのきかくしょにおひるまでにめをとおしていただけないでしょうか。", exEn: "Could you please look over this proposal before noon?" },
+
+      // 席を外しております
+      "せきをはずしております": { base: "席を外す", hira: "せきをはずす", en: "is currently away from his/her desk", grammar: "Office receptionist & telephone absence formula", jlpt: "N2", exJp: "田中はただいま席を外しております。", exHira: "たなかはただいませきをはずしております。", exEn: "Mr. Tanaka is currently away from his desk." },
+      "席を外しております": { base: "席を外す", hira: "せきをはずす", en: "is currently away from his/her desk", grammar: "Office receptionist & telephone absence formula", jlpt: "N2", exJp: "田中はただいま席を外しております。", exHira: "たなかはただいませきをはずしております。", exEn: "Mr. Tanaka is currently away from his desk." },
+
+      // お取り次ぎ
+      "おとりつぎいただきたいんですが": { base: "取り次ぐ", hira: "とりつぐ", en: "I would like you to connect me to...", grammar: "Front-desk transfer formula (お取り次ぎ + いただきたいんですが)", jlpt: "N3", exJp: "総務部の皆様にお取り次ぎいただきたいんですが。", exHira: "そうむぶのみなさまにおとりつぎいただきたいんですが。", exEn: "I would like you to connect me to the General Affairs department." },
+      "お取り次ぎいただきたいんですが": { base: "取り次ぐ", hira: "とりつぐ", en: "I would like you to connect me to...", grammar: "Front-desk transfer formula (お取り次ぎ + いただきたいんですが)", jlpt: "N3", exJp: "総務部の皆様にお取り次ぎいただきたいんですが。", exHira: "そうむぶのみなさまにおとりつぎいただきたいんですが。", exEn: "I would like you to connect me to the General Affairs department." },
+
+      // 残業させられました
+      "ざんぎょうさせられました": { base: "残業する", hira: "ざんぎょうする", en: "was forced to work overtime against one's will", grammar: "Causative-Passive form (使役受身: ~させられた)", jlpt: "N3", exJp: "私たちは先輩に残業させられました。", exHira: "わたしたちはせんぱいにざんぎょうさせられました。", exEn: "We were forced to work overtime by our seniors." },
+      "残業させられました": { base: "残業する", hira: "ざんぎょうする", en: "was forced to work overtime against one's will", grammar: "Causative-Passive form (使役受身: ~させられた)", jlpt: "N3", exJp: "私たちは先輩に残業させられました。", exHira: "わたしたちはせんぱいにざんぎょうさせられました。", exEn: "We were forced to work overtime by our seniors." },
+
+      // 承知いたしました
+      "しょうちいたしました": { base: "承知する", hira: "しょうちする", en: "understood / acknowledged (executive formal)", grammar: "Standard business acknowledgment toward clients and superiors", jlpt: "N2", exJp: "承知いたしました。少々お待ちください。", exHira: "しょうちいたしました。しょうしょうおまちください。", exEn: "Understood. Please wait a moment." },
+      "承知いたしました": { base: "承知する", hira: "しょうちする", en: "understood / acknowledged (executive formal)", grammar: "Standard business acknowledgment toward clients and superiors", jlpt: "N2", exJp: "承知いたしました。少々お待ちください。", exHira: "しょうちいたしました。しょうしょうおまちください。", exEn: "Understood. Please wait a moment." }
+    };
+
+    // Algorithmic Morphological De-inflection Engine
+    function deinflectJapanese(cleanText) {
+      if (!cleanText) return null;
+
+      // 1. Direct hit in pre-indexed conjugation lexicon
+      if (JAPANESE_CONJUGATION_LEXICON[cleanText]) {
+        const item = JAPANESE_CONJUGATION_LEXICON[cleanText];
+        return {
+          base: item.base,
+          hira: item.hira,
+          en: item.en,
+          grammar: item.grammar,
+          jlpt: item.jlpt || 'N3',
+          exJp: item.exJp,
+          exHira: item.exHira,
+          exEn: item.exEn
+        };
+      }
+
+      // 2. Rules table for suffixes
+      const rules = [
+        { suf: 'ませんでした', desc: 'Polite Past Negative (丁寧語・過去否定: 〜ませんでした)', tense: 'past_neg' },
+        { suf: 'ておきました', desc: 'Advance Action Past (〜ておきました: action completed in advance)', tense: 'advance_past' },
+        { suf: 'ておきます', desc: 'Advance Action Present (〜ておきます: action done in advance)', tense: 'advance_pres' },
+        { suf: 'ておりました', desc: 'Humble Continuous Past (〜ておりました: humble past state)', tense: 'humble_past' },
+        { suf: 'ております', desc: 'Humble Continuous (〜ております: humble state)', tense: 'humble_pres' },
+        { suf: 'ていただけないでしょうか', desc: 'Cushion Request (〜ていただけないでしょうか: ultra-polite request)', tense: 'request' },
+        { suf: 'ていただけますでしょうか', desc: 'Cushion Request (〜ていただけますでしょうか: ultra-polite request)', tense: 'request' },
+        { suf: 'たいのですが', desc: 'Polite Desiderative Request (〜たいのですが: would like to do...)', tense: 'desire' },
+        { suf: 'たいんです', desc: 'Polite Desiderative (〜たいんです: want to do...)', tense: 'desire' },
+        { suf: 'させられました', desc: 'Causative-Passive Past (使役受身・過去: was forced to do)', tense: 'caus_pass' },
+        { suf: 'させられた', desc: 'Causative-Passive (使役受身: was forced to do)', tense: 'caus_pass' },
+        { suf: 'されました', desc: 'Passive / Causative-Passive (受身・使役受身: was made to do)', tense: 'pass' },
+        { suf: 'ました', desc: 'Polite Past (丁寧語・過去形: 〜ました: did / completed)', tense: 'past' },
+        { suf: 'ません', desc: 'Polite Negative (丁寧語・否定形: 〜ません: do not / will not)', tense: 'neg' },
+        { suf: 'ます', desc: 'Polite Present/Future (丁寧語・現在形: 〜ます: do / will do)', tense: 'pres' }
+      ];
+
+      for (const r of rules) {
+        if (cleanText.endsWith(r.suf)) {
+          const stem = cleanText.slice(0, -r.suf.length);
+          const candidates = [];
+          
+          if (stem.endsWith('し')) {
+            candidates.push(stem.slice(0, -1) + 'す');
+            candidates.push(stem.slice(0, -1) + 'する');
+          } else if (stem.endsWith('き')) {
+            candidates.push(stem.slice(0, -1) + 'く');
+          } else if (stem.endsWith('ぎ')) {
+            candidates.push(stem.slice(0, -1) + 'ぐ');
+          } else if (stem.endsWith('み')) {
+            candidates.push(stem.slice(0, -1) + 'む');
+          } else if (stem.endsWith('び')) {
+            candidates.push(stem.slice(0, -1) + 'ぶ');
+          } else if (stem.endsWith('ち')) {
+            candidates.push(stem.slice(0, -1) + 'つ');
+          } else if (stem.endsWith('り')) {
+            candidates.push(stem.slice(0, -1) + 'る');
+          }
+          candidates.push(stem + 'る'); // Ichidan
+
+          // Check if any candidate exists in database
+          for (const cand of candidates) {
+            for (const d of APP_DATABASE) {
+              for (const v of (d.vocab || [])) {
+                if (v.jp === cand || v.hiragana === cand) {
+                  return {
+                    base: v.jp,
+                    hira: v.hiragana,
+                    en: `${v.en} [${r.desc}]`,
+                    grammar: r.desc,
+                    jlpt: v.jlpt || 'N3'
+                  };
+                }
+              }
+            }
+            if (CURATED_DICT[cand]) {
+              const c = CURATED_DICT[cand];
+              return {
+                base: c.word,
+                hira: c.hiragana,
+                en: `${c.nuance_en || c.nuance} [${r.desc}]`,
+                grammar: r.desc,
+                jlpt: c.jlpt || 'N3'
+              };
+            }
+          }
+        }
+      }
+
+      return null;
+    }
+
     function resolveTextTranslation(originalText) {
       if (!originalText) return null;
       const clean = originalText.replace(/[、。！？「」『』〜（）\(\)\s\r\n\t]/g, '').trim();
       const isEnglishOnly = /^[a-zA-Z0-9\s.,!?'"()~—–:;/\\-]+$/.test(originalText);
 
-      // Check CURATED_DICT
+      // 1. Check De-inflection / Conjugation Lexicon (Crucial for verbs like すごしました, 始めました, 申します, etc.)
+      const deinflected = deinflectJapanese(clean);
+      if (deinflected) {
+        // Also check if this verb appears in any dialogue in APP_DATABASE to provide rich classroom context
+        let dialogueContext = null;
+        for (const d of APP_DATABASE) {
+          for (const k of (d.kaiwa || [])) {
+            for (const line of (k.lines || [])) {
+              const lineJpClean = (line.jp || '').replace(/[、。！？「」『』〜（）\(\)\s]/g, '');
+              const lineHiraClean = (line.hiragana || '').replace(/[、。！？「」『』〜（）\(\)\s]/g, '');
+              if (lineJpClean.includes(clean) || lineHiraClean.includes(clean)) {
+                dialogueContext = {
+                  day: d.day,
+                  title: k.title_jp,
+                  lineJp: line.jp,
+                  lineHira: line.hiragana,
+                  lineEn: line.en
+                };
+                break;
+              }
+            }
+            if (dialogueContext) break;
+          }
+          if (dialogueContext) break;
+        }
+
+        const enrichedEn = dialogueContext 
+          ? `${deinflected.en} • Used in: "${dialogueContext.lineJp}" (${dialogueContext.lineEn})`
+          : deinflected.en;
+
+        return {
+          jp: `${originalText}${deinflected.base && deinflected.base !== originalText ? ` (${deinflected.base})` : ''}`,
+          base: deinflected.base,
+          hira: deinflected.hira || clean,
+          en: enrichedEn,
+          jlpt: deinflected.jlpt || 'N3',
+          source: deinflected.grammar || 'Conjugated Form Analysis',
+          dialogueContext: dialogueContext,
+          examples: deinflected.exJp ? [
+            { jp: deinflected.exJp, hiragana: deinflected.exHira, en: deinflected.exEn }
+          ] : (dialogueContext ? [
+            { jp: dialogueContext.lineJp, hiragana: dialogueContext.lineHira, en: dialogueContext.lineEn }
+          ] : null)
+        };
+      }
+
+      // 2. Check CURATED_DICT
       if (CURATED_DICT[clean] || CURATED_DICT[originalText]) {
         const c = CURATED_DICT[clean] || CURATED_DICT[originalText];
         return {
@@ -9400,15 +9600,18 @@
         };
       }
 
-      // Check APP_DATABASE (d.vocab, d.kaiwa, d.grammar, d.extra_drills, d.memory_map)
+      // 3. Check APP_DATABASE (d.vocab, d.kaiwa, d.grammar, d.extra_drills, d.memory_map)
+      // Searching BOTH Kanji (line.jp) AND Hiragana (line.hiragana)!
       let bestMatch = null;
       let matchScore = 0;
 
       for (const d of APP_DATABASE) {
-        // 1. Check Vocab
+        // A. Vocab search (Kanji, Hiragana, English)
         for (const v of (d.vocab || [])) {
           const vClean = (v.jp || '').replace(/[、。！？「」『』〜（）\(\)\s]/g, '');
-          if (vClean === clean || v.jp === originalText || v.hiragana === clean) {
+          const vHiraClean = (v.hiragana || '').replace(/[、。！？「」『』〜（）\(\)\s]/g, '');
+          
+          if (vClean === clean || v.jp === originalText || vHiraClean === clean) {
             return {
               jp: v.jp,
               hira: v.hiragana,
@@ -9426,7 +9629,7 @@
               source: `Curriculum Vocab (${d.day})`
             };
           }
-          if (clean.length >= 2 && (vClean.includes(clean) || clean.includes(vClean))) {
+          if (clean.length >= 2 && (vClean.includes(clean) || clean.includes(vClean) || vHiraClean.includes(clean))) {
             if (matchScore < 8) {
               matchScore = 8;
               bestMatch = { jp: v.jp, hira: v.hiragana, en: v.en, jlpt: v.jlpt || 'N3', source: `Curriculum Vocab (${d.day})` };
@@ -9434,11 +9637,14 @@
           }
         }
 
-        // 2. Check Kaiwa (48 Dialogues, 224 lines)
+        // B. Kaiwa (48 Dialogues, 224 lines) - Searching BOTH Kanji (line.jp) and Hiragana (line.hiragana)!
         for (const k of (d.kaiwa || [])) {
           for (const line of (k.lines || [])) {
             const lineClean = (line.jp || '').replace(/[、。！？「」『』〜（）\(\)\s]/g, '');
-            if (lineClean === clean || line.jp === originalText) {
+            const lineHiraClean = (line.hiragana || '').replace(/[、。！？「」『』〜（）\(\)\s]/g, '');
+            
+            // Exact match in Kanji or Hiragana
+            if (lineClean === clean || lineHiraClean === clean || line.jp === originalText) {
               return {
                 jp: line.jp,
                 hira: line.hiragana,
@@ -9456,16 +9662,17 @@
                 source: `${d.day} 会話: ${k.title_jp}`
               };
             }
-            if (clean.length >= 4 && (lineClean.includes(clean) || clean.includes(lineClean))) {
+            // Substring match in either Kanji or Hiragana transcript
+            if (clean.length >= 3 && (lineClean.includes(clean) || lineHiraClean.includes(clean))) {
               if (matchScore < 9) {
                 matchScore = 9;
-                bestMatch = { jp: line.jp, hira: line.hiragana, en: line.en, jlpt: 'N3', source: `${d.day} 会話: ${k.title_jp}` };
+                bestMatch = { jp: line.jp, hira: line.hiragana, en: line.en, jlpt: 'N3', source: `${d.day} 会話: ${k.title_jp} (${line.speaker || ''})` };
               }
             }
           }
         }
 
-        // 3. Check Grammar Points
+        // C. Check Grammar Points
         for (const g of (d.grammar || [])) {
           const patClean = (g.pattern || '').replace(/[〜（）\(\)\s]/g, '');
           if (patClean && (clean.includes(patClean) || patClean.includes(clean))) {
@@ -9481,7 +9688,8 @@
             }
           }
           const exClean = (g.example_jp || '').replace(/[、。！？「」『』〜（）\(\)\s]/g, '');
-          if (exClean && (exClean === clean || (clean.length >= 4 && (exClean.includes(clean) || clean.includes(exClean))))) {
+          const exHiraClean = (g.example_hiragana || '').replace(/[、。！？「」『』〜（）\(\)\s]/g, '');
+          if (exClean && (exClean === clean || (clean.length >= 4 && (exClean.includes(clean) || clean.includes(exClean) || exHiraClean.includes(clean))))) {
             return {
               jp: g.example_jp,
               hira: g.example_hiragana,
@@ -9492,10 +9700,11 @@
           }
         }
 
-        // 4. Check Extra Drills
+        // D. Check Extra Drills
         for (const drill of (d.extra_drills || [])) {
           const drillClean = (drill.jp || '').replace(/[、。！？「」『』〜（）\(\)\s]/g, '');
-          if (drillClean === clean || drill.jp === originalText) {
+          const drillHiraClean = (drill.hiragana || '').replace(/[、。！？「」『』〜（）\(\)\s]/g, '');
+          if (drillClean === clean || drillHiraClean === clean || drill.jp === originalText) {
             return {
               jp: drill.jp,
               hira: drill.hiragana,
@@ -9504,7 +9713,7 @@
               source: `Business Drill (${d.day})`
             };
           }
-          if (clean.length >= 4 && (drillClean.includes(clean) || clean.includes(drillClean))) {
+          if (clean.length >= 3 && (drillClean.includes(clean) || drillHiraClean.includes(clean))) {
             if (matchScore < 7) {
               matchScore = 7;
               bestMatch = { jp: drill.jp, hira: drill.hiragana, en: drill.en, jlpt: 'N3', source: `Business Drill (${d.day})` };
@@ -9512,11 +9721,12 @@
           }
         }
 
-        // 5. Check Memory Map Flow & Anchors
+        // E. Check Memory Map Flow & Anchors
         if (d.memory_map) {
           for (const st of (d.memory_map.flow || [])) {
             const stClean = (st.jp || '').replace(/[、。！？「」『』〜（）\(\)\s]/g, '');
-            if (stClean === clean || st.jp === originalText) {
+            const stHiraClean = (st.hira || '').replace(/[、。！？「」『』〜（）\(\)\s]/g, '');
+            if (stClean === clean || stHiraClean === clean || st.jp === originalText) {
               return {
                 jp: st.jp,
                 hira: st.hira,
@@ -9525,7 +9735,7 @@
                 source: `Memory Map Decision Flow (${d.day})`
               };
             }
-            if (clean.length >= 4 && (stClean.includes(clean) || clean.includes(stClean))) {
+            if (clean.length >= 3 && (stClean.includes(clean) || stHiraClean.includes(clean))) {
               if (matchScore < 6) {
                 matchScore = 6;
                 bestMatch = { jp: st.jp, hira: st.hira, en: st.en, jlpt: 'N3', source: `Memory Map Flow (${d.day})` };
@@ -9534,7 +9744,8 @@
           }
           for (const anc of (d.memory_map.golden_anchors || [])) {
             const ancClean = (anc.jp || '').replace(/[〜、。！？「」『』〜（）\(\)\s]/g, '');
-            if (ancClean && (ancClean === clean || clean.includes(ancClean) || ancClean.includes(clean))) {
+            const ancHiraClean = (anc.hira || '').replace(/[〜、。！？「」『』〜（）\(\)\s]/g, '');
+            if (ancClean && (ancClean === clean || ancHiraClean === clean || clean.includes(ancClean) || clean.includes(ancHiraClean))) {
               if (matchScore < 8) {
                 matchScore = 8;
                 bestMatch = { jp: anc.jp, hira: anc.hira, en: anc.en, jlpt: 'N3', source: `Golden Anchor (${d.day})` };
@@ -9546,7 +9757,7 @@
 
       if (bestMatch) return bestMatch;
 
-      // Extract single or multiple kanji characters
+      // 4. Kanji Extraction
       const kanjiChars = Array.from(new Set(originalText.match(/[\u4e00-\u9faf]/g) || []));
       if (kanjiChars.length === 1) {
         const kInfo = KANJI_MAP[kanjiChars[0]] || { meaning: 'Corporate Kanji', jlpt: 'N3', on: '-', kun: '-' };
@@ -9568,11 +9779,11 @@
         };
       }
 
-      // Check sub-vocabulary tokens
+      // 5. Check sub-vocabulary tokens
       const subVocabs = [];
       APP_DATABASE.forEach(d => {
         (d.vocab || []).forEach(v => {
-          if (v.jp && v.jp.length >= 2 && originalText.includes(v.jp)) {
+          if (v.jp && v.jp.length >= 2 && (originalText.includes(v.jp) || (v.hiragana && originalText.includes(v.hiragana)))) {
             subVocabs.push(v);
           }
         });
@@ -9591,13 +9802,11 @@
       return {
         jp: originalText,
         hira: clean,
-        en: `Selected text: ${originalText}`,
+        en: `Expression / Phrase: ${originalText}`,
         jlpt: 'N3',
-        source: 'Selection Analysis'
+        source: 'Phrase Analysis'
       };
     }
-
-    let floatingTextToSpeak = '';
 
     function showFloatingTooltip(rect, info) {
       const tt = document.getElementById('selectionFloatingTooltip');
@@ -9696,8 +9905,9 @@
         }
       });
 
-      // Extract individual Kanji characters
-      const kanjiChars = Array.from(new Set(originalText.match(/[\u4e00-\u9faf]/g) || []));
+      // Extract individual Kanji characters (including base Kanji from de-inflected verbs)
+      const baseTextForKanji = (resolved && resolved.base) ? (originalText + ' ' + resolved.base) : originalText;
+      const kanjiChars = Array.from(new Set(baseTextForKanji.match(/[\u4e00-\u9faf]/g) || []));
       const ranks = { "N1": 5, "N2": 4, "N3": 3, "N4": 2, "N5": 1 };
       const rankNames = ["", "N5", "N4", "N3", "N2", "N1"];
       let maxRank = 2; // Default N4
@@ -9866,19 +10076,34 @@
         `;
       }
 
-      // AI Examples
-      const aiExamples = (data && data.ai_examples) ? data.ai_examples : [
-        {
-          jp: `こちらの件につきまして、${clean}の上で至急ご対応させていただきます。`,
-          hiragana: `こちらのけんにつきまして、${displayHira}のうえでしきゅうごたいおうさせていただきます。`,
-          en: `Regarding this matter, we will urgently respond upon confirming ${clean}.`
-        },
-        {
-          jp: `恐れ入りますが、${clean}について詳しい状況をご教示いただけますでしょうか。`,
-          hiragana: `おそれいりますが、${displayHira}についてくわしいじょうきょうをごきょうじいただけますでしょうか。`,
-          en: `Excuse me, but could you please provide us with more details regarding ${clean}?`
-        }
-      ];
+      // AI & Curriculum Real-World Practical Examples
+      let aiExamples = [];
+      if (resolved && resolved.examples && resolved.examples.length > 0) {
+        aiExamples = resolved.examples;
+      } else if (resolved && resolved.dialogueContext) {
+        aiExamples = [
+          {
+            jp: resolved.dialogueContext.lineJp,
+            hiragana: resolved.dialogueContext.lineHira,
+            en: resolved.dialogueContext.lineEn
+          }
+        ];
+      } else if (data && data.ai_examples) {
+        aiExamples = data.ai_examples;
+      } else {
+        aiExamples = [
+          {
+            jp: `こちらの件につきまして、${clean}の上で至急ご対応させていただきます。`,
+            hiragana: `こちらのけんにつきまして、${displayHira}のうえでしきゅうごたいおうさせていただきます。`,
+            en: `Regarding this matter, we will urgently respond upon confirming ${clean}.`
+          },
+          {
+            jp: `恐れ入りますが、${clean}について詳しい状況をご教示いただけますでしょうか。`,
+            hiragana: `おそれいりますが、${displayHira}についてくわしいじょうきょうをごきょうじいただけますでしょうか。`,
+            en: `Excuse me, but could you please provide us with more details regarding ${clean}?`
+          }
+        ];
+      }
 
       // Final HTML injection with 100% visible high-contrast English banner
       body.innerHTML = `
