@@ -1418,64 +1418,370 @@
       color: #991b1b;
     }
 
-    /* Lightbox Modal */
+    /* Ultra-Sleek Multi-Slide Image Lightbox Modal */
     .lightbox-modal {
       position: fixed;
       inset: 0;
-      background: rgba(0, 0, 0, 0.92);
-      backdrop-filter: blur(12px);
-      z-index: 2000;
+      background: rgba(5, 8, 16, 0.95);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      z-index: 9999;
       display: none;
-      align-items: center;
-      justify-content: center;
-      padding: 24px;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 0;
+      overflow: hidden;
+      user-select: none;
+      transition: opacity 0.25s ease;
     }
 
     .lightbox-modal.is-open {
       display: flex;
     }
 
-    .lightbox-content {
-      max-width: 92vw;
-      max-height: 92vh;
+    /* Top Navigation Toolbar */
+    .lightbox-top-bar {
       display: flex;
-      flex-direction: column;
       align-items: center;
+      justify-content: space-between;
+      padding: 14px 20px;
+      background: linear-gradient(180deg, rgba(11, 15, 25, 0.92) 0%, rgba(11, 15, 25, 0) 100%);
+      z-index: 30;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .lightbox-meta-info {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .lightbox-day-badge {
+      background: linear-gradient(135deg, rgba(99, 102, 241, 0.3), rgba(16, 185, 129, 0.3));
+      border: 1px solid rgba(99, 102, 241, 0.5);
+      color: #a5b4fc;
+      font-size: 0.8rem;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 6px;
+      letter-spacing: 0.04em;
+    }
+
+    .lightbox-counter-badge {
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      color: #f1f5f9;
+      font-size: 0.82rem;
+      font-weight: 700;
+      padding: 4px 12px;
+      border-radius: 20px;
+      font-family: var(--font-code);
+    }
+
+    .lightbox-scope-toggle {
+      background: rgba(16, 185, 129, 0.15);
+      border: 1px solid rgba(16, 185, 129, 0.4);
+      color: #34d399;
+      font-size: 0.76rem;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: all 0.18s ease;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .lightbox-scope-toggle:hover {
+      background: rgba(16, 185, 129, 0.3);
+      border-color: #10b981;
+      transform: translateY(-1px);
+    }
+
+    .lightbox-toolbar-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .lightbox-btn-tool {
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      color: #f1f5f9;
+      font-size: 0.82rem;
+      font-weight: 600;
+      padding: 6px 10px;
+      border-radius: 8px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      transition: all 0.18s ease;
+      text-decoration: none;
+      min-width: 34px;
+      height: 34px;
+    }
+
+    .lightbox-btn-tool:hover {
+      background: rgba(255, 255, 255, 0.18);
+      border-color: rgba(255, 255, 255, 0.35);
+      color: #ffffff;
+      transform: translateY(-1px);
+    }
+
+    .lightbox-close-btn {
+      background: rgba(239, 68, 68, 0.2);
+      border: 1px solid rgba(239, 68, 68, 0.4);
+      color: #fca5a5;
+      font-size: 1.1rem;
+      font-weight: 700;
+      width: 34px;
+      height: 34px;
+      border-radius: 8px;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: all 0.18s ease;
+      margin-left: 4px;
+    }
+
+    .lightbox-close-btn:hover {
+      background: rgba(239, 68, 68, 0.4);
+      color: #ffffff;
+      transform: scale(1.05);
+    }
+
+    /* Main Stage */
+    .lightbox-stage {
+      flex: 1;
       position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      width: 100%;
+      height: calc(100vh - 180px);
+    }
+
+    /* Floating Navigation Arrows (Next / Prev) */
+    .lightbox-nav-btn {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 56px;
+      height: 76px;
+      background: rgba(15, 23, 42, 0.75);
+      border: 1.5px solid rgba(255, 255, 255, 0.2);
+      backdrop-filter: blur(10px);
+      color: #ffffff;
+      font-size: 1.9rem;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+      z-index: 25;
+      border-radius: 12px;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+    }
+
+    .lightbox-nav-btn.prev-btn {
+      left: 20px;
+    }
+
+    .lightbox-nav-btn.next-btn {
+      right: 20px;
+      background: linear-gradient(135deg, rgba(16, 185, 129, 0.3), rgba(99, 102, 241, 0.4));
+      border-color: rgba(16, 185, 129, 0.5);
+    }
+
+    .lightbox-nav-btn:hover {
+      background: rgba(99, 102, 241, 0.6);
+      border-color: #6366f1;
+      transform: translateY(-50%) scale(1.08);
+      box-shadow: 0 12px 30px rgba(99, 102, 241, 0.4);
+    }
+
+    .lightbox-nav-btn.next-btn:hover {
+      background: linear-gradient(135deg, rgba(16, 185, 129, 0.7), rgba(99, 102, 241, 0.7));
+      border-color: #10b981;
+      box-shadow: 0 12px 32px rgba(16, 185, 129, 0.5);
+    }
+
+    .lightbox-nav-btn:active {
+      transform: translateY(-50%) scale(0.95);
+    }
+
+    .lightbox-image-viewport {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      cursor: grab;
+      position: relative;
+    }
+
+    .lightbox-image-viewport.is-dragging {
+      cursor: grabbing;
     }
 
     .lightbox-img {
       max-width: 90vw;
-      max-height: 80vh;
-      border-radius: 12px;
-      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.8);
-      border: 1px solid var(--card-border);
+      max-height: calc(100vh - 215px);
+      border-radius: 10px;
+      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.85);
+      border: 1px solid rgba(255, 255, 255, 0.14);
       object-fit: contain;
+      transition: transform 0.15s ease-out, opacity 0.2s ease;
+      transform-origin: center center;
+    }
+
+    .lightbox-loading-spinner {
+      position: absolute;
+      color: #94a3b8;
+      font-size: 0.9rem;
+      display: none;
+    }
+
+    /* Bottom Caption & Thumbnail Tray */
+    .lightbox-bottom-tray {
+      background: linear-gradient(0deg, rgba(11, 15, 25, 0.96) 0%, rgba(11, 15, 25, 0.8) 85%, rgba(11, 15, 25, 0) 100%);
+      padding: 10px 20px 14px 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      z-index: 30;
+    }
+
+    .lightbox-caption-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+    }
+
+    .lightbox-title-box {
+      flex: 1;
+      min-width: 0;
     }
 
     .lightbox-caption {
-      margin-top: 14px;
-      color: #f8fafc;
-      font-size: 0.95rem;
-      font-weight: 600;
-      text-align: center;
+      color: #ffffff;
+      font-size: 1.05rem;
+      font-weight: 700;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      font-family: var(--font-display);
     }
 
-    .lightbox-close {
-      position: absolute;
-      top: -40px;
-      right: 0;
-      background: rgba(255, 255, 255, 0.15);
-      border: none;
-      color: white;
-      font-size: 1.4rem;
+    .lightbox-filename {
+      color: #94a3b8;
+      font-size: 0.74rem;
+      font-family: var(--font-code);
+      margin-top: 2px;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .lightbox-notes-toggle {
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      color: #cbd5e1;
+      font-size: 0.75rem;
+      font-weight: 600;
+      padding: 4px 10px;
+      border-radius: 6px;
       cursor: pointer;
-      width: 36px;
-      height: 36px;
-      border-radius: 50%;
+      white-space: nowrap;
+      transition: all 0.18s ease;
+    }
+
+    .lightbox-notes-toggle:hover {
+      background: rgba(255, 255, 255, 0.16);
+      color: #ffffff;
+    }
+
+    .lightbox-ocr-drawer {
+      background: rgba(15, 23, 42, 0.9);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 8px;
+      padding: 8px 12px;
+      max-height: 70px;
+      overflow-y: auto;
+    }
+
+    .lightbox-ocr-text {
+      color: #e2e8f0;
+      font-size: 0.8rem;
+      line-height: 1.45;
+    }
+
+    /* Thumbnail Carousel Strip */
+    .lightbox-thumb-strip {
       display: flex;
       align-items: center;
-      justify-content: center;
+      gap: 8px;
+      overflow-x: auto;
+      padding: 6px 2px;
+      scrollbar-width: thin;
+      scrollbar-color: rgba(255,255,255,0.2) transparent;
+    }
+
+    .lightbox-thumb-item {
+      width: 58px;
+      height: 40px;
+      border-radius: 6px;
+      border: 2px solid transparent;
+      overflow: hidden;
+      cursor: pointer;
+      flex-shrink: 0;
+      opacity: 0.55;
+      transition: all 0.18s ease;
+      background: #1e293b;
+    }
+
+    .lightbox-thumb-item img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .lightbox-thumb-item:hover {
+      opacity: 0.9;
+      transform: scale(1.05);
+    }
+
+    .lightbox-thumb-item.is-active {
+      opacity: 1;
+      border-color: #10b981;
+      box-shadow: 0 0 10px rgba(16, 185, 129, 0.6);
+      transform: scale(1.08);
+    }
+
+    /* Mobile Adaptations */
+    @media (max-width: 640px) {
+      .lightbox-nav-btn {
+        width: 44px;
+        height: 60px;
+        font-size: 1.4rem;
+      }
+      .lightbox-nav-btn.prev-btn { left: 8px; }
+      .lightbox-nav-btn.next-btn { right: 8px; }
+      .lightbox-img {
+        max-width: 96vw;
+        max-height: calc(100vh - 230px);
+      }
+      .lightbox-top-bar { padding: 10px 14px; }
+      .lightbox-bottom-tray { padding: 8px 14px 12px 14px; }
+      .lightbox-thumb-item { width: 50px; height: 34px; }
     }
 
     /* Sleek Vocabulary Table */
@@ -3150,17 +3456,79 @@
     </div>
   </div>
 
-  <!-- Image Lightbox Modal -->
-  <div class="lightbox-modal" id="imageLightbox" onclick="closeLightbox(event)">
-    <div class="lightbox-content">
-      <button class="lightbox-close" onclick="closeLightbox()">✕</button>
-      <img id="lightboxImg" class="lightbox-img" src="" alt="Class Slide">
-      <div id="lightboxCaption" class="lightbox-caption">Slide Title</div>
+  <!-- Enhanced Multi-Slide Image Lightbox Modal with Next / Prev Navigation -->
+  <div class="lightbox-modal" id="imageLightbox" onclick="handleLightboxBackdropClick(event)">
+    <!-- Top Floating Toolbar Strip -->
+    <div class="lightbox-top-bar" onclick="event.stopPropagation()">
+      <div class="lightbox-meta-info">
+        <span class="lightbox-day-badge" id="lightboxDayBadge">Day 1</span>
+        <span class="lightbox-counter-badge" id="lightboxCounter">1 / 6</span>
+        <span class="lightbox-scope-toggle" id="lightboxScopeToggle" onclick="toggleLightboxScope()" title="Switch between Current Day and All 60 Slides">
+          📁 Current Day Slides
+        </span>
+      </div>
+
+      <div class="lightbox-toolbar-actions">
+        <!-- Zoom Controls -->
+        <button class="lightbox-btn-tool" onclick="zoomLightbox(-0.25)" title="Zoom Out (-)">🔍−</button>
+        <button class="lightbox-btn-tool" id="lightboxZoomLevel" onclick="resetLightboxZoom()" title="Reset Zoom (100%)">100%</button>
+        <button class="lightbox-btn-tool" onclick="zoomLightbox(0.25)" title="Zoom In (+)">🔍+</button>
+        
+        <!-- Speech Audio for Notes -->
+        <button class="lightbox-btn-tool" id="lightboxSpeakBtn" onclick="speakCurrentSlide()" title="Listen to slide title with Neural JP Voice">🔊</button>
+        
+        <!-- Open Full Image in New Tab -->
+        <a class="lightbox-btn-tool" id="lightboxOpenLink" href="#" target="_blank" title="Open full resolution image in new tab">↗</a>
+        
+        <!-- Close Button -->
+        <button class="lightbox-close-btn" onclick="closeLightbox()" title="Close Viewer (Esc)">✕</button>
+      </div>
+    </div>
+
+    <!-- Main Stage with Image & Prominent Prev/Next Navigation Controls -->
+    <div class="lightbox-stage" onclick="event.stopPropagation()">
+      <!-- Previous Button -->
+      <button class="lightbox-nav-btn prev-btn" id="lightboxPrevBtn" onclick="prevLightboxImage()" title="Previous Image (← Left Arrow / K)">
+        <span>❮</span>
+      </button>
+
+      <!-- Image Viewport & Scaler Container -->
+      <div class="lightbox-image-viewport" id="lightboxViewport" onmousedown="startDragZoom(event)">
+        <img id="lightboxImg" class="lightbox-img" src="" alt="Class Slide" onload="onLightboxImgLoaded()">
+        <div class="lightbox-loading-spinner" id="lightboxSpinner">Loading slide...</div>
+      </div>
+
+      <!-- NEXT BUTTON (PROMINENT!) -->
+      <button class="lightbox-nav-btn next-btn" id="lightboxNextBtn" onclick="nextLightboxImage()" title="Next Image (→ Right Arrow / Space / J)">
+        <span>❯</span>
+      </button>
+    </div>
+
+    <!-- Bottom Caption & Quick-Jump Thumbnail Strip -->
+    <div class="lightbox-bottom-tray" onclick="event.stopPropagation()">
+      <div class="lightbox-caption-row">
+        <div class="lightbox-title-box">
+          <div id="lightboxCaption" class="lightbox-caption">Slide Title</div>
+          <div id="lightboxFilename" class="lightbox-filename">Screenshot_2026.png</div>
+        </div>
+        <div id="lightboxNotesToggle" class="lightbox-notes-toggle" onclick="toggleLightboxNotes()">
+          📝 OCR Notes <span id="notesArrow">▼</span>
+        </div>
+      </div>
+
+      <!-- Expandable OCR Notes Drawer -->
+      <div class="lightbox-ocr-drawer" id="lightboxOcrDrawer" style="display:none;">
+        <div id="lightboxOcrText" class="lightbox-ocr-text">Classroom slide notes and recognized text...</div>
+      </div>
+
+      <!-- Thumbnail Carousel Strip -->
+      <div class="lightbox-thumb-strip" id="lightboxThumbStrip">
+        <!-- Rendered by JS -->
+      </div>
     </div>
   </div>
 
-  
-  <!-- 2-Day Master Study Plan Modal -->
+    <!-- 2-Day Master Study Plan Modal -->
   <div class="modal-backdrop" id="studyPlanModalBackdrop">
     <div class="modal-window" style="max-width: 960px;">
       <div class="modal-header-strip">
@@ -4522,21 +4890,383 @@
       }, 2400);
     }
 
-    // Lightbox Controls
-    function openLightbox(src, title) {
-      const modal = document.getElementById('imageLightbox');
-      const img = document.getElementById('lightboxImg');
-      const cap = document.getElementById('lightboxCaption');
-      img.src = src;
-      cap.innerText = title;
-      modal.classList.add('is-open');
+    // ==========================================
+    // Multi-Slide Classroom Image Lightbox Controller
+    // Full Next/Prev Navigation, Zoom, Thumbnails & Gestures
+    // ==========================================
+    let lightboxSlides = [];         // Active list of slides in viewer
+    let lightboxCurrentIndex = 0;    // Active slide index
+    let lightboxScope = 'day';       // 'day' | 'all'
+    let lightboxZoom = 1.0;          // Current zoom level
+    let lightboxPanX = 0;            // Panning X
+    let lightboxPanY = 0;            // Panning Y
+    let isLightboxDragging = false;
+    let dragStartX = 0;
+    let dragStartY = 0;
+    let touchStartX = 0;
+    let touchStartY = 0;
+
+    // Build master index of all 60 screenshots from APP_DATABASE
+    function getAllCurriculumSlides() {
+      const all = [];
+      if (typeof APP_DATABASE === 'undefined' || !APP_DATABASE) return all;
+      APP_DATABASE.forEach((d, dIdx) => {
+        (d.screenshots || []).forEach((sc, sIdx) => {
+          all.push({
+            dayIdx: dIdx,
+            dayId: d.id,
+            dayTitle: `Day ${dIdx + 1} (${d.id})`,
+            slideIdxInDay: sIdx,
+            totalInDay: d.screenshots.length,
+            rel_path: sc.rel_path,
+            title: sc.title || `Day ${dIdx + 1} Slide ${sIdx + 1}`,
+            original_filename: sc.original_filename || '',
+            preview_text: sc.preview_text || ''
+          });
+        });
+      });
+      return all;
     }
 
-    function closeLightbox(e) {
-      if (!e || e.target.id === 'imageLightbox' || e.target.classList.contains('lightbox-close')) {
-        document.getElementById('imageLightbox').classList.remove('is-open');
+    // Get slides for a specific day
+    function getDaySlides(dayIdOrIdx) {
+      if (typeof APP_DATABASE === 'undefined' || !APP_DATABASE) return [];
+      let targetDay = null;
+      let dayIdx = 0;
+      if (typeof dayIdOrIdx === 'number') {
+        dayIdx = dayIdOrIdx;
+        targetDay = APP_DATABASE[dayIdx];
+      } else {
+        dayIdx = APP_DATABASE.findIndex(d => d.id === dayIdOrIdx);
+        if (dayIdx >= 0) targetDay = APP_DATABASE[dayIdx];
+      }
+      if (!targetDay) targetDay = APP_DATABASE[0];
+
+      return (targetDay.screenshots || []).map((sc, sIdx) => ({
+        dayIdx: dayIdx,
+        dayId: targetDay.id,
+        dayTitle: `Day ${dayIdx + 1} (${targetDay.id})`,
+        slideIdxInDay: sIdx,
+        totalInDay: targetDay.screenshots.length,
+        rel_path: sc.rel_path,
+        title: sc.title || `Day ${dayIdx + 1} Slide ${sIdx + 1}`,
+        original_filename: sc.original_filename || '',
+        preview_text: sc.preview_text || ''
+      }));
+    }
+
+    // Open Lightbox: supports opening by (src, title) or (src, title, index, dayId)
+    function openLightbox(src, title, index, dayId) {
+      const modal = document.getElementById('imageLightbox');
+      if (!modal) return;
+
+      const currentActiveDayId = dayId || (typeof activeDayId !== 'undefined' ? activeDayId : (APP_DATABASE[0] ? APP_DATABASE[0].id : ''));
+      
+      // Setup slide list based on scope
+      if (lightboxScope === 'all') {
+        lightboxSlides = getAllCurriculumSlides();
+      } else {
+        lightboxSlides = getDaySlides(currentActiveDayId);
+      }
+
+      // If current day has no slides or only 1, fallback to all slides
+      if (!lightboxSlides || lightboxSlides.length === 0) {
+        lightboxSlides = getAllCurriculumSlides();
+        lightboxScope = 'all';
+      }
+
+      // Find initial slide index
+      let targetIdx = -1;
+      if (typeof index === 'number' && index >= 0 && index < lightboxSlides.length) {
+        targetIdx = index;
+      } else if (src) {
+        targetIdx = lightboxSlides.findIndex(s => s.rel_path === src || s.rel_path.endsWith(src) || src.endsWith(s.rel_path));
+      }
+
+      if (targetIdx === -1) {
+        // Search in all curriculum if not found in day scope
+        const all = getAllCurriculumSlides();
+        const globalIdx = all.findIndex(s => s.rel_path === src || s.rel_path.endsWith(src) || src.endsWith(s.rel_path));
+        if (globalIdx !== -1) {
+          lightboxSlides = all;
+          lightboxScope = 'all';
+          targetIdx = globalIdx;
+        } else {
+          targetIdx = 0;
+        }
+      }
+
+      lightboxCurrentIndex = Math.max(0, targetIdx);
+      resetLightboxZoom();
+      renderCurrentLightboxSlide();
+      modal.classList.add('is-open');
+      document.body.style.overflow = 'hidden'; // Prevent background scroll
+    }
+
+    function renderCurrentLightboxSlide() {
+      if (!lightboxSlides || lightboxSlides.length === 0) return;
+      if (lightboxCurrentIndex < 0) lightboxCurrentIndex = 0;
+      if (lightboxCurrentIndex >= lightboxSlides.length) lightboxCurrentIndex = lightboxSlides.length - 1;
+
+      const slide = lightboxSlides[lightboxCurrentIndex];
+      const img = document.getElementById('lightboxImg');
+      const cap = document.getElementById('lightboxCaption');
+      const filename = document.getElementById('lightboxFilename');
+      const counter = document.getElementById('lightboxCounter');
+      const dayBadge = document.getElementById('lightboxDayBadge');
+      const scopeToggle = document.getElementById('lightboxScopeToggle');
+      const ocrText = document.getElementById('lightboxOcrText');
+      const openLink = document.getElementById('lightboxOpenLink');
+
+      if (img) {
+        img.style.opacity = '0.5';
+        img.src = slide.rel_path;
+        img.alt = slide.title;
+      }
+      if (cap) cap.innerText = slide.title || 'Classroom Whiteboard Slide';
+      if (filename) filename.innerText = slide.original_filename || slide.rel_path.split('/').pop();
+      if (counter) counter.innerText = `${lightboxCurrentIndex + 1} / ${lightboxSlides.length}`;
+      if (dayBadge) dayBadge.innerText = slide.dayTitle;
+      if (scopeToggle) {
+        scopeToggle.innerText = lightboxScope === 'day' ? '📁 Current Day Slides' : '🌐 All 60 Slides';
+        scopeToggle.title = lightboxScope === 'day' ? 'Click to browse all 60 slides across all days' : 'Click to restrict to current day slides';
+      }
+      if (ocrText) ocrText.innerText = slide.preview_text || 'No additional OCR notes available for this slide.';
+      if (openLink) openLink.href = slide.rel_path;
+
+      renderLightboxThumbnails();
+      resetLightboxZoom();
+    }
+
+    function onLightboxImgLoaded() {
+      const img = document.getElementById('lightboxImg');
+      if (img) img.style.opacity = '1';
+    }
+
+    // NEXT IMAGE (User's primary request!)
+    function nextLightboxImage() {
+      if (!lightboxSlides || lightboxSlides.length === 0) return;
+      if (lightboxCurrentIndex < lightboxSlides.length - 1) {
+        lightboxCurrentIndex++;
+      } else {
+        // Loop back to start or notify
+        if (lightboxScope === 'day') {
+          showToast('↺ Day slides looped to start (or switch to "All 60 Slides" to continue)');
+        }
+        lightboxCurrentIndex = 0;
+      }
+      renderCurrentLightboxSlide();
+    }
+
+    // PREVIOUS IMAGE
+    function prevLightboxImage() {
+      if (!lightboxSlides || lightboxSlides.length === 0) return;
+      if (lightboxCurrentIndex > 0) {
+        lightboxCurrentIndex--;
+      } else {
+        lightboxCurrentIndex = lightboxSlides.length - 1;
+      }
+      renderCurrentLightboxSlide();
+    }
+
+    // Toggle Scope between Current Day & All 60 Slides
+    function toggleLightboxScope() {
+      const currentSlide = lightboxSlides[lightboxCurrentIndex];
+      const currentRel = currentSlide ? currentSlide.rel_path : '';
+
+      if (lightboxScope === 'day') {
+        lightboxScope = 'all';
+        lightboxSlides = getAllCurriculumSlides();
+        showToast('🌐 Switched to All 60 Curriculum Slides');
+      } else {
+        lightboxScope = 'day';
+        const dayId = currentSlide ? currentSlide.dayId : (typeof activeDayId !== 'undefined' ? activeDayId : APP_DATABASE[0].id);
+        lightboxSlides = getDaySlides(dayId);
+        showToast(`📁 Switched to Day Slides (${lightboxSlides.length} slides)`);
+      }
+
+      // Re-anchor active index
+      if (currentRel) {
+        const found = lightboxSlides.findIndex(s => s.rel_path === currentRel);
+        if (found !== -1) lightboxCurrentIndex = found;
+        else lightboxCurrentIndex = 0;
+      } else {
+        lightboxCurrentIndex = 0;
+      }
+      renderCurrentLightboxSlide();
+    }
+
+    // Render Thumbnail Strip
+    function renderLightboxThumbnails() {
+      const strip = document.getElementById('lightboxThumbStrip');
+      if (!strip || !lightboxSlides) return;
+
+      let html = '';
+      lightboxSlides.forEach((s, idx) => {
+        const isActive = idx === lightboxCurrentIndex ? 'is-active' : '';
+        html += `
+          <div class="lightbox-thumb-item ${isActive}" onclick="jumpToLightboxSlide(${idx})" title="Slide ${idx + 1}: ${s.title.replace(/"/g, '&quot;')}">
+            <img src="${s.rel_path}" alt="Thumb ${idx + 1}" loading="lazy" onerror="this.src='https://placehold.co/100x70/1e293b/94a3b8?text=${idx+1}'">
+          </div>
+        `;
+      });
+      strip.innerHTML = html;
+
+      // Auto-scroll active thumbnail into view
+      setTimeout(() => {
+        const activeThumb = strip.querySelector('.lightbox-thumb-item.is-active');
+        if (activeThumb) {
+          activeThumb.scrollIntoView({ behavior: 'smooth', inline: 'center', block: 'nearest' });
+        }
+      }, 50);
+    }
+
+    function jumpToLightboxSlide(idx) {
+      if (idx >= 0 && idx < lightboxSlides.length) {
+        lightboxCurrentIndex = idx;
+        renderCurrentLightboxSlide();
       }
     }
+
+    // Zoom & Pan Handlers
+    function zoomLightbox(delta) {
+      lightboxZoom = Math.min(3.0, Math.max(0.6, lightboxZoom + delta));
+      applyLightboxTransform();
+    }
+
+    function resetLightboxZoom() {
+      lightboxZoom = 1.0;
+      lightboxPanX = 0;
+      lightboxPanY = 0;
+      applyLightboxTransform();
+    }
+
+    function applyLightboxTransform() {
+      const img = document.getElementById('lightboxImg');
+      const zoomBadge = document.getElementById('lightboxZoomLevel');
+      if (img) {
+        img.style.transform = `translate(${lightboxPanX}px, ${lightboxPanY}px) scale(${lightboxZoom})`;
+      }
+      if (zoomBadge) {
+        zoomBadge.innerText = `${Math.round(lightboxZoom * 100)}%`;
+      }
+    }
+
+    function startDragZoom(e) {
+      if (lightboxZoom <= 1.0) return;
+      isLightboxDragging = true;
+      dragStartX = e.clientX - lightboxPanX;
+      dragStartY = e.clientY - lightboxPanY;
+      const vp = document.getElementById('lightboxViewport');
+      if (vp) vp.classList.add('is-dragging');
+    }
+
+    window.addEventListener('mousemove', (e) => {
+      if (!isLightboxDragging) return;
+      lightboxPanX = e.clientX - dragStartX;
+      lightboxPanY = e.clientY - dragStartY;
+      applyLightboxTransform();
+    });
+
+    window.addEventListener('mouseup', () => {
+      isLightboxDragging = false;
+      const vp = document.getElementById('lightboxViewport');
+      if (vp) vp.classList.remove('is-dragging');
+    });
+
+    // Close Lightbox
+    function closeLightbox(e) {
+      const modal = document.getElementById('imageLightbox');
+      if (modal) {
+        modal.classList.remove('is-open');
+        document.body.style.overflow = '';
+        resetLightboxZoom();
+      }
+    }
+
+    function handleLightboxBackdropClick(e) {
+      if (e.target.id === 'imageLightbox' || e.target.classList.contains('lightbox-stage') || e.target.classList.contains('lightbox-image-viewport')) {
+        closeLightbox();
+      }
+    }
+
+    // Toggle OCR Notes Drawer
+    function toggleLightboxNotes() {
+      const drawer = document.getElementById('lightboxOcrDrawer');
+      const arrow = document.getElementById('notesArrow');
+      if (drawer) {
+        const isHidden = drawer.style.display === 'none';
+        drawer.style.display = isHidden ? 'block' : 'none';
+        if (arrow) arrow.innerText = isHidden ? '▲' : '▼';
+      }
+    }
+
+    // Speak slide title / notes with Neural Voice
+    function speakCurrentSlide() {
+      if (!lightboxSlides || !lightboxSlides[lightboxCurrentIndex]) return;
+      const slide = lightboxSlides[lightboxCurrentIndex];
+      const textToSpeak = slide.title + '。 ' + (slide.preview_text ? slide.preview_text.split('·')[0] : '');
+      if (typeof speakJP === 'function') {
+        speakJP(textToSpeak);
+      }
+    }
+
+    // Keyboard Navigation: Arrow Keys (Next / Prev), Space, Esc
+    window.addEventListener('keydown', (e) => {
+      const modal = document.getElementById('imageLightbox');
+      if (!modal || !modal.classList.contains('is-open')) return;
+
+      if (e.key === 'ArrowRight' || e.key === ' ' || e.key.toLowerCase() === 'j') {
+        e.preventDefault();
+        nextLightboxImage();
+      } else if (e.key === 'ArrowLeft' || e.key.toLowerCase() === 'k') {
+        e.preventDefault();
+        prevLightboxImage();
+      } else if (e.key === 'Escape') {
+        e.preventDefault();
+        closeLightbox();
+      } else if (e.key === '+' || e.key === '=') {
+        e.preventDefault();
+        zoomLightbox(0.25);
+      } else if (e.key === '-') {
+        e.preventDefault();
+        zoomLightbox(-0.25);
+      } else if (e.key === '0') {
+        e.preventDefault();
+        resetLightboxZoom();
+      }
+    });
+
+    // Touch Swipe Navigation for Mobile Devices
+    window.addEventListener('touchstart', (e) => {
+      const modal = document.getElementById('imageLightbox');
+      if (!modal || !modal.classList.contains('is-open')) return;
+      if (e.touches && e.touches.length === 1) {
+        touchStartX = e.touches[0].clientX;
+        touchStartY = e.touches[0].clientY;
+      }
+    }, { passive: true });
+
+    window.addEventListener('touchend', (e) => {
+      const modal = document.getElementById('imageLightbox');
+      if (!modal || !modal.classList.contains('is-open')) return;
+      if (lightboxZoom > 1.1) return; // Don't swipe while zoomed in
+      if (!e.changedTouches || e.changedTouches.length === 0) return;
+
+      const diffX = e.changedTouches[0].clientX - touchStartX;
+      const diffY = e.changedTouches[0].clientY - touchStartY;
+
+      // Only trigger horizontal swipe if movement is predominantly horizontal and > 40px
+      if (Math.abs(diffX) > 40 && Math.abs(diffX) > Math.abs(diffY) * 1.4) {
+        if (diffX < 0) {
+          // Swiped left ➔ Next image!
+          nextLightboxImage();
+        } else {
+          // Swiped right ➔ Previous image!
+          prevLightboxImage();
+        }
+      }
+    }, { passive: true });
 
     // Interactive Pill Drawer Toggle
     function togglePill(el) {
@@ -11102,10 +11832,10 @@
           </div>
           <div class="screenshots-grid">
         `;
-        day.screenshots.forEach(sc => {
+        day.screenshots.forEach((sc, idx) => {
           const cleanTitle = sc.title.replace(/'/g, "\\'");
           html += `
-            <div class="screenshot-card" onclick="openLightbox('${sc.rel_path}', '${cleanTitle}')">
+            <div class="screenshot-card" onclick="openLightbox('${sc.rel_path}', '${cleanTitle}', ${idx}, '${day.id}')">
               <div class="screenshot-thumb-box">
                 <img src="${sc.rel_path}" alt="${sc.title}" loading="lazy" onerror="this.src='https://placehold.co/400x250/1e293b/94a3b8?text=Class+Slide'">
                 <div class="screenshot-zoom-overlay">
