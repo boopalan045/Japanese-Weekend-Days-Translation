@@ -3180,6 +3180,91 @@
       color: #022c22;
     }
 
+    /* Star & Save Vocab System */
+    .saved-vocab-nav-btn {
+      background: rgba(245, 158, 11, 0.12) !important;
+      border: 1px solid rgba(245, 158, 11, 0.45) !important;
+      color: #fbbf24 !important;
+      font-weight: 700 !important;
+      display: inline-flex !important;
+      align-items: center;
+      gap: 6px;
+      transition: all 0.2s ease;
+    }
+    .saved-vocab-nav-btn:hover {
+      background: rgba(245, 158, 11, 0.25) !important;
+      border-color: #f59e0b !important;
+      color: #fef3c7 !important;
+      transform: translateY(-1px);
+      box-shadow: 0 4px 14px rgba(245, 158, 11, 0.3);
+    }
+
+    .btn-star-row {
+      background: transparent;
+      border: none;
+      font-size: 1.15rem;
+      cursor: pointer;
+      padding: 3px 6px;
+      border-radius: 6px;
+      line-height: 1;
+      color: var(--text-dim);
+      transition: transform 0.15s ease, filter 0.15s ease, color 0.15s ease;
+    }
+    .btn-star-row:hover {
+      transform: scale(1.3);
+      filter: drop-shadow(0 0 6px rgba(245, 158, 11, 0.8));
+      color: #fbbf24;
+    }
+    .btn-star-row.is-starred {
+      color: #fbbf24;
+      filter: drop-shadow(0 0 4px rgba(245, 158, 11, 0.5));
+    }
+
+    .btn-star-inspector {
+      background: rgba(245, 158, 11, 0.15);
+      border: 1px solid rgba(245, 158, 11, 0.45);
+      color: #fbbf24;
+      font-weight: 700;
+      font-size: 0.78rem;
+      padding: 5px 12px;
+      border-radius: var(--radius-full);
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      transition: all 0.18s ease;
+    }
+    .btn-star-inspector:hover {
+      background: rgba(245, 158, 11, 0.28);
+      border-color: #f59e0b;
+      transform: translateY(-1px);
+    }
+    .btn-star-inspector.is-starred {
+      background: linear-gradient(135deg, rgba(245, 158, 11, 0.4), rgba(217, 119, 6, 0.5));
+      border-color: #f59e0b;
+      color: #ffffff;
+      box-shadow: 0 0 10px rgba(245, 158, 11, 0.35);
+    }
+
+    .sft-star-btn {
+      background: rgba(245, 158, 11, 0.2);
+      border: 1px solid rgba(245, 158, 11, 0.5);
+      color: #fbbf24;
+      font-size: 0.72rem;
+      font-weight: 700;
+      padding: 3px 8px;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .sft-star-btn:hover {
+      background: rgba(245, 158, 11, 0.35);
+      color: #ffffff;
+    }
+    .sft-star-btn.is-starred {
+      background: #f59e0b;
+      color: #000000;
+    }
   </style>
 </head>
 <body>
@@ -3210,6 +3295,12 @@
 
       <button class="nav-btn hub-btn" onclick="openVocabModal()">
         📚 Vocab Hub (228)
+      </button>
+
+      <!-- Starred / Saved Vocabulary Navigation Button -->
+      <button class="nav-btn saved-vocab-nav-btn" onclick="openStarredVocabModal()" title="保存したお気に入り単語一覧 (Saved / Starred Vocab)">
+        <span style="color:#fbbf24; font-size:1.05rem;">⭐</span>
+        <span id="headerSavedCount">Saved (0)</span>
       </button>
 
       <!-- Global Romaji Toggle (Default: Hidden everywhere) -->
@@ -3418,8 +3509,11 @@
         <div style="display:flex; gap:10px; align-items:center; flex-wrap:wrap;">
           <input type="text" id="modalSearchInput" placeholder="Filter by Kanji, Hiragana, English..." oninput="filterModalVocab(this.value)" style="background:var(--card-bg); border:1px solid var(--card-border); color:var(--text-hero); padding:7px 14px; border-radius:var(--radius-full); width:260px; font-size:0.84rem; font-family:var(--font-sans);">
           
-          <div class="modal-jlpt-strip" style="display:flex; gap:5px; align-items:center;">
-            <button class="filter-tab active" data-lvl="all" onclick="setModalJlptFilter('all')">All (226)</button>
+          <div class="modal-jlpt-strip" style="display:flex; gap:5px; align-items:center; flex-wrap:wrap;">
+            <button class="filter-tab active" data-lvl="all" onclick="setModalJlptFilter('all')">All</button>
+            <button class="filter-tab" data-lvl="starred" onclick="setModalJlptFilter('starred')" style="color:#fbbf24; border-color:rgba(245,158,11,0.5); font-weight:700;">
+              ⭐ Saved (<span id="modalStarredCount">0</span>)
+            </button>
             <button class="filter-tab" data-lvl="N5" onclick="setModalJlptFilter('N5')">N5</button>
             <button class="filter-tab" data-lvl="N4" onclick="setModalJlptFilter('N4')">N4</button>
             <button class="filter-tab" data-lvl="N3" onclick="setModalJlptFilter('N3')">N3</button>
@@ -10748,6 +10842,12 @@
       if (!tt || !info) return;
 
       floatingTextToSpeak = info.jp || '';
+      const isWordStarred = isVocabStarred(floatingTextToSpeak);
+      const sftStarBtn = document.getElementById('sftStarBtn');
+      if (sftStarBtn) {
+        sftStarBtn.innerHTML = isWordStarred ? '⭐ 保存済' : '☆ 保存';
+        sftStarBtn.classList.toggle('is-starred', isWordStarred);
+      }
 
       document.getElementById('sftBadge').textContent = info.jlpt ? `JLPT ${info.jlpt}` : 'JLPT N3';
       document.getElementById('sftHira').textContent = info.hira || info.jp || '';
@@ -10796,6 +10896,7 @@
     }
 
     function inspectWord(rawText, hintHira, hintEn, options = {}) {
+      currentInspectedWord = String(rawText || '').trim();
       if (!rawText) return;
       const originalText = String(rawText).trim();
       if (!originalText) return;
@@ -11048,9 +11149,14 @@
               <span class="jlpt-badge ${jlptClass}">JLPT ${determinedJlpt}</span>
               ${sourceBadge}
             </div>
-            <button class="btn-sound" onclick="speakJP('${audioSpeakTarget}')" title="音声再生">
-              🔊 聴く (Listen)
-            </button>
+            <div style="display:flex; align-items:center; gap:6px;">
+              <button class="btn-star-inspector ${isVocabStarred(clean) ? 'is-starred' : ''}" id="inspectorStarBtn" onclick="toggleStarFromInspector('${clean}', '${(displayHira || '').replace(/'/g, "\\'")}', '${primaryEnglish.replace(/'/g, "\\'")}', '${determinedJlpt}')" title="${isVocabStarred(clean) ? 'お気に入りから解除 (Unstar)' : '単語を保存 (Star / Save)'}">
+                <span>${isVocabStarred(clean) ? '⭐ 保存済み' : '☆ 保存する'}</span>
+              </button>
+              <button class="btn-sound" onclick="speakJP('${audioSpeakTarget}')" title="音声再生">
+                🔊 聴く (Listen)
+              </button>
+            </div>
           </div>
           
           <div class="inspector-main-kanji" style="font-size:${originalText.length > 20 ? '1.25rem' : (originalText.length > 10 ? '1.5rem' : '2.0rem')}; line-height:1.35; word-break:break-all;">
@@ -11775,12 +11881,13 @@
             <table class="vocab-matrix">
               <thead>
                 <tr>
+                  <th style="width:38px; text-align:center;">⭐</th>
                   <th style="width:10%;">JLPT</th>
-                  <th style="width:24%;">Kanji / Word</th>
-                  <th style="width:22%;">Hiragana Reading</th>
-                  <th style="width:20%;">Romaji</th>
-                  <th style="width:22%;">English Meaning</th>
-                  <th style="width:60px; text-align:center;">Audio</th>
+                  <th style="width:23%;">Kanji / Word</th>
+                  <th style="width:21%;">Hiragana Reading</th>
+                  <th style="width:19%;">Romaji</th>
+                  <th style="width:21%;">English Meaning</th>
+                  <th style="width:50px; text-align:center;">Audio</th>
                 </tr>
               </thead>
               <tbody>
@@ -11788,13 +11895,20 @@
         day.vocab.forEach(v => {
           const cleanV = v.jp.replace(/'/g, "\\'");
           const cleanH = (v.hiragana || '').replace(/'/g, "\\'");
+          const cleanR = (v.romaji || '').replace(/'/g, "\\'");
           const cleanE = (v.en || '').replace(/'/g, "\\'");
+          const isStarred = isVocabStarred(v.jp);
           const romajiHidden = !globalRomajiVisible;
           const enHidden = !globalEnglishVisible;
           const lvl = v.jlpt || 'N3';
 
           html += `
             <tr>
+              <td style="text-align:center;">
+                <button class="btn-star-row ${isStarred ? 'is-starred' : ''}" data-jp="${cleanV}" onclick="toggleStarVocab('${cleanV}', '${cleanH}', '${cleanR}', '${cleanE}', '${lvl}', '${day.id}')" title="${isStarred ? 'お気に入りから解除 (Unstar)' : '単語を保存 (Star / Save)'}">
+                  ${isStarred ? '⭐' : '☆'}
+                </button>
+              </td>
               <td><span class="jlpt-badge ${lvl.toLowerCase()}" style="font-size:0.65rem; padding:2px 6px;">${lvl}</span></td>
               <td class="matrix-kanji" onclick="inspectWord('${cleanV}', '${cleanH}', '${cleanE}')" style="cursor:pointer;" title="クリックして漢字・語彙をAI分析">🔍 ${v.jp}</td>
               <td class="matrix-hira">${v.hiragana}</td>
@@ -12175,6 +12289,181 @@
       modal.classList.remove('is-active');
     }
 
+    // ==========================================
+    // Starred & Saved Vocabulary Controller
+    // Full LocalStorage Persistence & Live UI Sync
+    // ==========================================
+    let currentInspectedWord = '';
+
+    function getStarredVocabs() {
+      try {
+        return JSON.parse(localStorage.getItem('starred_vocabs') || '{}');
+      } catch (e) {
+        return {};
+      }
+    }
+
+    function setStarredVocabs(map) {
+      try {
+        localStorage.setItem('starred_vocabs', JSON.stringify(map));
+      } catch (e) {}
+    }
+
+    function isVocabStarred(jp) {
+      if (!jp) return false;
+      const key = String(jp).replace(/[、。！？「」『』〜（）\(\)\s\r\n\t]/g, '').trim();
+      const map = getStarredVocabs();
+      return !!map[key] || !!map[String(jp).trim()];
+    }
+
+    function toggleStarVocab(jp, hira, romaji, en, jlpt, day) {
+      if (!jp) return;
+      const cleanKey = String(jp).replace(/[、。！？「」『』〜（）\(\)\s\r\n\t]/g, '').trim() || String(jp).trim();
+      const map = getStarredVocabs();
+
+      if (map[cleanKey]) {
+        delete map[cleanKey];
+        setStarredVocabs(map);
+        showToast(`☆ 「${cleanKey}」をお気に入りから解除しました`);
+      } else {
+        let h = hira || '';
+        let r = romaji || '';
+        let e = en || '';
+        let j = jlpt || 'N3';
+
+        if (!h || !e) {
+          const resolved = typeof resolveTextTranslation === 'function' ? resolveTextTranslation(cleanKey) : null;
+          if (resolved) {
+            if (!h) h = resolved.hira || '';
+            if (!e) e = resolved.en || '';
+            if (!j) j = resolved.jlpt || 'N3';
+          }
+        }
+
+        map[cleanKey] = {
+          jp: cleanKey,
+          hiragana: h,
+          romaji: r,
+          en: e,
+          jlpt: j,
+          day: day || 'Curriculum',
+          savedAt: Date.now()
+        };
+        setStarredVocabs(map);
+        showToast(`⭐ 「${cleanKey}」を保存しました！(Saved to Vocab)`);
+      }
+
+      updateAllStarDisplays();
+
+      // If vocab modal is active and on starred filter, re-render
+      if (typeof currentModalJlptFilter !== 'undefined' && currentModalJlptFilter === 'starred') {
+        const searchBox = document.getElementById('modalSearchInput');
+        filterModalVocab(searchBox ? searchBox.value : '');
+      }
+    }
+
+    function toggleStarFromInspector(jp, hira, en, jlpt) {
+      toggleStarVocab(jp, hira, '', en, jlpt, 'Kanji Inspector');
+    }
+
+    function toggleStarFloatingWord() {
+      if (!floatingTextToSpeak) return;
+      const original = floatingTextToSpeak;
+      const resolved = typeof resolveTextTranslation === 'function' ? resolveTextTranslation(original) : null;
+      const hira = resolved ? resolved.hira : '';
+      const en = resolved ? resolved.en : '';
+      const jlpt = resolved ? resolved.jlpt : 'N3';
+      toggleStarVocab(original, hira, '', en, jlpt, 'Floating Selection');
+      
+      const isStarred = isVocabStarred(original);
+      const sftStarBtn = document.getElementById('sftStarBtn');
+      if (sftStarBtn) {
+        sftStarBtn.innerHTML = isStarred ? '⭐ 保存済' : '☆ 保存';
+        sftStarBtn.classList.toggle('is-starred', isStarred);
+      }
+    }
+
+    function openStarredVocabModal() {
+      openVocabModal();
+      setModalJlptFilter('starred');
+    }
+
+    function updateAllStarDisplays() {
+      const map = getStarredVocabs();
+      const count = Object.keys(map).length;
+
+      // Top Header Badge
+      const headerBadge = document.getElementById('headerSavedCount');
+      if (headerBadge) {
+        headerBadge.innerText = `Saved (${count})`;
+      }
+
+      // Modal Tab Count
+      const modalBadge = document.getElementById('modalStarredCount');
+      if (modalBadge) {
+        modalBadge.innerText = count;
+      }
+
+      // Update all row star buttons on current page
+      document.querySelectorAll('.btn-star-row').forEach(btn => {
+        const jp = btn.dataset.jp;
+        if (jp) {
+          const isStarred = isVocabStarred(jp);
+          btn.innerHTML = isStarred ? '⭐' : '☆';
+          btn.classList.toggle('is-starred', isStarred);
+          btn.title = isStarred ? 'お気に入りから解除 (Unstar)' : '単語を保存 (Star / Save)';
+        }
+      });
+
+      // Update inspector star button if present
+      const inspBtn = document.getElementById('inspectorStarBtn');
+      if (inspBtn && currentInspectedWord) {
+        const isStarred = isVocabStarred(currentInspectedWord);
+        inspBtn.innerHTML = `<span>${isStarred ? '⭐ 保存済み' : '☆ 保存する'}</span>`;
+        inspBtn.classList.toggle('is-starred', isStarred);
+        inspBtn.title = isStarred ? 'お気に入りから解除 (Unstar)' : '単語を保存 (Star / Save)';
+      }
+    }
+
+    // Export saved vocab as JSON or text
+    function exportStarredVocabList() {
+      const map = getStarredVocabs();
+      const list = Object.values(map);
+      if (list.length === 0) {
+        showToast('保存された単語がありません (No saved words to export)');
+        return;
+      }
+      const dataStr = "data:text/json;charset=utf-8," + encodeURIComponent(JSON.stringify(list, null, 2));
+      const downloadAnchor = document.createElement('a');
+      downloadAnchor.setAttribute("href", dataStr);
+      downloadAnchor.setAttribute("download", `saved_japanese_vocab_${new Date().toISOString().slice(0,10)}.json`);
+      document.body.appendChild(downloadAnchor);
+      downloadAnchor.click();
+      downloadAnchor.remove();
+      showToast(`📥 ${list.length} 件の保存単語をエクスポートしました`);
+    }
+
+    // Clear all saved vocab with confirmation
+    function clearAllStarredVocabs() {
+      const map = getStarredVocabs();
+      const count = Object.keys(map).length;
+      if (count === 0) return;
+      if (confirm(`本当に保存した ${count} 個の単語をすべて削除しますか？ (Clear all saved words?)`)) {
+        setStarredVocabs({});
+        updateAllStarDisplays();
+        if (currentModalJlptFilter === 'starred') {
+          filterModalVocab('');
+        }
+        showToast('🗑️ 保存した単語をすべてクリアしました');
+      }
+    }
+
+    // Initialize Star Counts on load
+    document.addEventListener('DOMContentLoaded', () => {
+      updateAllStarDisplays();
+    });
+
+
     function filterModalVocab(query) {
       const q = (query || '').toLowerCase().trim();
       const tbody = document.getElementById('modalVocabRows');
@@ -12196,36 +12485,98 @@
         });
       });
 
+      const starredMap = getStarredVocabs();
       let filtered = all;
-      if (currentModalJlptFilter && currentModalJlptFilter !== 'all') {
+
+      if (currentModalJlptFilter === 'starred') {
+        // Filter ONLY starred words (including any custom saved words from inspector)
+        const customStarred = Object.values(starredMap);
+        // Deduplicate
+        const seen = new Set();
+        filtered = [];
+        customStarred.forEach(sv => {
+          if (!seen.has(sv.jp)) {
+            seen.add(sv.jp);
+            filtered.push({
+              day: sv.day || 'Saved',
+              date: '',
+              jp: sv.jp,
+              hiragana: sv.hiragana || '',
+              romaji: sv.romaji || '',
+              en: sv.en || '',
+              jlpt: sv.jlpt || 'N3'
+            });
+          }
+        });
+      } else if (currentModalJlptFilter && currentModalJlptFilter !== 'all') {
         filtered = filtered.filter(v => (v.jlpt || 'N3').toUpperCase() === currentModalJlptFilter.toUpperCase());
       }
+
       if (q !== '') {
         filtered = filtered.filter(v => {
           return v.jp.toLowerCase().includes(q) || (v.hiragana && v.hiragana.toLowerCase().includes(q)) || (v.romaji && v.romaji.toLowerCase().includes(q)) || (v.en && v.en.toLowerCase().includes(q));
         });
       }
 
-      counter.innerText = `Showing ${filtered.length} of ${all.length} words`;
+      // Counter text and export action if starred
+      if (currentModalJlptFilter === 'starred') {
+        counter.innerHTML = `
+          <span>Showing <strong>${filtered.length}</strong> saved words</span>
+          ${filtered.length > 0 ? `
+            <button class="nav-btn" onclick="exportStarredVocabList()" style="padding:2px 8px; font-size:0.75rem; margin-left:8px; border-color:#fbbf24; color:#fbbf24;">📥 Export</button>
+            <button class="nav-btn" onclick="clearAllStarredVocabs()" style="padding:2px 8px; font-size:0.75rem; margin-left:4px; border-color:#ef4444; color:#fca5a5;">🗑️ Clear</button>
+          ` : ''}
+        `;
+      } else {
+        counter.innerText = `Showing ${filtered.length} of ${all.length} words`;
+      }
 
       const romajiHidden = !globalRomajiVisible;
       const enHidden = !globalEnglishVisible;
 
+      if (filtered.length === 0) {
+        if (currentModalJlptFilter === 'starred') {
+          tbody.innerHTML = `
+            <tr>
+              <td colspan="8" style="text-align:center; padding:45px 20px;">
+                <div style="font-size:2.2rem; margin-bottom:10px;">⭐</div>
+                <div style="font-size:1.05rem; font-weight:700; color:var(--text-hero);">まだ保存した単語がありません (No saved words yet)</div>
+                <p style="font-size:0.82rem; color:var(--text-dim); margin-top:6px; max-width:460px; margin-left:auto; margin-right:auto; line-height:1.5;">
+                  単語一覧の「☆」アイコンや、右パネルの漢字AIインスペクターから「☆ 保存する」をクリックすると、ここにお気に入り単語として保存され、いつでも復習できます。
+                </p>
+              </td>
+            </tr>
+          `;
+          return;
+        } else {
+          tbody.innerHTML = `<tr><td colspan="8" style="text-align:center; padding:30px; color:var(--text-dim);">No vocabulary matches your filter.</td></tr>`;
+          return;
+        }
+      }
+
       tbody.innerHTML = filtered.map(v => {
         const cleanJp = v.jp.replace(/'/g, "\\'");
         const cleanHira = (v.hiragana || '').replace(/'/g, "\\'");
+        const cleanRomaji = (v.romaji || '').replace(/'/g, "\\'");
         const cleanEn = (v.en || '').replace(/'/g, "\\'");
         const lvl = v.jlpt || 'N3';
+        const isStarred = isVocabStarred(v.jp);
+
         return `
           <tr>
+            <td style="width:36px; text-align:center;">
+              <button class="btn-star-row ${isStarred ? 'is-starred' : ''}" data-jp="${cleanJp}" onclick="toggleStarVocab('${cleanJp}', '${cleanHira}', '${cleanRomaji}', '${cleanEn}', '${lvl}', '${v.day}')" title="${isStarred ? 'お気に入りから解除 (Unstar)' : '単語を保存 (Star / Save)'}">
+                ${isStarred ? '⭐' : '☆'}
+              </button>
+            </td>
             <td style="width:10%;"><span class="tag-chip primary">${v.day}</span></td>
             <td style="width:10%;"><span class="jlpt-badge ${lvl.toLowerCase()}" style="font-size:0.65rem; padding:2px 6px;">${lvl}</span></td>
             <td class="matrix-kanji" onclick="inspectWord('${cleanJp}', '${cleanHira}', '${cleanEn}')" style="width:22%; cursor:pointer;" title="クリックして漢字・語彙をAI分析">🔍 ${v.jp}</td>
             <td class="matrix-hira" style="width:20%;">${v.hiragana}</td>
-            <td class="cell-toggle romaji ${romajiHidden ? 'is-hidden' : ''}" data-val="${(v.romaji || '').replace(/"/g, '&quot;')}" onclick="toggleTableCell(this)" style="width:19%;">
+            <td class="cell-toggle romaji ${romajiHidden ? 'is-hidden' : ''}" data-val="${(v.romaji || '').replace(/"/g, '&quot;')}" onclick="toggleTableCell(this)" style="width:18%;">
               ${romajiHidden ? 'Show Romaji' : v.romaji}
             </td>
-            <td class="cell-toggle english ${enHidden ? 'is-hidden' : ''}" data-val="${(v.en || '').replace(/"/g, '&quot;')}" onclick="toggleTableCell(this)" style="width:19%;">
+            <td class="cell-toggle english ${enHidden ? 'is-hidden' : ''}" data-val="${(v.en || '').replace(/"/g, '&quot;')}" onclick="toggleTableCell(this)" style="width:18%;">
               ${enHidden ? 'Show English' : v.en}
             </td>
             <td style="text-align:center;">
@@ -12235,7 +12586,6 @@
         `;
       }).join('');
     }
-
     document.getElementById('vocabModalBackdrop').addEventListener('click', (e) => {
       if (e.target.id === 'vocabModalBackdrop') {
         closeVocabModal();
@@ -14555,6 +14905,7 @@ KPITテクノロジーズ
         <span class="sft-hira" id="sftHira">読み仮名</span>
       </div>
       <div style="display:flex; align-items:center; gap:6px;">
+        <button class="sft-star-btn" id="sftStarBtn" onclick="toggleStarFloatingWord()" title="単語を保存 / お気に入りに追加 (Star / Save)">⭐ 保存</button>
         <button class="sft-sound" id="sftSoundBtn" onclick="speakFloatingText()" title="音声を聴く">🔊 聴く</button>
         <button class="sft-close" onclick="closeFloatingTooltip()" title="閉じる">✕</button>
       </div>
