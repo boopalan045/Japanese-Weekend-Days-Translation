@@ -1,6 +1,7 @@
 # 日本語ビジネス会話マスター ｜ 17-Day Executive Japanese Mastery
 
-[![Private Repository](https://img.shields.io/badge/Visibility-Private-red.svg)](https://github.com/boopalan045)
+[![Public Repository](https://img.shields.io/badge/Visibility-Public-blue.svg)](https://github.com/boopalan045/Japanese-Weekend-Days-Translation)
+[![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-Live%20Portal-brightgreen.svg)](https://boopalan045.github.io/Japanese-Weekend-Days-Translation/)
 [![Status](https://img.shields.io/badge/Status-Complete-emerald.svg)](https://github.com/boopalan045)
 [![Target](https://img.shields.io/badge/Target-JLPT%20N4%20to%20Business%20Fluency-blue.svg)](https://github.com/boopalan045)
 
@@ -45,14 +46,14 @@ The interactive web portal is a 100% self-contained application (`index.html`) f
 
 ---
 
-## 🚀 How to Run
+## 🚀 Live Demo & Access
 
-Simply double-click `index.html` to open in any modern web browser:
-* **Google Chrome / Microsoft Edge** (Recommended for full continuous SpeechRecognition & Synthesis)
-* **Apple Safari** (macOS & iOS)
+* 🌐 **Live Web Application (GitHub Pages)**: [https://boopalan045.github.io/Japanese-Weekend-Days-Translation/](https://boopalan045.github.io/Japanese-Weekend-Days-Translation/)
+* 💻 **Run Locally**: Double-click `index.html` or serve via `python3 -m http.server 8080` (accessible at `http://localhost:8080/`).
+* **Recommended Browsers**: Google Chrome / Microsoft Edge (for full continuous Japanese SpeechRecognition and SpeechSynthesis).
 
 ---
 
-## 🔒 Confidentiality & Privacy
+## 📄 License & Access
 
-This repository is **Private** and visible only to the account owner (`boopalan045`).
+This repository and live interactive portal are public and accessible at [https://boopalan045.github.io/Japanese-Weekend-Days-Translation/](https://boopalan045.github.io/Japanese-Weekend-Days-Translation/).

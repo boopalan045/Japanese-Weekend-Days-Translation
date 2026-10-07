@@ -2,7 +2,7 @@
 <html lang="ja" data-theme="dark">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover">
   <title>日本語ビジネス会話マスター | 17-Day Executive Dialogue Mastery</title>
   <meta name="description" content="State-of-the-art Japanese business dialogue mastery suite with active recall, audio synthesis, class slides reference, and cultural coaching.">
   <!-- High-Resolution Favicon (Embedded Data-URI for 100% Standalone Portability) -->
@@ -162,9 +162,22 @@
     }
 
     .nav-tools {
-      display: flex;
-      align-items: center;
-      gap: 8px;
+      display: flex !important;
+      align-items: center !important;
+      gap: 8px !important;
+      overflow-x: auto !important;
+      overflow-y: hidden !important;
+      -webkit-overflow-scrolling: touch !important;
+      scrollbar-width: thin !important;
+      scrollbar-color: rgba(99, 102, 241, 0.4) transparent !important;
+      min-width: 0 !important;
+      flex: 1 1 auto !important;
+      justify-content: flex-start !important;
+      padding: 4px 6px !important;
+      scroll-behavior: smooth !important;
+    }
+    .nav-tools::-webkit-scrollbar {
+      display: none;
     }
 
     .quick-search {
@@ -204,16 +217,26 @@
       background: var(--card-bg);
       border: 1px solid var(--card-border);
       color: var(--text-body);
-      padding: 7px 14px;
+      padding: 7px 13px;
       border-radius: var(--radius-full);
       font-size: 0.82rem;
       font-weight: 600;
       cursor: pointer;
-      display: inline-flex;
-      align-items: center;
+      display: inline-flex !important;
+      align-items: center !important;
+      justify-content: center !important;
       gap: 6px;
       transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
       user-select: none;
+      white-space: nowrap !important;
+      flex-shrink: 0 !important;
+      height: 38px;
+      line-height: 1;
+      box-sizing: border-box;
+    }
+    .nav-btn * {
+      white-space: nowrap !important;
+      flex-shrink: 0 !important;
     }
 
     .nav-btn:hover {
@@ -3018,9 +3041,14 @@
       font-weight: 700 !important;
       border: none !important;
       box-shadow: 0 0 14px rgba(16, 185, 129, 0.45) !important;
-      display: flex !important;
+      display: inline-flex !important;
       align-items: center !important;
+      justify-content: center !important;
       gap: 6px !important;
+      white-space: nowrap !important;
+      flex-shrink: 0 !important;
+      height: 38px !important;
+      padding: 7px 14px !important;
       transition: all 0.2s ease !important;
     }
     .voice-call-nav-btn:hover {
@@ -3272,8 +3300,13 @@
       color: #fbbf24 !important;
       font-weight: 800 !important;
       display: inline-flex !important;
-      align-items: center;
-      gap: 6px;
+      align-items: center !important;
+      justify-content: center !important;
+      gap: 6px !important;
+      white-space: nowrap !important;
+      flex-shrink: 0 !important;
+      height: 38px !important;
+      padding: 7px 14px !important;
       transition: all 0.2s ease;
     }
     .keigo-master-nav-btn:hover {
@@ -3499,13 +3532,723 @@
         grid-template-columns: 1fr;
       }
     }
+  
+    /* ==========================================================================
+       RESPONSIVE & MOBILE / TABLET MASTER FIT (ALL SCREENS & TOUCH DEVICES)
+       ========================================================================== */
+
+    /* Safe Area Insets for iOS & Android Notch / Home Bar */
+    :root {
+      --safe-top: env(safe-area-inset-top, 0px);
+      --safe-bottom: env(safe-area-inset-bottom, 0px);
+      --safe-left: env(safe-area-inset-left, 0px);
+      --safe-right: env(safe-area-inset-right, 0px);
+    }
+
+    /* Mobile Menu Hamburger Button */
+    .mobile-menu-btn {
+      display: none;
+      align-items: center;
+      justify-content: center;
+      width: 40px;
+      height: 40px;
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 10px;
+      cursor: pointer;
+      color: var(--text-hero);
+      flex-direction: column;
+      gap: 4px;
+      padding: 0;
+      flex-shrink: 0;
+      transition: all 0.2s ease;
+    }
+    .mobile-menu-btn:hover {
+      background: var(--card-hover);
+      border-color: var(--indigo-core);
+    }
+    .mobile-menu-btn.active {
+      background: var(--indigo-core);
+      border-color: var(--indigo-core);
+    }
+    .mobile-menu-btn .hamburger-line {
+      width: 18px;
+      height: 2px;
+      background: currentColor;
+      border-radius: 2px;
+      transition: all 0.2s ease;
+    }
+
+    .nav-brand-group {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-shrink: 0;
+    }
+
+    /* Sidebar Close Button */
+    .sidebar-close-btn {
+      display: none;
+      align-items: center;
+      justify-content: center;
+      width: 32px;
+      height: 32px;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid var(--card-border);
+      color: var(--text-hero);
+      border-radius: 8px;
+      font-size: 1.1rem;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .sidebar-close-btn:hover {
+      background: rgba(255, 255, 255, 0.15);
+      color: #ffffff;
+    }
+
+    /* Sidebar & Inspector Backdrops */
+    .sidebar-backdrop, .inspector-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.72);
+      backdrop-filter: blur(6px);
+      -webkit-backdrop-filter: blur(6px);
+      z-index: 1040;
+      display: none;
+      opacity: 0;
+      transition: opacity 0.25s ease;
+    }
+    .sidebar-backdrop.is-active, .inspector-backdrop.is-active {
+      display: block;
+      opacity: 1;
+    }
+    .inspector-backdrop {
+      z-index: 999;
+    }
+
+    /* Tab UI Master Styles (Executive Tab Strip) */
+    .module-tab-wrapper {
+      position: sticky;
+      top: -1px;
+      z-index: 25;
+      background: var(--panel-bg);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      margin-left: -48px;
+      margin-right: -48px;
+      padding: 12px 48px;
+      margin-bottom: 24px;
+      border-bottom: 1px solid var(--card-border);
+      transition: all 0.2s ease;
+    }
+
+    .module-tab-strip {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      scrollbar-width: none;
+      padding: 2px 0;
+    }
+    .module-tab-strip::-webkit-scrollbar {
+      display: none;
+    }
+
+    .tab-pill {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      color: var(--text-sub);
+      padding: 8px 16px;
+      border-radius: var(--radius-full);
+      font-size: 0.84rem;
+      font-weight: 600;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      white-space: nowrap;
+      flex-shrink: 0;
+      transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+      user-select: none;
+      min-height: 40px;
+    }
+    .tab-pill:hover {
+      color: var(--text-hero);
+      background: var(--card-hover);
+      border-color: rgba(99, 102, 241, 0.4);
+    }
+    .tab-pill.active {
+      background: linear-gradient(135deg, var(--indigo-core), #4f46e5);
+      color: white;
+      border-color: var(--indigo-core);
+      box-shadow: 0 4px 14px var(--indigo-glow);
+    }
+    .tab-icon {
+      font-size: 1.05rem;
+    }
+    .tab-label-short {
+      display: none;
+    }
+    .tab-label-full {
+      display: inline;
+    }
+    .tab-badge {
+      background: rgba(255, 255, 255, 0.15);
+      color: inherit;
+      font-size: 0.72rem;
+      font-weight: 700;
+      padding: 2px 7px;
+      border-radius: 10px;
+      margin-left: 2px;
+    }
+    .tab-pill.active .tab-badge {
+      background: rgba(255, 255, 255, 0.25);
+      color: #ffffff;
+    }
+
+    /* General viewport constraint */
+    .app-workspace {
+      height: calc(100dvh - var(--header-h));
+      max-width: 100vw;
+    }
+
+    /* Table horizontal scroll hint */
+    .table-scroll-hint {
+      display: none;
+    }
+
+    /* ==========================================================================
+       TABLET STYLES (Screen width <= 1024px)
+       ========================================================================== */
+    @media (max-width: 1024px) {
+      .mobile-menu-btn {
+        display: flex;
+      }
+      .sidebar-close-btn {
+        display: flex;
+      }
+      aside.curriculum-nav {
+        position: fixed;
+        left: -350px;
+        top: 0;
+        bottom: 0;
+        width: 320px;
+        max-width: 86vw;
+        z-index: 1050;
+        box-shadow: 10px 0 40px rgba(0, 0, 0, 0.65);
+        transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1), left 0.3s ease;
+      }
+      aside.curriculum-nav.is-open {
+        left: 0;
+        transform: translateX(0);
+      }
+      .kanji-inspector-panel.is-open {
+        position: fixed;
+        right: 0;
+        top: 0;
+        bottom: 0;
+        width: 380px;
+        max-width: 88vw;
+        z-index: 1050;
+        box-shadow: -10px 0 40px rgba(0, 0, 0, 0.65);
+      }
+      .main-viewport {
+        padding: 22px 24px 60px;
+      }
+      .module-tab-wrapper {
+        margin-left: -24px;
+        margin-right: -24px;
+        padding: 10px 24px;
+      }
+      .keigo-card-grid {
+        grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+      }
+      #chatModalInspectorColumn {
+        width: 260px;
+      }
+    }
+
+    /* ==========================================================================
+       MOBILE & SMALL TABLET STYLES (Screen width <= 768px)
+       ========================================================================== */
+    @media (max-width: 768px) {
+      :root {
+        --header-h: auto;
+      }
+      header.master-nav {
+        height: auto;
+        min-height: 56px;
+        padding: 8px 12px;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 8px;
+      }
+      .nav-brand-group {
+        justify-content: space-between;
+        width: 100%;
+      }
+      .brand-badge {
+        width: 34px;
+        height: 34px;
+      }
+      .brand-text h1 {
+        font-size: 1.02rem;
+      }
+      .brand-text p {
+        display: none;
+      }
+      .nav-tools {
+        width: 100%;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        scrollbar-width: none;
+        padding-bottom: 4px;
+        gap: 6px;
+      }
+      .nav-tools::-webkit-scrollbar {
+        display: none;
+      }
+      .quick-search input {
+        width: 135px;
+        font-size: 0.78rem;
+        padding: 6px 10px 6px 28px;
+      }
+      .quick-search input:focus {
+        width: 165px;
+      }
+      .nav-btn {
+        padding: 6px 11px;
+        font-size: 0.76rem;
+        white-space: nowrap;
+        flex-shrink: 0;
+      }
+
+      /* Compact Tab Labels on Mobile */
+      .tab-label-full {
+        display: none;
+      }
+      .tab-label-short {
+        display: inline;
+      }
+      .tab-pill {
+        padding: 7px 12px;
+        font-size: 0.8rem;
+        min-height: 38px;
+        gap: 5px;
+      }
+      .main-viewport {
+        padding: 12px 10px 60px;
+      }
+      .module-tab-wrapper {
+        margin-left: -10px;
+        margin-right: -10px;
+        padding: 8px 10px;
+        margin-bottom: 14px;
+      }
+
+      /* Chat Modal: Full Width for Voice Call */
+      #chatModalInspectorColumn {
+        display: none !important;
+      }
+
+      /* Grids to single column */
+      .keigo-card-grid {
+        grid-template-columns: 1fr !important;
+      }
+      .memory-trigger-grid {
+        grid-template-columns: 1fr !important;
+      }
+      .memory-flow-track {
+        grid-template-columns: 1fr !important;
+      }
+      .memory-anchors-grid {
+        grid-template-columns: 1fr !important;
+      }
+      .grammar-grid-layout {
+        grid-template-columns: 1fr !important;
+      }
+      .screenshots-grid {
+        grid-template-columns: repeat(auto-fill, minmax(130px, 1fr)) !important;
+        gap: 10px !important;
+      }
+      .screenshot-thumb-box {
+        height: 110px !important;
+      }
+
+      /* Modals Full Screen on Mobile */
+      .modal-backdrop {
+        padding: 6px !important;
+        align-items: flex-end !important;
+      }
+      .modal-window {
+        width: 100% !important;
+        max-width: 100% !important;
+        height: calc(100dvh - 12px) !important;
+        max-height: calc(100dvh - 12px) !important;
+        border-radius: 16px 16px 0 0 !important;
+      }
+      .modal-header-strip {
+        padding: 12px 14px !important;
+      }
+      .modal-header-strip h3 {
+        font-size: 1.05rem !important;
+      }
+      .modal-filter-zone {
+        padding: 10px 12px !important;
+        flex-direction: column !important;
+        align-items: stretch !important;
+        gap: 8px !important;
+      }
+      .modal-filter-zone input {
+        width: 100% !important;
+        max-width: 100% !important;
+      }
+      .modal-scroll-well {
+        padding: 14px 10px !important;
+      }
+
+      /* Vocab Matrix Table */
+      .vocab-table-card {
+        border-radius: 12px;
+        margin-bottom: 18px;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+      }
+      .table-scroll-hint {
+        display: flex;
+        align-items: center;
+        gap: 6px;
+        font-size: 0.72rem;
+        color: var(--cyan-core);
+        margin-bottom: 6px;
+        padding: 0 4px;
+        font-weight: 600;
+      }
+      table.vocab-matrix {
+        min-width: 580px;
+        font-size: 0.82rem;
+      }
+      table.vocab-matrix th, table.vocab-matrix td {
+        padding: 9px 8px;
+      }
+      .matrix-kanji {
+        font-size: 0.95rem;
+      }
+      .matrix-hira {
+        font-size: 0.85rem;
+      }
+
+      /* Dialogue & Bubble Adjustments */
+      .kaiwa-dialogue-card {
+        padding: 14px 10px !important;
+        border-radius: 14px !important;
+        margin-bottom: 16px !important;
+      }
+      .kaiwa-card-header {
+        flex-direction: column;
+        align-items: flex-start !important;
+        gap: 10px !important;
+        margin-bottom: 12px !important;
+        padding-bottom: 10px !important;
+      }
+      .kaiwa-headline-group h3 {
+        font-size: 1.08rem !important;
+      }
+      .kaiwa-headline-group p {
+        font-size: 0.82rem !important;
+      }
+      .kaiwa-audio-all-btn {
+        width: 100%;
+        justify-content: center;
+      }
+      .message-bubble {
+        padding: 12px 10px !important;
+        border-radius: 12px !important;
+      }
+      .kanji-phrase {
+        font-size: 1.12rem !important;
+        line-height: 1.5 !important;
+        word-break: break-word;
+      }
+      .hiragana-phrase {
+        font-size: 0.88rem !important;
+        margin-bottom: 8px !important;
+        word-break: break-word;
+      }
+      .recall-pill {
+        padding: 6px 10px !important;
+        font-size: 0.8rem !important;
+        max-width: 100% !important;
+        word-break: break-word;
+        white-space: normal;
+      }
+      .recall-badge {
+        font-size: 0.62rem !important;
+        padding: 1px 5px !important;
+      }
+      .test-box-header {
+        flex-direction: column;
+        align-items: stretch !important;
+        gap: 8px !important;
+      }
+      .auto-ai-test-btn {
+        width: 100%;
+        justify-content: center;
+      }
+
+      /* Sunday Push Banner */
+      .sunday-push-banner {
+        padding: 14px 12px !important;
+        border-radius: 14px !important;
+        margin-bottom: 16px !important;
+      }
+      .push-title {
+        font-size: 1.15rem !important;
+      }
+      .push-sub {
+        font-size: 0.78rem !important;
+      }
+      .push-actions-row {
+        flex-direction: column;
+        align-items: stretch !important;
+        gap: 8px !important;
+      }
+      .push-btn {
+        width: 100%;
+        justify-content: center;
+        padding: 9px 14px;
+      }
+
+      /* Executive Hero */
+      .executive-hero {
+        padding: 16px 14px !important;
+        border-radius: 14px !important;
+        margin-bottom: 16px !important;
+      }
+      .hero-headline-jp {
+        font-size: 1.25rem !important;
+      }
+      .hero-headline-en {
+        font-size: 0.85rem !important;
+      }
+      .hero-summary-quote {
+        padding: 10px 12px !important;
+        font-size: 0.82rem !important;
+      }
+      .hero-complete-action {
+        width: 100%;
+        justify-content: center;
+      }
+      .hero-top-strip {
+        flex-direction: column;
+        align-items: flex-start !important;
+        gap: 10px;
+      }
+
+      /* Flow Footer Bar */
+      .flow-footer-bar {
+        padding: 14px 12px !important;
+        flex-direction: column;
+        align-items: stretch !important;
+        gap: 10px !important;
+      }
+      .flow-footer-bar button {
+        width: 100%;
+        justify-content: center;
+      }
+    }
+
+  
+    /* ==========================================================================
+       NAVBAR ANTI-SQUISH & OVERFLOW IMMUNITY (ALL SCREEN SIZES)
+       ========================================================================== */
+    header.master-nav {
+      max-width: 100vw;
+      box-sizing: border-box;
+    }
+
+    .nav-tools {
+      display: flex !important;
+      align-items: center !important;
+      gap: 8px !important;
+      overflow-x: auto !important;
+      overflow-y: hidden !important;
+      -webkit-overflow-scrolling: touch !important;
+      scrollbar-width: thin !important;
+      scrollbar-color: rgba(99, 102, 241, 0.4) transparent !important;
+      min-width: 0 !important;
+      flex: 1 1 auto !important;
+      justify-content: flex-start !important;
+      padding: 4px 6px !important;
+      scroll-behavior: smooth !important;
+    }
+    .nav-tools::-webkit-scrollbar {
+      display: none !important;
+    }
+
+    .nav-tools button,
+    .nav-tools .nav-btn,
+    .nav-tools .voice-call-nav-btn,
+    .nav-tools .keigo-master-nav-btn,
+    .nav-tools .hub-btn,
+    .nav-tools .saved-vocab-nav-btn {
+      white-space: nowrap !important;
+      flex-shrink: 0 !important;
+      display: inline-flex !important;
+      align-items: center !important;
+      justify-content: center !important;
+      height: 38px !important;
+      max-height: 38px !important;
+      box-sizing: border-box !important;
+    }
+
+    .nav-tools button span,
+    .nav-tools .nav-btn span {
+      white-space: nowrap !important;
+      display: inline-block !important;
+    }
+
+    /* Medium screens & Laptops (1025px - 1400px): compact & clean */
+    @media (max-width: 1400px) {
+      .quick-search input {
+        width: 140px;
+        min-width: 110px;
+        height: 36px;
+        padding: 6px 10px 6px 28px;
+        font-size: 0.78rem;
+      }
+      .quick-search input:focus {
+        width: 180px;
+      }
+      .nav-tools button,
+      .nav-tools .nav-btn {
+        padding: 6px 11px !important;
+        font-size: 0.78rem !important;
+        height: 36px !important;
+        max-height: 36px !important;
+        gap: 5px !important;
+      }
+    }
+
+  
+    /* ==========================================================================
+       HORIZONTAL SCROLL MASTER ENGINE (NAVBAR & TAB STRIP)
+       ========================================================================== */
+    .nav-tools-container {
+      display: flex !important;
+      align-items: center !important;
+      position: relative !important;
+      flex: 1 1 auto !important;
+      min-width: 0 !important;
+      max-width: 100% !important;
+      margin-left: auto !important;
+      gap: 4px !important;
+    }
+
+    .nav-tools {
+      display: flex !important;
+      align-items: center !important;
+      gap: 8px !important;
+      overflow-x: auto !important;
+      overflow-y: hidden !important;
+      -webkit-overflow-scrolling: touch !important;
+      scrollbar-width: thin !important;
+      scrollbar-color: rgba(99, 102, 241, 0.4) transparent !important;
+      min-width: 0 !important;
+      flex: 1 1 auto !important;
+      justify-content: flex-start !important;
+      padding: 4px 6px !important;
+      scroll-behavior: smooth !important;
+    }
+
+    .nav-tools::-webkit-scrollbar,
+    .module-tab-strip::-webkit-scrollbar,
+    .keigo-category-strip::-webkit-scrollbar {
+      height: 4px !important;
+      display: block !important;
+    }
+    .nav-tools::-webkit-scrollbar-track,
+    .module-tab-strip::-webkit-scrollbar-track,
+    .keigo-category-strip::-webkit-scrollbar-track {
+      background: rgba(255, 255, 255, 0.04) !important;
+      border-radius: 4px !important;
+    }
+    .nav-tools::-webkit-scrollbar-thumb,
+    .module-tab-strip::-webkit-scrollbar-thumb,
+    .keigo-category-strip::-webkit-scrollbar-thumb {
+      background: rgba(99, 102, 241, 0.4) !important;
+      border-radius: 4px !important;
+    }
+    .nav-tools::-webkit-scrollbar-thumb:hover,
+    .module-tab-strip::-webkit-scrollbar-thumb:hover,
+    .keigo-category-strip::-webkit-scrollbar-thumb:hover {
+      background: var(--indigo-core) !important;
+    }
+
+    /* Scroll Navigation Arrow Buttons */
+    .nav-scroll-btn,
+    .tab-scroll-btn {
+      width: 28px !important;
+      height: 28px !important;
+      border-radius: 50% !important;
+      background: rgba(15, 23, 42, 0.85) !important;
+      border: 1px solid var(--card-border) !important;
+      color: var(--text-hero) !important;
+      font-size: 1.25rem !important;
+      font-weight: 800 !important;
+      display: inline-flex !important;
+      align-items: center !important;
+      justify-content: center !important;
+      cursor: pointer !important;
+      flex-shrink: 0 !important;
+      z-index: 10 !important;
+      transition: all 0.2s ease !important;
+      padding: 0 !important;
+      line-height: 1 !important;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.4) !important;
+      user-select: none !important;
+    }
+    .nav-scroll-btn:hover,
+    .tab-scroll-btn:hover {
+      background: var(--indigo-core) !important;
+      color: #ffffff !important;
+      border-color: var(--indigo-core) !important;
+      transform: scale(1.1) !important;
+      box-shadow: 0 4px 12px var(--indigo-glow) !important;
+    }
+    .nav-scroll-btn:active,
+    .tab-scroll-btn:active {
+      transform: scale(0.95) !important;
+    }
+
+    .module-tab-wrapper {
+      display: flex !important;
+      align-items: center !important;
+      gap: 6px !important;
+    }
+
+    .module-tab-strip {
+      flex: 1 1 auto !important;
+      min-width: 0 !important;
+      scroll-behavior: smooth !important;
+    }
+
   </style>
 </head>
 <body>
 
   <!-- Top Portal Header -->
   <header class="master-nav">
-    <div class="brand-mark" onclick="selectDay(APP_DATABASE[0].id)">
+    <div class="nav-brand-group">
+      <!-- Mobile / Tablet Hamburger Toggle Button -->
+      <button class="mobile-menu-btn" id="mobileMenuBtn" onclick="toggleSidebar()" aria-label="Toggle Curriculum Navigation" title="17日間の日程一覧を開く (17-Day Curriculum)">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+
+      <div class="brand-mark" onclick="selectDay(APP_DATABASE[0].id)">
       <div class="brand-badge" style="background:none; padding:0; overflow:hidden;" title="日本語会話マスター">
         <img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20128%20128%22%3E%0A%20%20%3Cdefs%3E%0A%20%20%20%20%3ClinearGradient%20id%3D%22bg%22%20x1%3D%220%25%22%20y1%3D%220%25%22%20x2%3D%22100%25%22%20y2%3D%22100%25%22%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%230f172a%22/%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23020617%22/%3E%0A%20%20%20%20%3C/linearGradient%3E%0A%20%20%20%20%3ClinearGradient%20id%3D%22glow%22%20x1%3D%220%25%22%20y1%3D%220%25%22%20x2%3D%22100%25%22%20y2%3D%22100%25%22%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%2310b981%22/%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%2250%25%22%20stop-color%3D%22%2306b6d4%22/%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%236366f1%22/%3E%0A%20%20%20%20%3C/linearGradient%3E%0A%20%20%20%20%3ClinearGradient%20id%3D%22sun%22%20x1%3D%220%25%22%20y1%3D%220%25%22%20x2%3D%22100%25%22%20y2%3D%22100%25%22%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23f43f5e%22/%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23fb7185%22/%3E%0A%20%20%20%20%3C/linearGradient%3E%0A%20%20%3C/defs%3E%0A%20%20%3Crect%20width%3D%22128%22%20height%3D%22128%22%20rx%3D%2228%22%20fill%3D%22url%28%23bg%29%22/%3E%0A%20%20%3Crect%20x%3D%222%22%20y%3D%222%22%20width%3D%22124%22%20height%3D%22124%22%20rx%3D%2226%22%20fill%3D%22none%22%20stroke%3D%22url%28%23glow%29%22%20stroke-width%3D%224%22/%3E%0A%20%20%3Ccircle%20cx%3D%2264%22%20cy%3D%2264%22%20r%3D%2238%22%20fill%3D%22url%28%23sun%29%22%20opacity%3D%220.25%22/%3E%0A%20%20%3Cpath%20d%3D%22M42%2034%20h44%20v60%20h-44%20z%20M48%2040%20v20%20h32%20v-20%20z%20M48%2066%20v22%20h32%20v-22%20z%22%20fill%3D%22%23ffffff%22%20fill-rule%3D%22evenodd%22/%3E%0A%20%20%3Cg%20transform%3D%22translate%2880%2C%2080%29%22%3E%0A%20%20%20%20%3Ccircle%20cx%3D%2216%22%20cy%3D%2216%22%20r%3D%2216%22%20fill%3D%22%2310b981%22/%3E%0A%20%20%20%20%3Crect%20x%3D%227%22%20y%3D%2211%22%20width%3D%222.5%22%20height%3D%2210%22%20rx%3D%221.2%22%20fill%3D%22%23ffffff%22/%3E%0A%20%20%20%20%3Crect%20x%3D%2212%22%20y%3D%227%22%20width%3D%222.5%22%20height%3D%2218%22%20rx%3D%221.2%22%20fill%3D%22%23ffffff%22/%3E%0A%20%20%20%20%3Crect%20x%3D%2217%22%20y%3D%229%22%20width%3D%222.5%22%20height%3D%2214%22%20rx%3D%221.2%22%20fill%3D%22%23ffffff%22/%3E%0A%20%20%20%20%3Crect%20x%3D%2222%22%20y%3D%2212%22%20width%3D%222.5%22%20height%3D%228%22%20rx%3D%221.2%22%20fill%3D%22%23ffffff%22/%3E%0A%20%20%3C/g%3E%0A%3C/svg%3E" alt="日" style="width:100%; height:100%; border-radius:10px; box-shadow:0 0 10px rgba(16,185,129,0.35);">
       </div>
@@ -3514,12 +4257,15 @@
         <p>17-Day Executive Mastery</p>
       </div>
     </div>
+    </div>
 
-    <div class="nav-tools">
-      <div class="quick-search">
-        <span class="quick-search-icon">🔍</span>
-        <input type="text" id="curriculumSearch" placeholder="Search Kanji, Hiragana, meaning..." oninput="handleCurriculumSearch(this.value)">
-      </div>
+    <div class="nav-tools-container">
+      <button class="nav-scroll-btn prev" onclick="scrollNavTools(-240)" title="左へスクロール (Scroll tools left)" aria-label="Scroll tools left">‹</button>
+      <div class="nav-tools" id="headerNavTools">
+        <div class="quick-search">
+          <span class="quick-search-icon">🔍</span>
+          <input type="text" id="curriculumSearch" placeholder="Search Kanji, Hiragana, meaning..." oninput="handleCurriculumSearch(this.value)">
+        </div>
 
       <!-- Live AI Hands-Free Voice Call Button -->
       <button class="nav-btn voice-call-nav-btn" onclick="openRealtimeAIChatModal()" title="完全ハンズフリー・声だけでAIと生会話実戦試験">
@@ -3572,6 +4318,8 @@
       <button class="nav-btn" onclick="toggleTheme()" title="Toggle Dark/Light Mode">
         🌓 Mode
       </button>
+      </div>
+      <button class="nav-scroll-btn next" onclick="scrollNavTools(240)" title="右へスクロール (Scroll tools right)" aria-label="Scroll tools right">›</button>
     </div>
   </header>
 
@@ -3580,13 +4328,18 @@
     <!-- Sidebar -->
     <aside class="curriculum-nav" id="sidebarNav">
       <div class="curriculum-meta">
-        <span class="curriculum-label">17-Day Curriculum</span>
-        <span class="curriculum-counter" id="progressCounter">0 / 17 Done</span>
+        <div style="display:flex; align-items:center; gap:8px;">
+          <span class="curriculum-label">17-Day Curriculum</span>
+          <span class="curriculum-counter" id="progressCounter">0 / 17 Done</span>
+        </div>
+        <button class="sidebar-close-btn" onclick="closeSidebar()" title="Close Navigation" aria-label="Close Navigation">✕</button>
       </div>
       <ul class="curriculum-feed" id="curriculumFeed">
         <!-- Rendered by JavaScript -->
       </ul>
     </aside>
+    <!-- Mobile Sidebar Backdrop Overlay -->
+    <div class="sidebar-backdrop" id="sidebarBackdrop" onclick="closeSidebar()"></div>
 
     <!-- Main Viewport -->
     <main class="main-viewport" id="viewportMain">
@@ -3701,6 +4454,7 @@
               </div>
             </button>
           </div>
+          <button class="tab-scroll-btn next" onclick="scrollModuleTabs(240)" title="タブ次へ (Scroll tabs right)" aria-label="Scroll tabs right">›</button>
         </div>
       </div>
 
@@ -3729,6 +4483,8 @@
         <!-- Rendered by JavaScript -->
       </div>
     </aside>
+    <!-- Mobile Inspector Backdrop Overlay -->
+    <div class="inspector-backdrop" id="inspectorBackdrop" onclick="closeInspector()"></div>
   </div>
 
   <!-- Master Vocab Hub Modal -->
@@ -10607,19 +11363,23 @@
     function openInspector() {
       const panel = document.getElementById('kanjiInspectorPanel');
       const btn = document.getElementById('inspectorToggleBtn');
+      const backdrop = document.getElementById('inspectorBackdrop');
       if (!panel) return;
       isInspectorOpen = true;
       panel.classList.add('is-open');
       if (btn) btn.classList.add('active');
+      if (backdrop && window.innerWidth <= 1024) backdrop.classList.add('is-active');
     }
 
     function closeInspector() {
       const panel = document.getElementById('kanjiInspectorPanel');
       const btn = document.getElementById('inspectorToggleBtn');
+      const backdrop = document.getElementById('inspectorBackdrop');
       if (!panel) return;
       isInspectorOpen = false;
       panel.classList.remove('is-open');
       if (btn) btn.classList.remove('active');
+      if (backdrop) backdrop.classList.remove('is-active');
     }
 
     let currentInspectorVocabFilter = 'all';
@@ -11665,6 +12425,25 @@
     }
 
     // Switch Day
+    function toggleSidebar() {
+      const nav = document.getElementById('sidebarNav');
+      const backdrop = document.getElementById('sidebarBackdrop');
+      const btn = document.getElementById('mobileMenuBtn');
+      if (!nav) return;
+      const isOpen = nav.classList.toggle('is-open');
+      if (backdrop) backdrop.classList.toggle('is-active', isOpen);
+      if (btn) btn.classList.toggle('active', isOpen);
+    }
+
+    function closeSidebar() {
+      const nav = document.getElementById('sidebarNav');
+      const backdrop = document.getElementById('sidebarBackdrop');
+      const btn = document.getElementById('mobileMenuBtn');
+      if (nav) nav.classList.remove('is-open');
+      if (backdrop) backdrop.classList.remove('is-active');
+      if (btn) btn.classList.remove('active');
+    }
+
     function selectDay(dayId) {
       activeDayId = dayId;
       localStorage.setItem('activeDayId', dayId);
@@ -11672,12 +12451,21 @@
       renderActiveDay();
       const vp = document.getElementById('viewportMain');
       if (vp) vp.scrollTop = 0;
+      if (window.innerWidth <= 1024) {
+        closeSidebar();
+      }
     }
 
     function switchSectionTab(tabKey) {
       currentTab = tabKey;
       document.querySelectorAll('.tab-pill').forEach(btn => {
-        btn.classList.toggle('active', btn.dataset.tab === tabKey);
+        const isActive = btn.dataset.tab === tabKey;
+        btn.classList.toggle('active', isActive);
+        if (isActive) {
+          try {
+            btn.scrollIntoView({ behavior: 'smooth', inline: 'center', block: 'nearest' });
+          } catch(e) {}
+        }
       });
       document.querySelectorAll('.view-section').forEach(sec => {
         if (tabKey === 'all') {
@@ -11774,29 +12562,50 @@
           </div>
         </section>
 
-        <!-- Executive Tab Strip -->
-        <div class="module-tab-strip">
-          <button class="tab-pill ${currentTab === 'dialogues' ? 'active' : ''}" data-tab="dialogues" onclick="switchSectionTab('dialogues')">
-            💬 Kaiwa Dialogues (${day.kaiwa ? day.kaiwa.length : 0})
-          </button>
-          <button class="tab-pill ${currentTab === 'memory' ? 'active' : ''}" data-tab="memory" onclick="switchSectionTab('memory')">
-            🧠 Memory Map
-          </button>
-          <button class="tab-pill ${currentTab === 'grammar' ? 'active' : ''}" data-tab="grammar" onclick="switchSectionTab('grammar')">
-            📝 Grammar Focus (${day.grammar ? day.grammar.length : 0})
-          </button>
-          <button class="tab-pill ${currentTab === 'vocab' ? 'active' : ''}" data-tab="vocab" onclick="switchSectionTab('vocab')">
-            📖 Daily Vocabulary (${day.vocab ? day.vocab.length : 0})
-          </button>
-          <button class="tab-pill ${currentTab === 'slides' ? 'active' : ''}" data-tab="slides" onclick="switchSectionTab('slides')">
-            📸 Class Slides (${screenshotCount})
-          </button>
-          <button class="tab-pill ${currentTab === 'hints' ? 'active' : ''}" data-tab="hints" onclick="switchSectionTab('hints')">
-            🎯 Speaking Keys & Coaching
-          </button>
-          <button class="tab-pill ${currentTab === 'all' ? 'active' : ''}" data-tab="all" onclick="switchSectionTab('all')">
-            📄 View All
-          </button>
+        <!-- Executive Tab Strip (Responsive & Sticky with Mobile Compact Labels) -->
+        <div class="module-tab-wrapper">
+          <button class="tab-scroll-btn prev" onclick="scrollModuleTabs(-240)" title="タブ前へ (Scroll tabs left)" aria-label="Scroll tabs left">‹</button>
+          <div class="module-tab-strip" id="moduleTabStrip">
+            <button class="tab-pill ${currentTab === 'dialogues' ? 'active' : ''}" data-tab="dialogues" onclick="switchSectionTab('dialogues')" title="会話ダイアログ">
+              <span class="tab-icon">💬</span>
+              <span class="tab-label-full">Kaiwa Dialogues</span>
+              <span class="tab-label-short">会話</span>
+              <span class="tab-badge">${day.kaiwa ? day.kaiwa.length : 0}</span>
+            </button>
+            <button class="tab-pill ${currentTab === 'memory' ? 'active' : ''}" data-tab="memory" onclick="switchSectionTab('memory')" title="記憶マップ">
+              <span class="tab-icon">🧠</span>
+              <span class="tab-label-full">Memory Map</span>
+              <span class="tab-label-short">記憶</span>
+            </button>
+            <button class="tab-pill ${currentTab === 'grammar' ? 'active' : ''}" data-tab="grammar" onclick="switchSectionTab('grammar')" title="文法フォーカス">
+              <span class="tab-icon">📝</span>
+              <span class="tab-label-full">Grammar Focus</span>
+              <span class="tab-label-short">文法</span>
+              <span class="tab-badge">${day.grammar ? day.grammar.length : 0}</span>
+            </button>
+            <button class="tab-pill ${currentTab === 'vocab' ? 'active' : ''}" data-tab="vocab" onclick="switchSectionTab('vocab')" title="本日単語一覧">
+              <span class="tab-icon">📖</span>
+              <span class="tab-label-full">Daily Vocabulary</span>
+              <span class="tab-label-short">単語</span>
+              <span class="tab-badge">${day.vocab ? day.vocab.length : 0}</span>
+            </button>
+            <button class="tab-pill ${currentTab === 'slides' ? 'active' : ''}" data-tab="slides" onclick="switchSectionTab('slides')" title="授業スライド">
+              <span class="tab-icon">📸</span>
+              <span class="tab-label-full">Class Slides</span>
+              <span class="tab-label-short">スライド</span>
+              <span class="tab-badge">${screenshotCount}</span>
+            </button>
+            <button class="tab-pill ${currentTab === 'hints' ? 'active' : ''}" data-tab="hints" onclick="switchSectionTab('hints')" title="実践スピーキング要点">
+              <span class="tab-icon">🎯</span>
+              <span class="tab-label-full">Speaking Keys</span>
+              <span class="tab-label-short">要点</span>
+            </button>
+            <button class="tab-pill ${currentTab === 'all' ? 'active' : ''}" data-tab="all" onclick="switchSectionTab('all')" title="全セクション一括表示">
+              <span class="tab-icon">📄</span>
+              <span class="tab-label-full">View All</span>
+              <span class="tab-label-short">全て</span>
+            </button>
+          </div>
         </div>
       `;
 
@@ -15491,6 +16300,84 @@ KPITテクノロジーズ
       }
     });
 
+
+  
+    /* Horizontal Scroll Controllers */
+    function scrollNavTools(offset) {
+      const tools = document.getElementById('headerNavTools') || document.querySelector('.nav-tools');
+      if (tools) {
+        tools.scrollBy({ left: offset, behavior: 'smooth' });
+      }
+    }
+
+    function scrollModuleTabs(offset) {
+      const strip = document.getElementById('moduleTabStrip');
+      if (strip) {
+        strip.scrollBy({ left: offset, behavior: 'smooth' });
+      }
+    }
+
+    // Universal Mouse Wheel Horizontal Scroll Listener
+    document.addEventListener('wheel', (e) => {
+      const scrollable = e.target.closest('.nav-tools, .module-tab-strip, .keigo-category-strip, .modal-jlpt-strip');
+      if (scrollable) {
+        if (Math.abs(e.deltaY) > Math.abs(e.deltaX) && scrollable.scrollWidth > scrollable.clientWidth) {
+          e.preventDefault();
+          scrollable.scrollLeft += (e.deltaY * 1.5);
+        }
+      }
+    }, { passive: false });
+
+    // Universal Desktop Grab-and-Drag Horizontal Scroll Listener
+    (function initUniversalDragScroll() {
+      let isDragging = false;
+      let startX = 0;
+      let startScrollLeft = 0;
+      let currentTarget = null;
+      let draggedDistance = 0;
+
+      document.addEventListener('mousedown', (e) => {
+        if (e.button !== 0) return; // left click only
+        if (e.target.tagName === 'INPUT' || e.target.tagName === 'TEXTAREA' || e.target.isContentEditable) return;
+
+        const container = e.target.closest('.nav-tools, .module-tab-strip, .keigo-category-strip');
+        if (!container) return;
+
+        isDragging = true;
+        currentTarget = container;
+        startX = e.pageX;
+        startScrollLeft = container.scrollLeft;
+        draggedDistance = 0;
+      });
+
+      window.addEventListener('mousemove', (e) => {
+        if (!isDragging || !currentTarget) return;
+        const delta = e.pageX - startX;
+        draggedDistance = Math.abs(delta);
+        if (draggedDistance > 4) {
+          currentTarget.scrollLeft = startScrollLeft - delta;
+          currentTarget.style.cursor = 'grabbing';
+          document.body.style.userSelect = 'none';
+        }
+      });
+
+      window.addEventListener('mouseup', () => {
+        if (isDragging) {
+          if (currentTarget) currentTarget.style.cursor = '';
+          document.body.style.removeProperty('user-select');
+          isDragging = false;
+          currentTarget = null;
+          setTimeout(() => { draggedDistance = 0; }, 60);
+        }
+      });
+
+      document.addEventListener('click', (e) => {
+        if (draggedDistance > 4) {
+          e.preventDefault();
+          e.stopPropagation();
+        }
+      }, true);
+    })();
 
   </script>
 
