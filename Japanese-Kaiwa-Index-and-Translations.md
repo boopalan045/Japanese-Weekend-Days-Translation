@@ -1,5 +1,5 @@
 # 日本語ビジネス会話・学習マスターインデックスと翻訳・教材集
-## Japanese Business Conversation: 17-Day Executive Mastery (Kanji & Hiragana Active Recall with JLPT N5-N1 Vocab)
+## Japanese Business Conversation: 29-Day Executive Mastery (Kanji & Hiragana Active Recall with JLPT N5-N1 Vocab)
 
 > 💡 **アクティブリコール学習モード (Active Recall Mode):**
 > 画面上には「漢字」「ひらがな」「JLPT級 (N5〜N1)」を表示しています。ローマ字および英語訳はクリックしてアコーディオン（`<details>`）を開くと確認できます。
@@ -86,6 +86,20 @@
 * [Day 15 (2026-09-25 / Friday): 電話トラブル対応（電波不良・聞き返し・社名確認・他電話応対中）](#day-15-2026-09-25) · 💬 2 会話 · 📖 10 単語 (JLPT N5-N1) · 📸 1 スライド · 🧠 記憶マップ
 * [Day 16 (2026-09-28 / Monday): 同僚・取引先への誘い・承諾・保留・角を立てない断り方・説明の敬語](#day-16-2026-09-28) · 💬 3 会話 · 📖 10 単語 (JLPT N5-N1) · 📸 3 スライド · 🧠 記憶マップ
 * [Day 17 (2026-09-30 / Wednesday): 他社訪問・受付での取り次ぎ依頼・名刺交換・来館者証受取・業務報告スピーチ](#day-17-2026-09-30) · 💬 3 会話 · 📖 11 単語 (JLPT N5-N1) · 📸 5 スライド · 🧠 記憶マップ
+<!-- EXTENDED_TOC_START -->
+* [Day 18 (2026-10-14 / Wednesday): ビジネスメールの敬語修正・宛名（御中・各位・様）と会議延期のお知らせ](#day-18-2026-10-14) · 💬 2 会話 · 📖 10 単語 · 📸 3 スライド · 🧠 記憶マップ
+* [Day 19 (2026-10-19 / Monday): 電話とお詫び・請求書訂正（聴読解・問題6 / 教科書 p.36-38）](#day-19-2026-10-19) · 💬 3 会話 · 📖 10 単語 · 📸 4 スライド · 🧠 記憶マップ
+* [Day 20 (2026-10-20 / Tuesday): 電話とお詫び実践・不注意のお詫びと上司へのミス報告（教科書 p.40, p.42）](#day-20-2026-10-20) · 💬 2 会話 · 📖 8 単語 · 📸 2 スライド · 🧠 記憶マップ
+* [Day 21 (2026-10-26 / Monday): 値下げ交渉・価格交渉の敬語と表現（教科書 p.74 G：値下げ交渉）](#day-21-2026-10-26) · 💬 1 会話 · 📖 12 単語 · 📸 1 スライド · 🧠 記憶マップ
+* [Day 22 (2026-10-27 / Tuesday): 価格交渉ロールプレイ・他社比較への対応（顧客役 vs 営業担当役）](#day-22-2026-10-27) · 💬 2 会話 · 📖 10 単語 · 📸 6 スライド · 🧠 記憶マップ
+* [Day 23 (2026-10-28 / Wednesday): 伝わるビジネスメール作成・AI翻訳の書き直しと5大チェックシート](#day-23-2026-10-28) · 💬 1 会話 · 📖 8 単語 · 📸 5 スライド · 🧠 記憶マップ
+* [Day 24 (2026-10-30 / Friday): メール課題実践：PFM会議議事録・AI敬語から「自分の日本語」へのリライト](#day-24-2026-10-30) · 💬 1 会話 · 📖 8 単語 · 📸 1 スライド · 🧠 記憶マップ
+* [Day 25 (2026-11-02 / Monday): Chapter I 営業ロールプレイ：ECUテスト自動化サービスのヒアリングと提案商談](#day-25-2026-11-02) · 💬 2 会話 · 📖 12 単語 · 📸 6 スライド · 🧠 記憶マップ
+* [Day 26 (2026-11-20 / Friday): 職場での割り込み対応と質問表現（AtoJ KATSUYAKU Can-do 16）](#day-26-2026-11-20) · 💬 1 会話 · 📖 6 単語 · 📸 1 スライド · 🧠 記憶マップ
+* [Day 27 (2026-11-25 / Wednesday): スピーチ作文：日本で驚いたこと（電車・バスの整列と時間の正確さ）](#day-27-2026-11-25) · 💬 1 会話 · 📖 9 単語 · 📸 1 スライド · 🧠 記憶マップ
+* [Day 28 (2026-12-02 / Wednesday): 会議進行・2レベル敬語（社内 vs 社外）とIT開発トラブル報告（Short Kaiwa 1–4 & 定例会）](#day-28-2026-12-02) · 💬 4 会話 · 📖 32 単語 · 📸 34 スライド · 🧠 記憶マップ
+* [Day 29 (2026-12-04 / Friday): 社内外の依頼表現・確認留保・日程変更と顧客クレーム電話応対（Short Kaiwa 5）](#day-29-2026-12-04) · 💬 2 会話 · 📖 14 単語 · 📸 8 スライド · 🧠 記憶マップ
+<!-- EXTENDED_TOC_END -->
 
 ---
 
@@ -6065,5 +6079,2351 @@ TEL: 080-XXXX-XXXX / Email: boopalan@kpit.com
 
 </details>
 
+
+---
+
+<!-- EXTENDED_CLASSES_DAY_18_ONWARD -->
+
+<a id="day-18-2026-10-14"></a>
+
+---
+
+## Day 18 (2026-10-14 / Wednesday): ビジネスメールの敬語修正・宛名（御中・各位・様）と会議延期のお知らせ
+* **かな (Hiragana):** びじねすめーるのけいごしゅうせい・あてな（おんちゅう・かくい・さま）とかいぎえんきのおしらせ
+* **英語 (English):** Business Email Keigo Polishing, Group Addressing (Onchū / Kakui / Sama) & Meeting Postponement
+* **分類:** `Email & Addressing` | ⏱️ 学習目安: **28分** (復習 8分)
+
+> Correcting casual expressions in Japanese invitations and notices (やります➔開催いたします, タダ➔無料, ご連絡してください➔ご連絡ください), choosing proper email salutations (御中 for external teams, 各位 for internal teams, 様 for individuals), and writing meeting postponement emails using 打診・見合わせる・追ってご連絡.
+
+### 📝 文法・重要構文 (Grammar & Core Patterns)
+- **御中 (おんちゅう) vs 各位 (かくい) vs 様 (さま)** (`Onchū vs Kakui vs Sama`)
+  - 意味: 御中 = 社外の会社・部署宛て (External org/dept only); 各位 = 社内・複数の関係者宛て (Group/everyone, no 様 needed); 様 = 個人宛て (Individual).
+  - 例文: **ABC工業株式会社 営業部 御中 ／ 関係各位 ／ 企画部 谷藤様**
+  - かな: エービーシーこうぎょうかぶしきがいしゃ えいぎょうぶ おんちゅう ／ かんけいかくい ／ きかくぶ たにふじさま
+  - 英訳: *To ABC Industries Sales Dept / To All Concerned / To Ms. Tanifuji, Planning Dept*
+- **お忙しいとは思いますが、ぜひご参加をお願いいたします** (`O-isogashii to wa omoimasu ga, zehi go-sanka o onegai itashimasu`)
+  - 意味: Polite replacement for casual '忙しいとは思うけど、ぜひ参加してね！' in event or meeting invitations.
+  - 例文: **お忙しいところ申し訳ありませんが、是非、参加をお願いいたします。**
+  - かな: おいそがしいところもうしわけありませんが、ぜひ、さんかをおねがいいたします。
+  - 英訳: *We apologize for bothering you while busy, but we kindly ask for your participation.*
+- **ご＋動詞連用形＋ください（『ご連絡してください』は誤り）** (`Go + Verb stem + kudasai (avoid ~shite kudasai)`)
+  - 意味: Honorific request pattern drops する: use ご連絡ください / お申し込みください instead of ご連絡してください.
+  - 例文: **総務部の谷藤までご連絡ください。4月10日18時までにお申し込みください。**
+  - かな: そうむぶのたにふじまでごれんらくください。しがつとおかじゅうはちじまでにおもうしこみください。
+  - 英訳: *Please contact Tanifuji in General Affairs. Please apply by April 10 at 18:00.*
+
+### 💬 会話スクリプト (Kaiwa Dialogues)
+#### 会話 1：講演会案内メールの敬語添削と確認
+* **かな (Hiragana):** かいわ 1：こうえんかいあんないめーるのけいごてんさくとかくにん
+> ⏱️ **学習目安:** 暗記 **12分** ｜ 復習 **4分** ｜ 🟡 N4中級
+>
+> 🎙️ **口頭ロールプレイ:** Rewrite it naturally with your name and proper honorific request: 総務部の〔名前〕までご連絡ください。
+
+* **あなた (Boopalan)**:
+  * **日 (Kanji):** お疲れ様です。講演会の案内メールを作成したのですが、表現を確認していただけないでしょうか。
+  * **かな (Hiragana):** おつかれさまです。こうえんかいのあんないめーるをさくせいしたのですが、ひょうげんをかくにんしていただけないでしょうか。
+  <details>
+  <summary>🔤 Romaji & 英語 (クリックで表示)</summary>
+
+  * Romaji: *Otsukaresama desu. Kōenkai no annai mēru o sakusei shita no desu ga, hyōgen o kakunin shite itadakenai deshō ka.*
+  * 英: Thank you for your hard work. I drafted the lecture invitation email; could you please check the phrasing?
+
+  </details>
+* **谷藤先生 (Teacher)**:
+  * **日 (Kanji):** まず「やります」や「タダ」はカジュアルすぎますね。「中山健二様に来ていただき、講演会を開催いたします」「無料」に直しましょう。
+  * **かな (Hiragana):** まず「やります」や「ただ」はかじゅあるすぎますね。「なかのけんじさまにきていただき、こうえんかいをかいさいいたします」「むりょう」になおしましょう。
+  <details>
+  <summary>🔤 Romaji & 英語 (クリックで表示)</summary>
+
+  * Romaji: *Mazu 'yarimasu' ya 'tada' wa kajuaru sugimasu ne. 'Nakayama Kenji-sama ni kite itadaki, kōenkai o kaisai itashimasu' and 'muryō' ni naoshimashō.*
+  * 英: First, 'yarimasu' and 'tada' are too casual. Let's revise them to 'invite Kenji Nakayama-sama and hold the lecture (kaisai itashimasu)' and 'muryō' (free).
+
+  </details>
+* **あなた (Boopalan)**:
+  * **日 (Kanji):** 承知いたしました。「忙しいとは思うけど、ぜひ参加してね」は「お忙しいとは思いますが、ぜひ参加をお願いいたします」に変えます。
+  * **かな (Hiragana):** しょうちいたしました。「いそがしいとはおもうけど、ぜひさんかしてね」は「おいそがしいとはおもいますが、ぜひさんかをおねがいいたします」にかえます。
+  <details>
+  <summary>🔤 Romaji & 英語 (クリックで表示)</summary>
+
+  * Romaji: *Shōchi itashimashita. 'Isogashii to wa omou kedo, zehi sanka shite ne' wa 'O-isogashii to wa omoimasu ga, zehi sanka o onegai itashimasu' ni kaemasu.*
+  * 英: Understood. I will change 'I know you're busy, please join!' to 'Although I know you are busy, we kindly ask for your participation.'
+
+  </details>
+* **谷藤先生 (Teacher)**:
+  * **日 (Kanji):** あと「総務部の私にご連絡してください」も不自然です。「総務部の谷藤までご連絡ください」にしましょう。
+  * **かな (Hiragana):** あと「そうむぶのわたしにごれんらくしてください」もふしぜんですね。「そうむぶのたにふじまでごれんらくください」にしましょう。
+  <details>
+  <summary>🔤 Romaji & 英語 (クリックで表示)</summary>
+
+  * Romaji: *Ato 'Sōmubu no watashi ni go-renraku shite kudasai' mo fushizen desu. 'Sōmubu no Tanifuji made go-renraku kudasai' ni shimashō.*
+  * 英: Also, 'please contact me in General Affairs (go-renraku shite kudasai)' is unnatural. Make it 'Please contact Tanifuji of General Affairs (go-renraku kudasai).'
+
+  </details>
+
+> 🎯 **話し方の公式:** `中山健二様に来ていただき、開催いたします ＋ お忙しいとは存じますが、ぜひ参加をお願いいたします ＋ 〔氏名〕までご連絡ください`
+>
+> 💡 **Gemini Suggestion:** In formal announcements, write **19時〜21時** or **午後7時〜9時** consistently, and state exact deadlines like **申込期限：4月10日（金）18時まで**.
+
+#### 会話 2：定例会議延期のお知らせメールと宛名マナー（御中・各位）
+* **かな (Hiragana):** かいわ 2：ていれいかいぎえんきのおしらせめーるとあてなまなー（おんちゅう・かくい）
+> ⏱️ **学習目安:** 暗記 **14分** ｜ 復習 **4分** ｜ 🟡 N4中級
+>
+> 🎙️ **口頭ロールプレイ:** Reply that it is not decided yet and you will check everyone's schedules and follow up shortly using '見合わせます' and '追ってご連絡いたします'.
+
+* **メール件名 (Subject)**:
+  * **日 (Kanji):** 件名：定例会議延期のお知らせ
+  * **かな (Hiragana):** けんめい：ていれいかいぎえんきのおしらせ
+  <details>
+  <summary>🔤 Romaji & 英語 (クリックで表示)</summary>
+
+  * Romaji: *Kenmei: Teirei kaigi enki no oshirase*
+  * 英: Subject: Notice of Regular Meeting Postponement
+
+  </details>
+* **関係各位宛 (Body 1)**:
+  * **日 (Kanji):** 関係各位 お疲れ様です。次回の定例企画会議を10日（月）で打診いたしましたが、出張で出席できない方が複数いらっしゃいますので今回は見合わせます。
+  * **かな (Hiragana):** かんけいかくい おつかれさまです。じかいのていれいきかくかいぎをとおか（げつ）でだしんいたしましたが、しゅっちょうでしゅっせきできないかたがふくすういらっしゃいますのでこんかいはみあわせます。
+  <details>
+  <summary>🔤 Romaji & 英語 (クリックで表示)</summary>
+
+  * Romaji: *Kankei kakui. Otsukaresama desu. Jikai no teirei kikaku kaigi o tōka (getsu) de dashin itashimashita ga, shutchō de shusseki dekinai kata ga fukusū irasshaimasu node konkai wa miawasemasu.*
+  * 英: To all concerned: Thank you for your hard work. Although we proposed the 10th (Mon) for the next regular planning meeting, several members cannot attend due to business trips, so we will postpone it this time.
+
+  </details>
+* **結び (Closing)**:
+  * **日 (Kanji):** 新たな日程については、参加の皆様のスケジュールを確認し、追ってご連絡させていただきます。よろしくお願いいたします。企画部 谷藤
+  * **かな (Hiragana):** あらたなにっていについては、さんかのみなさまのすけじゅーるをかくにんし、おってごれんらくさせていただきます。よろしくお願いいたします。きかくぶ たにふじ
+  <details>
+  <summary>🔤 Romaji & 英語 (クリックで表示)</summary>
+
+  * Romaji: *Arata na nittei ni tsuite wa, sanka no minasama no sukejuuru o kakunin shi, otte go-renraku sasete itadakimasu. Yoroshiku onegai itashimasu. Kikakubu Tanifuji*
+  * 英: Regarding the new schedule, we will check the schedules of all participants and contact you shortly. Thank you for your understanding. Tanifuji, Planning Dept.
+
+  </details>
+
+> 🎯 **話し方の公式:** `関係各位 ＋ 〔日時〕で打診いたしましたが、〜いらっしゃいますので今回は見合わせます ＋ 追ってご連絡させていただきます`
+>
+> 💡 **Gemini Suggestion:** When addressing an external company department without a person's name, write `ABC工業株式会社 営業部 御中`. When addressing an internal department group, write `営業部 各位`.
+
+### 📸 授業スライド・原本スクリーンショット (Original Class Slides & Screenshots)
+* **メール敬語修正（ご苦労様/お疲れ様・開催いたします・ご連絡ください）** ([Screenshot_2026-10-14_at_19.49.13.png](./images/screenshots/Screenshot_2026-10-14_at_19.49.13.png))
+  * *OCR 要約:* ご苦労様→上から下 / お疲れ様→上から横 · 中山健二様に来ていただき、講演会を開催いたします · タダ→無料 · お忙しいとは思いますが、ぜひ、参加をお願いいたします · 総務部の谷藤までご連絡ください
+* **宛名の使い分け（御中は社外のみ・各位・様）** ([Screenshot_2026-10-14_at_20.12.23.png](./images/screenshots/Screenshot_2026-10-14_at_20.12.23.png))
+  * *OCR 要約:* ABC工業株式会社 営業部 御中（御中は社外の時のみ・グループへていねいに呼びかける）· 谷藤様 · 谷藤 御中(✗) · 営業部 各位
+* **件名：定例会議延期のお知らせ（打診・見合わせる・追ってご連絡）** ([Screenshot_2026-10-14_at_20.57.38.png](./images/screenshots/Screenshot_2026-10-14_at_20.57.38.png))
+  * *OCR 要約:* 件名：定例会議延期のお知らせ · 関係各位 · 次回の定例企画会議を10日（月）で打診いたしましたが、出張で出席できない方が複数いらっしゃいますので今回は見合わせます。追ってご連絡させて頂きます。
+
+### 📖 語彙 (Vocabulary with JLPT Levels)
+| 日本語 (Kanji) | JLPT | ひらがな (Reading) |
+|---|---|---|
+| 御中 | `N2` | おんちゅう |
+| 各位 | `N2` | かくい |
+| 開催する | `N3` | かいさいする |
+| 無料 | `N4` | むりょう |
+| 申込期限 | `N3` | もうしこみきげん |
+| 延期 | `N3` | えんき |
+| 打診する | `N1` | だしんする |
+| 見合わせる | `N2` | みあわせる |
+| 追って | `N2` | おって |
+| ご苦労様 | `N3` | ごくろうさま |
+
+<details>
+<summary>🔤 ローマ字・英語対訳表 (クリックで表示 / Click to reveal Romaji & English)</summary>
+
+| 日本語 (Kanji) | JLPT | ひらがな | Romaji | 英語 (English) |
+|---|---|---|---|---|
+| 御中 | `N2` | おんちゅう | onchū | To (external organization/department) |
+| 各位 | `N2` | かくい | kakui | To all concerned / everyone (group salutation) |
+| 開催する | `N3` | かいさいする | kaisai suru | to hold / host (an event, formal) |
+| 無料 | `N4` | むりょう | muryō | free of charge (formal replacement for タダ) |
+| 申込期限 | `N3` | もうしこみきげん | mōshikomi kigen | application deadline |
+| 延期 | `N3` | えんき | enki | postponement |
+| 打診する | `N1` | だしんする | dashin suru | to sound out / propose tentatively |
+| 見合わせる | `N2` | みあわせる | miawaseru | to hold off / postpone / put off |
+| 追って | `N2` | おって | otte | shortly / later / subsequently |
+| ご苦労様 | `N3` | ごくろうさま | gokurōsama | thank you for your work (used top-down only) |
+
+</details>
+
+---
+
+<a id="day-19-2026-10-19"></a>
+
+---
+
+## Day 19 (2026-10-19 / Monday): 電話とお詫び・請求書訂正（聴読解・問題6 / 教科書 p.36-38）
+* **かな (Hiragana):** でんわとおわび・せいきゅうしょていせい（ちょうどっかい・もんだい6 / きょうかしょ p.36-38）
+* **英語 (English):** Telephone Apologies & Invoice Corrections (Listening/Reading Problem 6, p.36-38)
+* **分類:** `Apology & Invoices` | ⏱️ 学習目安: **32分** (復習 9分)
+
+> Handling incoming client complaint calls about invoice quantity errors (請求書の数量間違い), verifying slip numbers (伝票番号), promising prompt correction and re-issuance (至急訂正したものをお送りいたします), missing enclosure apologies, and delayed callback handling.
+
+### 📝 文法・重要構文 (Grammar & Core Patterns)
+- **〜ようなので、確認をお願いできますか（婉曲な指摘）** (`~yō na node, kakunin o onegai dekimasu ka`)
+  - 意味: Soft, indirect way for a client to point out a suspected error in an invoice or delivery ('It seems like there is an error, so could you check it?').
+  - 例文: **請求書が間違っているようなので、確認をお願いできますか。**
+  - かな: せいきゅうしょがまちがっているようなので、かくにんをおねがいできますか。
+  - 英訳: *It looks like the invoice might have an error, so could you please check it?*
+- **それでは至急、訂正したものをお送りいたします** (`Sore dewa shikyū, teisei shita mono o o-okuri itashimasu`)
+  - 意味: Apologizing and committing to urgently send a corrected document while asking the client to wait on payment.
+  - 例文: **それでは至急、訂正したものをお送りいたしますので、お支払いのほうは、少々お待ちください。**
+  - かな: それではしきゅう、ていせいしたものをおおくりいたしますので、おしはらいのほうは、しょうしょうおまちください。
+  - 英訳: *In that case, we will urgently send you a corrected version, so please wait a moment on the payment.*
+- **請求書・納品・出荷・振込のビジネス語彙** (`Seikyūsho / Nōhin / Shukka / Furikomi`)
+  - 意味: Core Japanese accounting & logistics vocabulary: 伝票番号 (slip no.), 出荷日 (ship date), 単価 (unit price), 数量 (quantity), 金額（税込）(tax-included amount), 銀行振込 (bank transfer).
+  - 例文: **請求書の右上にある伝票番号を教えていただけますか。**
+  - かな: せいきゅうしょのみぎうえにあるでんぴょうばんごうをおしえていただけますか。
+  - 英訳: *Could you tell me the slip number in the upper right of the invoice?*
+
+### 💬 会話スクリプト (Kaiwa Dialogues)
+#### 会話 1：請求書の数量間違いのお詫びと訂正（キクカワ × いろは商事 / p.36）
+* **かな (Hiragana):** かいわ 1：せいきゅうしょのすうりょうまちがいのおわびとていせい（きくかわ × いろはしょうじ）
+> ⏱️ **学習目安:** 暗記 **15分** ｜ 復習 **4分** ｜ 🟡 N4中級
+>
+> 🎙️ **口頭ロールプレイ:** Apologize immediately and ask for the slip number in the top right corner to verify.
+
+* **男 (株式会社キクカワ)**:
+  * **日 (Kanji):** はい、株式会社キクカワでございます。
+  * **かな (Hiragana):** はい、かぶしきがいしゃきくかわでございます。
+  <details>
+  <summary>🔤 Romaji & 英語 (クリックで表示)</summary>
+
+  * Romaji: *Hai, Kabushiki-gaisha Kikukawa de gozaimasu.*
+  * 英: Hello, this is Kikukawa Co., Ltd.
+
+  </details>
+* **女 (いろは商事・田中)**:
+  * **日 (Kanji):** いろは商事の田中です。お世話になっております。
+  * **かな (Hiragana):** いろはしょうじのたなかです。おせわになっております。
+  <details>
+  <summary>🔤 Romaji & 英語 (クリックで表示)</summary>
+
+  * Romaji: *Iroha Shōji no Tanaka desu. O-sewa ni natte orimasu.*
+  * 英: This is Tanaka from Iroha Trading. Thank you for your continued business.
+
+  </details>
+* **男 (株式会社キクカワ)**:
+  * **日 (Kanji):** あ、こちらこそいつもお世話になっております。
+  * **かな (Hiragana):** あ、こちらこそいつもおせわになっております。
+  <details>
+  <summary>🔤 Romaji & 英語 (クリックで表示)</summary>
+
+  * Romaji: *A, kochira koso itsumo o-sewa ni natte orimasu.*
+  * 英: Ah, likewise, thank you always for your support.
+
+  </details>
+* **女 (いろは商事・田中)**:
+  * **日 (Kanji):** あの、本日、注文した品物が届きまして、請求書をいただいたんですが……。間違っているようなので、確認をお願いできますか。
+  * **かな (Hiragana):** あの、ほんじつ、ちゅうもんしたしなものがとどきまして、せいきゅうしょをいただいたんですが……。まちがっているようなので、かくにんをおねがいできますか。
+  <details>
+  <summary>🔤 Romaji & 英語 (クリックで表示)</summary>
+
+  * Romaji: *Ano, honjitsu, chūmon shita shinamono ga todokimashite, seikyūsho o itadaita n desu ga... Machigatte iru yō na node, kakunin o onegai dekimasu ka.*
+  * 英: Um, the items we ordered arrived today along with the invoice... It seems to be wrong, so could you please check it?
+
+  </details>
+* **男 (株式会社キクカワ)**:
+  * **日 (Kanji):** あ、それは申し訳ありません。では、確認いたしますので、請求書の右上にある伝票番号を教えていただけますか。
+  * **かな (Hiragana):** あ、それはもうしわけありません。では、かくにんいたしますので、せいきゅうしょのみぎうえにあるでんぴょうばんごうをおしえていただけますか。
+  <details>
+  <summary>🔤 Romaji & 英語 (クリックで表示)</summary>
+
+  * Romaji: *A, sore wa mōshiwake arimasen. Dewa, kakunin itashimasu node, seikyūsho no migiue ni aru denpyō bangō o oshiete itadakemasu ka.*
+  * 英: Oh, I am very sorry about that. Let me check it, so could you tell me the slip number in the upper right of the invoice?
+
+  </details>
+* **女 (いろは商事・田中)**:
+  * **日 (Kanji):** あ、はい、148551です。
+  * **かな (Hiragana):** あ、はい、148551です。
+  <details>
+  <summary>🔤 Romaji & 英語 (クリックで表示)</summary>
+
+  * Romaji: *A, hai, ichi-yon-hachi-go-go-ichi desu.*
+  * 英: Ah, yes, it is 148551.
+
+  </details>
+* **男 (株式会社キクカワ)**:
+  * **日 (Kanji):** 148551ですね、ありがとうございます。……あ、はい、1月14日に出荷したものですね。
+  * **かな (Hiragana):** 148551ですね、ありがとうございます。……あ、はい、いちがつじゅうよっかにしゅっかしたものですね。
+  <details>
+  <summary>🔤 Romaji & 英語 (クリックで表示)</summary>
+
+  * Romaji: *Ichi-yon-hachi-go-go-ichi desu ne, arigatō gozaimasu... A, hai, ichigatsu jūyokka ni shukka shita mono desu ne.*
+  * 英: 148551, thank you... Ah, yes, the one shipped on January 14.
+
+  </details>
+* **女 (いろは商事・田中)**:
+  * **日 (Kanji):** はい、そうです。それで、商品番号787のモニタは2台お願いしたんですが、751のプロジェクタのほうは1台しかお願いしていないんですが……。
+  * **かな (Hiragana):** はい、そうです。それで、しょうひんばんごう787のもにたは2だいおねがいしたんですが、751のぷろじぇくたのほうは1だいしかおねがいしていないんですが……。
+  <details>
+  <summary>🔤 Romaji & 英語 (クリックで表示)</summary>
+
+  * Romaji: *Hai, sō desu. Sore de, shōhin bangō nana-hachi-nana no monita wa ni-dai onegai shita n desu ga, nana-go-ichi no purojekuta no hō wa ichi-dai shika onegai shite inai n desu ga...*
+  * 英: Yes, that's right. We ordered 2 monitors (#787), but we only ordered 1 projector (#751)...
+
+  </details>
+* **男 (株式会社キクカワ)**:
+  * **日 (Kanji):** あ、申し訳ございません。納品も2台でしたか？
+  * **かな (Hiragana):** あ、もうしわけございません。のうひんも2だいでしたか？
+  <details>
+  <summary>🔤 Romaji & 英語 (クリックで表示)</summary>
+
+  * Romaji: *A, mōshiwake gozaimasen. Nōhin mo ni-dai deshita ka?*
+  * 英: Oh, I am terribly sorry. Were 2 units delivered as well?
+
+  </details>
+* **女 (いろは商事・田中)**:
+  * **日 (Kanji):** いえ、納品は1台でしたので、大丈夫です。
+  * **かな (Hiragana):** いえ、のうひんは1だいでしたので、だいじょうぶです。
+  <details>
+  <summary>🔤 Romaji & 英語 (クリックで表示)</summary>
+
+  * Romaji: *Ie, nōhin wa ichi-dai deshita node, daijōbu desu.*
+  * 英: No, only 1 unit was delivered, so that part is fine.
+
+  </details>
+* **男 (株式会社キクカワ)**:
+  * **日 (Kanji):** そうですか。申し訳ありません。それでは至急、訂正したものをお送りいたしますので、お支払いのほうは、少々お待ちください。
+  * **かな (Hiragana):** そうですか。もうしわけありません。それではしきゅう、ていせいしたものをおおくりいたしますので、おしはらいのほうは、しょうしょうおまちください。
+  <details>
+  <summary>🔤 Romaji & 英語 (クリックで表示)</summary>
+
+  * Romaji: *Sō desu ka. Mōshiwake arimasen. Sore dewa shikyū, teisei shita mono o o-okuri itashimasu node, o-shiharai no hō wa, shōshō o-machi kudasai.*
+  * 英: I see. I apologize. Then we will urgently send you a corrected invoice, so please hold off on the payment for a short while.
+
+  </details>
+
+> 🎯 **話し方の公式:** `それは申し訳ありません。確認いたしますので、伝票番号を教えていただけますか ＋ 至急、訂正したものをお送りいたします`
+>
+> 💡 **Gemini Suggestion:** Memorize the invoice pair: **出荷 (shipping)** leaves the warehouse, **納品 (delivery)** arrives at the client, and **請求書 (invoice)** bills them.
+
+#### 会話 2：封筒への資料入れ忘れ・電話でのお詫び（p.37 話してみよう）
+* **かな (Hiragana):** かいわ 2：ふうとうへのしりょういれわすれ・でんわでのおわび
+> ⏱️ **学習目安:** 暗記 **10分** ｜ 復習 **3分** ｜ 🟡 N4中級
+>
+> 🎙️ **口頭ロールプレイ:** Apologize politely and state you will send it immediately.
+
+* **取引先 (Client)**:
+  * **日 (Kanji):** 先日お送りいただいた書類の中に、お願いした資料が入っていなかったようなんですが。
+  * **かな (Hiragana):** せんじつおおくりいただいたしょるいのなかに、おねがいしたしりょうがはいっていなかったようなんですが。
+  <details>
+  <summary>🔤 Romaji & 英語 (クリックで表示)</summary>
+
+  * Romaji: *Senjitsu o-okuri itadaita shorui no naka ni, onegai shita shiryō ga haitte inakatta yō nan desu ga.*
+  * 英: It seems the document we requested wasn't inside the papers you sent the other day.
+
+  </details>
+* **あなた (Boopalan)**:
+  * **日 (Kanji):** 大変申し訳ございません。こちらの確認不足でご迷惑をおかけいたしました。
+  * **かな (Hiragana):** たいへんもうしわけございません。こちらのかくにんぶそくでごめいわくをおかけいたしました。
+  <details>
+  <summary>🔤 Romaji & 英語 (クリックで表示)</summary>
+
+  * Romaji: *Taihen mōshiwake gozaimasen. Kochira no kakunin-busoku de go-meiwaku o o-kake itashimashita.*
+  * 英: I am terribly sorry. My lack of verification caused you trouble.
+
+  </details>
+* **取引先 (Client)**:
+  * **日 (Kanji):** すみませんが、もう一度、送っていただけますか。
+  * **かな (Hiragana):** すみませんが、もういちど、おくっていただけますか。
+  <details>
+  <summary>🔤 Romaji & 英語 (クリックで表示)</summary>
+
+  * Romaji: *Sumimasen ga, mō ichido, okutte itadakemasu ka.*
+  * 英: Excuse me, could you send it again?
+
+  </details>
+* **あなた (Boopalan)**:
+  * **日 (Kanji):** はい、すぐに手配してお送りいたします。
+  * **かな (Hiragana):** はい、すぐにてはいしておおくりいたします。
+  <details>
+  <summary>🔤 Romaji & 英語 (クリックで表示)</summary>
+
+  * Romaji: *Hai, sugu ni tehai shite o-okuri itashimasu.*
+  * 英: Yes, I will arrange and send it right away.
+
+  </details>
+* **取引先 (Client)**:
+  * **日 (Kanji):** わかりました。お待ちしています。
+  * **かな (Hiragana):** わかりました。おまちしています。
+  <details>
+  <summary>🔤 Romaji & 英語 (クリックで表示)</summary>
+
+  * Romaji: *Wakarimashita. O-machi shite imasu.*
+  * 英: Understood. I will be waiting.
+
+  </details>
+* **あなた (Boopalan)**:
+  * **日 (Kanji):** この度はお手数をおかけして大変申し訳ございませんでした。以後十分注意いたします。
+  * **かな (Hiragana):** このたびはおてすうをおかけしてたいへんもうしわけございませんでした。いごじゅうぶんちゅういいたします。
+  <details>
+  <summary>🔤 Romaji & 英語 (クリックで表示)</summary>
+
+  * Romaji: *Kono tabi wa o-tesū o o-kake shite taihen mōshiwake gozaimasen deshita. Igo jūbun chūi itashimasu.*
+  * 英: I deeply apologize for the trouble caused this time. I will be very careful from now on.
+
+  </details>
+
+> 🎯 **話し方の公式:** `大変申し訳ございません ＋ すぐに手配してお送りいたします ＋ お手数をおかけして申し訳ございませんでした`
+>
+> 💡 **Gemini Suggestion:** Adding **お手数をおかけして (for causing you trouble/effort)** at the end shows genuine awareness of the client's inconvenience.
+
+#### 会話 3：長瀬さんへの折り返し連絡遅延への電話応対（p.38 場面A）
+* **かな (Hiragana):** かいわ 3：ながせさんへのおりかえしれんらくちえんへのでんわおうたい
+> ⏱️ **学習目安:** 暗記 **12分** ｜ 復習 **4分** ｜ 🟡 N4中級
+>
+> 🎙️ **口頭ロールプレイ:** State that Nagase is out visiting a client all day today (no -san), apologize, and promise he will definitely contact them tomorrow.
+
+* **JT工業 (Caller)**:
+  * **日 (Kanji):** お忙しいところ恐れ入りますが、長瀬様はいらっしゃいますか。先日から何度も連絡をお願いしているのに、お返事がなくて急いでおりまして。
+  * **かな (Hiragana):** おいそがしいところおそれいりますが、ながせさまはいらっしゃいますか。せんじつからなんどもれんらくをおねがいしているのに、おへんじがなくていそいでおりまして。
+  <details>
+  <summary>🔤 Romaji & 英語 (クリックで表示)</summary>
+
+  * Romaji: *O-isogashii tokoro osoreirimasu ga, Nagase-sama wa irasshaimasu ka. Senjitsu kara nando mo renraku o onegai shite iru noni, o-henji ga nakute isoide orimashite.*
+  * 英: Sorry to bother you, is Mr. Nagase available? I've requested a callback several times since the other day with no reply, and it's urgent.
+
+  </details>
+* **ABC販売 (あなた)**:
+  * **日 (Kanji):** 大変申し訳ございません。長瀬は本日、終日取引先へ外出しております。何度もご連絡いただいておりますのに、誠に申し訳ございません。
+  * **かな (Hiragana):** たいへんもうしわけございません。ながせはほんじつ、しゅうじつとりひきさきへがいしゅつしております。なんどもごれんらくいただいておりますのに、まことにもうしわけございません。
+  <details>
+  <summary>🔤 Romaji & 英語 (クリックで表示)</summary>
+
+  * Romaji: *Taihen mōshiwake gozaimasen. Nagase wa honjitsu, shūjitsu torihikisaki e gaishutsu shite orimasu. Nando mo go-renraku itadaite orimasu noni, makoto ni mōshiwake gozaimasen.*
+  * 英: I am terribly sorry. Nagase is visiting a client all day today. I sincerely apologize despite your repeated calls.
+
+  </details>
+* **ABC販売 (あなた)**:
+  * **日 (Kanji):** 本日戻り次第、すぐにご連絡内容をお伝えし、明日は必ず長瀬よりご連絡させますので、今しばらくお待ちいただけますでしょうか。
+  * **かな (Hiragana):** ほんじつもどりしだい、すぐにごれんらくないようをおつたえし、あしたはかならずながせよりごれんらくさせますので、いましばらくおまちいただけますでしょうか。
+  <details>
+  <summary>🔤 Romaji & 英語 (クリックで表示)</summary>
+
+  * Romaji: *Honjitsu modori-shidai, sugu ni go-renraku naiyō o o-tsutae shi, ashita wa kanarazu Nagase yori go-renraku sasemasu node, ima shibaraku o-machi itadakemasu deshō ka.*
+  * 英: As soon as he returns today, I will convey your message immediately and have Nagase definitely contact you tomorrow; could you wait just a little longer?
+
+  </details>
+
+> 🎯 **話し方の公式:** `〔上司姓〕は終日取引先へ外出しております ＋ 明日は必ずご連絡させますので`
+>
+> 💡 **Gemini Suggestion:** Even if the delay wasn't your personal fault, take company ownership with **何度もご連絡いただいておりますのに、誠に申し訳ございません**.
+
+### 📸 授業スライド・原本スクリーンショット (Original Class Slides & Screenshots)
+* **問題6 聴読解：株式会社いろは商事宛 請求書（伝票番号 148551）** ([Screenshot_2026-10-19_at_18.40.17.png](./images/screenshots/Screenshot_2026-10-19_at_18.40.17.png))
+  * *OCR 要約:* 問題6 聴読解 track 06 · 請求書 · 伝票番号 148551 · 商品番号/商品名/数量/単価/金額（税込） · 合計 362,400円 · 株式会社キクカワ
+* **p.36 C：電話とお詫び（スクリプトと語彙・請求書確認）** ([Screenshot_2026-10-19_at_18.40.35.png](./images/screenshots/Screenshot_2026-10-19_at_18.40.35.png))
+  * *OCR 要約:* 36 C：電話とお詫び · スクリプトと語彙 · 伝票 / 出荷 / 請求書 / 振込 / 数量 / 単価 / プロジェクタ / モニタ / 納品 / 訂正
+* **p.37 問題6 follow-up・聞いてみよう・話してみよう（封筒の資料入れ忘れ）** ([Screenshot_2026-10-19_at_18.40.49.png](./images/screenshots/Screenshot_2026-10-19_at_18.40.49.png))
+  * *OCR 要約:* 37 問題6 · ①請求書をどのように訂正しますか ②女の人はどうしますか · 聞いてみよう track 07 · 話してみよう：封筒に資料を入れ忘れてしまいました
+* **p.38 ロールプレイ場面A（長瀬さん折り返し遅延）＆ 場面B（パソコン単価間違い）** ([Screenshot_2026-10-19_at_19.00.48.png](./images/screenshots/Screenshot_2026-10-19_at_19.00.48.png))
+  * *OCR 要約:* 38 C：電話とお詫び · A. 長瀬さんと話したい／明日は必ず連絡させる(track 08) · B. 注文したパソコンの単価に間違いがあった(track 09)
+
+### 📖 語彙 (Vocabulary with JLPT Levels)
+| 日本語 (Kanji) | JLPT | ひらがな (Reading) |
+|---|---|---|
+| 伝票 | `N2` | でんぴょう |
+| 出荷 | `N2` | しゅっか |
+| 請求書 | `N3` | せいきゅうしょ |
+| 振込 | `N3` | ふりこみ |
+| 数量 | `N2` | すうりょう |
+| 単価 | `N2` | たんか |
+| 納品 | `N2` | のうひん |
+| 訂正 | `N3` | ていせい |
+| 至急 | `N2` | しきゅう |
+| 封筒 | `N4` | ふうとう |
+
+<details>
+<summary>🔤 ローマ字・英語対訳表 (クリックで表示 / Click to reveal Romaji & English)</summary>
+
+| 日本語 (Kanji) | JLPT | ひらがな | Romaji | 英語 (English) |
+|---|---|---|---|---|
+| 伝票 | `N2` | でんぴょう | denpyō | slip / voucher / form |
+| 出荷 | `N2` | しゅっか | shukka | shipping / dispatch |
+| 請求書 | `N3` | せいきゅうしょ | seikyūsho | invoice / bill |
+| 振込 | `N3` | ふりこみ | furikomi | bank transfer |
+| 数量 | `N2` | すうりょう | sūryō | quantity |
+| 単価 | `N2` | たんか | tanka | unit price |
+| 納品 | `N2` | のうひん | nōhin | delivery of goods |
+| 訂正 | `N3` | ていせい | teisei | correction / revision |
+| 至急 | `N2` | しきゅう | shikyū | urgently / immediately |
+| 封筒 | `N4` | ふうとう | fūtō | envelope |
+
+</details>
+
+---
+
+<a id="day-20-2026-10-20"></a>
+
+---
+
+## Day 20 (2026-10-20 / Tuesday): 電話とお詫び実践・不注意のお詫びと上司へのミス報告（教科書 p.40, p.42）
+* **かな (Hiragana):** でんわとおわびじっせん・ふちゅういのおわびとじょうしへのみすほうこく（きょうかしょ p.40, p.42）
+* **英語 (English):** Practical Apology Execution, Thorough Prevention & Reporting Mistakes to Your Manager
+* **分類:** `Escalation & Reporting` | ⏱️ 学習目安: **26分** (復習 7分)
+
+> Complete roleplay for client invoice unit-price mistakes (p.40: admitting carelessness こちらの不注意で and pledging thorough prevention 二度とこのようなことがないように注意を徹底いたします), plus the 4-step structure for reporting a solved mistake to your manager Yamada-kachō (p.42).
+
+### 📝 文法・重要構文 (Grammar & Core Patterns)
+- **こちらの不注意でご迷惑をおかけして大変申し訳ありません** (`Kochira no fuchūi de go-meiwaku o o-kake shite taihen mōshiwake arimasen`)
+  - 意味: Admitting fault cleanly without excuses when an internal error (such as wrong unit price) is confirmed.
+  - 例文: **すぐに訂正させていただきます。こちらの不注意でご迷惑をおかけして大変申し訳ありません。**
+  - かな: すぐにていせいさせていただきます。こちらのふちゅういでごめいわくをおかけしてたいへんもうしわけありません。
+  - 英訳: *We will correct it immediately. We are terribly sorry for causing trouble due to our carelessness.*
+- **二度とこのようなことがないように、注意を徹底いたします** (`Nido to kono yō na koto ga nai yō ni, chūi o tettei itashimasu`)
+  - 意味: Closing an apology call by pledging rigorous prevention so the mistake will never happen again.
+  - 例文: **二度とこのようなことがないように、注意を徹底いたします。大変申し訳ありませんでした。**
+  - かな: にどとこのようなことがないように、ちゅういをてっていいたします。たいへんもうしわけありませんでした。
+  - 英訳: *We will exercise thorough care so that this never happens again. We sincerely apologize.*
+- **上司へのミス報告 4ステップ (Report to Manager)** (`Jōshi e no misu hōkoku 4-step`)
+  - 意味: ① 声をかける (Excuse me, do you have a minute?) ➔ ② ミスの内容 (Client pointed out unit price error) ➔ ③ ミスへの対応 (Corrected, sent, and emailed client) ➔ ④ お詫びと今後 (Apologize & vow care).
+  - 例文: **山田課長、今よろしいでしょうか。実は、JT工業に納品したパソコンの請求書の単価に間違いがございまして……。**
+  - かな: やまだかちょう、いまよろしいでしょうか。じつは、じぇーてぃーこうぎょうにのうひんしたぱそこんのせいきゅうしょのたんかにまちがいがございまして……。
+  - 英訳: *Manager Yamada, do you have a moment? Actually, there was an error in the unit price on the PC invoice delivered to JT Industries...*
+
+### 💬 会話スクリプト (Kaiwa Dialogues)
+#### 会話 1：パソコン請求書の単価間違いのお詫びと再発防止（JT工業 × ABC販売 / p.40）
+* **かな (Hiragana):** かいわ 1：ぱそこんせいきゅうしょのたんかまちがいのおわびとさいはつぼうし
+> ⏱️ **学習目安:** 暗記 **14分** ｜ 復習 **4分** ｜ 🟡 N4中級
+>
+> 🎙️ **口頭ロールプレイ:** Promise urgent delivery and pledge thorough prevention so it never happens again.
+
+* **JT工業 (Client)**:
+  * **日 (Kanji):** 注文したパソコンの請求書が届いたんですが。
+  * **かな (Hiragana):** ちゅうもんしたぱそこんのせいきゅうしょがとどいたんですが。
+  <details>
+  <summary>🔤 Romaji & 英語 (クリックで表示)</summary>
+
+  * Romaji: *Chūmon shita pasokon no seikyūsho ga todoita n desu ga.*
+  * 英: The invoice for the PCs we ordered arrived...
+
+  </details>
+* **ABC販売 (あなた)**:
+  * **日 (Kanji):** 昨日納品させていただいた分ですね。何かございましたでしょうか。
+  * **かな (Hiragana):** きのうのうひんさせていただいたぶんですね。なにかございましたでしょうか。
+  <details>
+  <summary>🔤 Romaji & 英語 (クリックで表示)</summary>
+
+  * Romaji: *Kinō nōhin sasete itadaita bun desu ne. Nani ka gozaimashita deshō ka.*
+  * 英: That's the batch we delivered yesterday, right? Was there an issue?
+
+  </details>
+* **JT工業 (Client)**:
+  * **日 (Kanji):** ええ、それが単価に間違いがあるようなんですが。
+  * **かな (Hiragana):** ええ、それがたんかにまちがいがあるようなんですが。
+  <details>
+  <summary>🔤 Romaji & 英語 (クリックで表示)</summary>
+
+  * Romaji: *Ee, sore ga tanka ni machigai ga aru yō nan desu ga.*
+  * 英: Yes, there seems to be an error in the unit price.
+
+  </details>
+* **ABC販売 (あなた)**:
+  * **日 (Kanji):** そうですか。それは大変申し訳ございません。ただいま確認いたしますので、少々お待ちください。
+  * **かな (Hiragana):** そうですか。それはたいへんもうしわけございません。ただいまかくにんいたしますので、しょうしょうおまちください。
+  <details>
+  <summary>🔤 Romaji & 英語 (クリックで表示)</summary>
+
+  * Romaji: *Sō desu ka. Sore wa taihen mōshiwake gozaimasen. Tadaima kakunin itashimasu node, shōshō o-machi kudasai.*
+  * 英: Is that so? I am terribly sorry. Let me check right away, so please wait a moment.
+
+  </details>
+* **ABC販売 (あなた)**:
+  * **日 (Kanji):** 今、確認させて頂きました。すぐに訂正させて頂きます。こちらの不注意でご迷惑をおかけして大変申し訳ありません。
+  * **かな (Hiragana):** いま、かくにんさせていただきました。すぐにていせいさせていただきます。こちらのふちゅういでごめいわくをおかけしてたいへんもうしわけありません。
+  <details>
+  <summary>🔤 Romaji & 英語 (クリックで表示)</summary>
+
+  * Romaji: *Ima, kakunin sasete itadakimashita. Sugu ni teisei sasete itadakimasu. Kochira no fuchūi de go-meiwaku o o-kake shite taihen mōshiwake arimasen.*
+  * 英: I have just confirmed it. We will correct it immediately. We are very sorry for troubling you due to our carelessness.
+
+  </details>
+* **JT工業 (Client)**:
+  * **日 (Kanji):** 訂正はなるべく早くお願いしますよ。
+  * **かな (Hiragana):** ていせいはなるべくはやくおねがいしますよ。
+  <details>
+  <summary>🔤 Romaji & 英語 (クリックで表示)</summary>
+
+  * Romaji: *Teisei wa narubeku hayaku onegai shimasu yo.*
+  * 英: Please make the correction as soon as possible.
+
+  </details>
+* **ABC販売 (あなた)**:
+  * **日 (Kanji):** はい、至急訂正したものをお送りいたします。
+  * **かな (Hiragana):** はい、しきゅうていせいしたものをおおくりいたします。
+  <details>
+  <summary>🔤 Romaji & 英語 (クリックで表示)</summary>
+
+  * Romaji: *Hai, shikyū teisei shita mono o o-okuri itashimasu.*
+  * 英: Yes, we will urgently send the corrected invoice.
+
+  </details>
+* **JT工業 (Client)**:
+  * **日 (Kanji):** よろしくお願いします。
+  * **かな (Hiragana):** よろしくおねがいします。
+  <details>
+  <summary>🔤 Romaji & 英語 (クリックで表示)</summary>
+
+  * Romaji: *Yoroshiku onegai shimasu.*
+  * 英: Please do.
+
+  </details>
+* **ABC販売 (あなた)**:
+  * **日 (Kanji):** 二度とこのようなことがないように、注意を徹底いたします。大変申し訳ありませんでした。
+  * **かな (Hiragana):** にどとこのようなことがないように、ちゅういをてっていいたします。たいへんもうしわけありませんでした。
+  <details>
+  <summary>🔤 Romaji & 英語 (クリックで表示)</summary>
+
+  * Romaji: *Nido to kono yō na koto ga nai yō ni, chūi o tettei itashimasu. Taihen mōshiwake arimasen deshita.*
+  * 英: We will thoroughly enforce care so this never happens again. We sincerely apologize.
+
+  </details>
+
+> 🎯 **話し方の公式:** `こちらの不注意でご迷惑をおかけして ＋ 至急訂正したものをお送りいたします ＋ 二度とこのようなことがないように、注意を徹底いたします`
+>
+> 💡 **Gemini Suggestion:** Pairing **こちらの不注意で (due to our carelessness)** with **注意を徹底いたします (we will enforce thorough care)** shows accountability and professionalism.
+
+#### 会話 2：上司（山田課長）への請求書ミス・対応完了報告（p.42 話してみよう）
+* **かな (Hiragana):** かいわ 2：じょうし（やまだかちょう）へのせいきゅうしょみす・たいおうかんりょうほうこく
+> ⏱️ **学習目安:** 暗記 **12分** ｜ 復習 **3分** ｜ 🟡 N4中級
+>
+> 🎙️ **口頭ロールプレイ:** Report clearly that you corrected and sent the invoice right away and notified the client by email.
+
+* **あなた (Boopalan)**:
+  * **日 (Kanji):** 山田課長、今少しよろしいでしょうか。ご報告したいことがございまして。
+  * **かな (Hiragana):** やまだかちょう、いますこしよろしいでしょうか。ごほうこくしたいことがございまして。
+  <details>
+  <summary>🔤 Romaji & 英語 (クリックで表示)</summary>
+
+  * Romaji: *Yamada-kachō, ima sukoshi yoroshii deshō ka. Go-hōkoku shitai koto ga gozaimashite.*
+  * 英: Manager Yamada, do you have a moment now? I have something to report.
+
+  </details>
+* **山田課長 (Manager)**:
+  * **日 (Kanji):** うん、どうしたの？
+  * **かな (Hiragana):** うん、どうしたの？
+  <details>
+  <summary>🔤 Romaji & 英語 (クリックで表示)</summary>
+
+  * Romaji: *Un, dō shita no?*
+  * 英: Yeah, what happened?
+
+  </details>
+* **あなた (Boopalan)**:
+  * **日 (Kanji):** 実は、JT工業に納品したパソコンの請求書の単価に間違いがあったことが、先方からのご指摘でわかりました。
+  * **かな (Hiragana):** じつは、じぇーてぃーこうぎょうにのうひんしたぱそこんのせいきゅうしょのたんかにまちがいがあったことが、せんぽうからのごしてきでわかりました。
+  <details>
+  <summary>🔤 Romaji & 英語 (クリックで表示)</summary>
+
+  * Romaji: *Jitsu wa, JT Kōgyō ni nōhin shita pasokon no seikyūsho no tanka ni machigai ga atta koto ga, senpō kara no go-shiteki de wakarimashita.*
+  * 英: Actually, it came to light from the client's inquiry that there was an error in the unit price of the PC invoice delivered to JT Industries.
+
+  </details>
+* **山田課長 (Manager)**:
+  * **日 (Kanji):** そう。それで？
+  * **かな (Hiragana):** そう。それで？
+  <details>
+  <summary>🔤 Romaji & 英語 (クリックで表示)</summary>
+
+  * Romaji: *Sō. Sore de?*
+  * 英: I see. And then?
+
+  </details>
+* **あなた (Boopalan)**:
+  * **日 (Kanji):** 請求書はすぐに訂正して送付し、先方にはその旨をメールでご連絡いたしました。
+  * **かな (Hiragana):** せいきゅうしょはすぐにていせいしてそうふし、せんぽうにはそのむねをめーるでごれんらくいたしました。
+  <details>
+  <summary>🔤 Romaji & 英語 (クリックで表示)</summary>
+
+  * Romaji: *Seikyūsho wa sugu ni teisei shite sōfu shi, senpō ni wa sono mune o mēru de go-renraku itashimashita.*
+  * 英: I immediately corrected and sent the invoice, and notified the client by email.
+
+  </details>
+* **山田課長 (Manager)**:
+  * **日 (Kanji):** わかった。じゃ、今後気を付けるようにね。
+  * **かな (Hiragana):** わかった。じゃ、こんごきをつけるようにね。
+  <details>
+  <summary>🔤 Romaji & 英語 (クリックで表示)</summary>
+
+  * Romaji: *Wakatta. Ja, kongo ki o tsukeru yō ni ne.*
+  * 英: Understood. Well, make sure to be careful going forward.
+
+  </details>
+* **あなた (Boopalan)**:
+  * **日 (Kanji):** 確認不足で申し訳ございませんでした。今後このようなことがないよう、十分気を付けます。
+  * **かな (Hiragana):** かくにんぶそくでもうしわけございませんでした。こんごこのようなことがないよう、じゅうぶんきをつけます。
+  <details>
+  <summary>🔤 Romaji & 英語 (クリックで表示)</summary>
+
+  * Romaji: *Kakunin-busoku de mōshiwake gozaimasen deshita. Kongo kono yō na koto ga nai yō, jūbun ki o tsukemasu.*
+  * 英: I apologize for my lack of checking. I will be very careful so this doesn't happen again.
+
+  </details>
+
+> 🎯 **話し方の公式:** `①声かけ ➔ ②ミス内容（先方からの指摘で判明） ➔ ③対応完了（訂正・送付・連絡済み） ➔ ④お詫びと今後の注意`
+>
+> 💡 **Gemini Suggestion:** Notice **先方からの指摘 (pointed out by the client)**—using **先方 (senpō)** is cleaner and more professional than saying あの会社.
+
+### 📸 授業スライド・原本スクリーンショット (Original Class Slides & Screenshots)
+* **p.40 場面2：JT工業×ABC販売 単価間違い謝罪スクリプト** ([Screenshot_2026-10-20_at_19.46.41.png](./images/screenshots/Screenshot_2026-10-20_at_19.46.41.png))
+  * *OCR 要約:* P.40 場面2 · ただいま確認いたしますので、少々お待ちください · こちらの不注意でご迷惑をおかけして大変申し訳ありません · 二度とこのようなことがないように、注意を徹底いたします
+* **p.42 話してみよう：山田課長への単価ミス報告** ([Screenshot_2026-10-20_at_20.24.45.png](./images/screenshots/Screenshot_2026-10-20_at_20.24.45.png))
+  * *OCR 要約:* 42 C：電話とお詫び · 話してみよう · JT工業に納品したパソコンの請求書の単価間違いを山田課長に報告する（①声かけ ②ミス内容 ③対応 ④謝罪と今後の注意）
+
+### 📖 語彙 (Vocabulary with JLPT Levels)
+| 日本語 (Kanji) | JLPT | ひらがな (Reading) |
+|---|---|---|
+| 不注意 | `N2` | ふちゅうい |
+| 徹底する | `N2` | てっていする |
+| 二度と | `N3` | にどと |
+| 指摘 | `N2` | してき |
+| 送付する | `N2` | そうふする |
+| 先方 | `N2` | せんぽう |
+| なるべく早く | `N4` | なるべくはやく |
+| 確認不足 | `N2` | かくにんぶそく |
+
+<details>
+<summary>🔤 ローマ字・英語対訳表 (クリックで表示 / Click to reveal Romaji & English)</summary>
+
+| 日本語 (Kanji) | JLPT | ひらがな | Romaji | 英語 (English) |
+|---|---|---|---|---|
+| 不注意 | `N2` | ふちゅうい | fuchūi | carelessness / inattention |
+| 徹底する | `N2` | てっていする | tettei suru | to enforce thoroughly / be thorough |
+| 二度と | `N3` | にどと | nido to | never again (with negative) |
+| 指摘 | `N2` | してき | shiteki | pointing out / feedback |
+| 送付する | `N2` | そうふする | sōfu suru | to send / forward (documents) |
+| 先方 | `N2` | せんぽう | senpō | the other party / client |
+| なるべく早く | `N4` | なるべくはやく | narubeku hayaku | as soon as possible |
+| 確認不足 | `N2` | かくにんぶそく | kakunin-busoku | insufficient verification / lack of checking |
+
+</details>
+
+---
+
+<a id="day-21-2026-10-26"></a>
+
+---
+
+## Day 21 (2026-10-26 / Monday): 値下げ交渉・価格交渉の敬語と表現（教科書 p.74 G：値下げ交渉）
+* **かな (Hiragana):** ねさげこうしょう・かかくこうしょうのけいごとひょうげん（きょうかしょ p.74 G：ねさげこうしょう）
+* **英語 (English):** Price Reduction Negotiation Script & Expressions (Textbook p.74)
+* **分類:** `Price Negotiation` | ⏱️ 学習目安: **22分** (復習 6分)
+
+> Mastering B2B price negotiation Japanese from Textbook p.74: gracefully deflecting immediate discount demands using 私個人の一存ではお返事いたしかねます (cannot decide on my own), proposing internal review (一旦社に持ち帰って検討させていただきたい), and expressing tight margins (ぎりぎり / ご希望を反映して).
+
+### 📝 文法・重要構文 (Grammar & Core Patterns)
+- **私個人の一存では何ともお返事いたしかねます（〜かねる）** (`Watakushi kojin no ichizon de wa nan tomo o-henji itashikanemasu`)
+  - 意味: Formal refusal/deferral: 〜かねる = unable to / hard to do. '一存 (ichizon)' = one's own sole discretion.
+  - 例文: **私個人の一存では何ともお返事いたしかねますので、一旦、社に持ち帰って検討させていただきたいのですが。**
+  - かな: わたくしこじんのいちぞんではなんともおへんじいたしかねますので、いったん、しゃにもちかえってけんとうさせていただきたいのですが。
+  - 英訳: *I cannot give an answer on my own authority alone, so I would like to take this back to my company to review.*
+- **ぎりぎり / ご希望を反映して (At rock bottom / Reflecting your wishes)** (`Girigiri / Go-kibō o han'ei shite`)
+  - 意味: Explaining that your estimate is already at the bare minimum after incorporating the customer's requirements.
+  - 例文: **えーと、これ、ぎりぎりなんですよ。お客様のご希望を反映してお出ししたんですが……。**
+  - かな: えーと、これ、ぎりぎりなんですよ。おきゃくさまのごきぼうをはんえいしておだししたんですが……。
+  - 英訳: *Well, this is already at our very limit. We prepared it reflecting all of your requests...*
+- **親身に対処する / 条件をのむ** (`Shinmi ni taisho suru / Jōken o nomu`)
+  - 意味: Acknowledging goodwill ('親身に対処してくださっている') and accepting terms ('条件をのむ').
+  - 例文: **親身に対処してくださってるのはよくわかりますよ。メンテナンスの条件とかも、のめるものだし。**
+  - かな: しんみにたいしょしてくださってるのはよくわかりますよ。めんてなんすのじょうけんとかも、のめるものだし。
+  - 英訳: *I understand very well that you are handling us kindly. Even the maintenance conditions are acceptable.*
+
+### 💬 会話スクリプト (Kaiwa Dialogues)
+#### 会話 1：マンション建設見積もりの値下げ交渉（教科書 p.74 G：値下げ交渉）
+* **かな (Hiragana):** かいわ 1：まんしょんけんせつみつもりしょのねさげこうしょう
+> ⏱️ **学習目安:** 暗記 **16分** ｜ 復習 **5分** ｜ 🔴 N2交渉
+>
+> 🎙️ **口頭ロールプレイ:** Politely explain that you cannot decide on your own authority and ask to take it back to your company to review.
+
+* **女 (建設会社営業)**:
+  * **日 (Kanji):** 早速ですが、先日お届けしました見積書と工事計画案はご覧いただけましたでしょうか。
+  * **かな (Hiragana):** さっそくですが、せんじつおとどけしましたみつもりしょとこうじけいかくあんはごらんいただけましたでしょうか。
+  <details>
+  <summary>🔤 Romaji & 英語 (クリックで表示)</summary>
+
+  * Romaji: *Sassoku desu ga, senjitsu o-todoke shimashita mitsumorisho to kōji keikaku-an wa go-ran itadakemashita deshō ka.*
+  * 英: To get right to the point, have you had a chance to look over the estimate and construction plan we delivered the other day?
+
+  </details>
+* **男 (顧客)**:
+  * **日 (Kanji):** はい。工事日程の計画はこちらの要望を取り入れてもらってるのでいいですね。
+  * **かな (Hiragana):** はい。こうじにっていのけいかくはこちらのようぼうをとりいれてもらってるのでいいですね。
+  <details>
+  <summary>🔤 Romaji & 英語 (クリックで表示)</summary>
+
+  * Romaji: *Hai. Kōji nittei no keikaku wa kochira no yōbō o toriirete moratteru node ii desu ne.*
+  * 英: Yes. The construction schedule plan incorporates our requests, so that looks good.
+
+  </details>
+* **女 (建設会社営業)**:
+  * **日 (Kanji):** ありがとうございます。
+  * **かな (Hiragana):** ありがとうございます。
+  <details>
+  <summary>🔤 Romaji & 英語 (クリックで表示)</summary>
+
+  * Romaji: *Arigatō gozaimasu.*
+  * 英: Thank you very much.
+
+  </details>
+* **男 (顧客)**:
+  * **日 (Kanji):** ただ、見積もりなんですが、さすがにこの金額だと……。2,000万なら何とか……。
+  * **かな (Hiragana):** ただ、みつもりなんですが、さすがにこのきんがくだと……。2,000まんならなんとか……。
+  <details>
+  <summary>🔤 Romaji & 英語 (クリックで表示)</summary>
+
+  * Romaji: *Tada, mitsumori nan desu ga, sasuga ni kono kingaku da to... Ni-sen-man nara nantoka...*
+  * 英: However, regarding the estimate, at this price level... If it were 20 million yen, somehow we could...
+
+  </details>
+* **女 (建設会社営業)**:
+  * **日 (Kanji):** えーと、これ、ぎりぎりなんですよ。お客様のご希望を反映してお出ししたんですが……。
+  * **かな (Hiragana):** えーと、これ、ぎりぎりなんですよ。おきゃくさまのごきぼうをはんえいしておだししたんですが……。
+  <details>
+  <summary>🔤 Romaji & 英語 (クリックで表示)</summary>
+
+  * Romaji: *Ēto, kore, girigiri nan desu yo. O-kyakusama no go-kibō o han'ei shite o-dashi shita n desu ga...*
+  * 英: Well, this is really at our limit. We issued it reflecting your wishes...
+
+  </details>
+* **男 (顧客)**:
+  * **日 (Kanji):** 親身に対処してくださってるのはよくわかりますよ。建設後のメンテナンスの条件とかも、のめるものだし。けれど、どうにかなりませんかね。
+  * **かな (Hiragana):** しんみにたいしょしてくださってるのはよくわかりますよ。けんせつごのめんてなんすのじょうけんとかも、のめるものだし。けれど、どうにかなりませんかね。
+  <details>
+  <summary>🔤 Romaji & 英語 (クリックで表示)</summary>
+
+  * Romaji: *Shinmi ni taisho shite kudasatteru no wa yoku wakarimasu yo. Kensetsu-go no mentenansu no jōken toka mo, nomeru mono da shi. Keredo, dō ni ka narimasen ka ne.*
+  * 英: I know well that you're treating us kindly, and the post-construction maintenance terms are acceptable too. Still, couldn't something be done?
+
+  </details>
+* **女 (建設会社営業)**:
+  * **日 (Kanji):** そうですね。私個人の一存では何ともお返事いたしかねますので、一旦、社に持ち帰って検討させていただきたいのですが。
+  * **かな (Hiragana):** そうですね。わたくしこじんのいちぞんではなんともおへんじいたしかねますので、いったん、しゃにもちかえってけんとうさせていただきたいのですが。
+  <details>
+  <summary>🔤 Romaji & 英語 (クリックで表示)</summary>
+
+  * Romaji: *Sō desu ne. Watakushi kojin no ichizon de wa nan tomo o-henji itashikanemasu node, ittan, sha ni mochikaette kentō sasete itadakitai no desu ga.*
+  * 英: Well, I cannot give an answer on my own authority alone, so I would like to take this back to my company to review.
+
+  </details>
+* **男 (顧客)**:
+  * **日 (Kanji):** 実は、ちょっとほかのところからも見積もりをもらってるんで、急いでもらえますか。
+  * **かな (Hiragana):** じつは、ちょっとほかのところからもみつもりをもらってるんで、いそいでもらえますか。
+  <details>
+  <summary>🔤 Romaji & 英語 (クリックで表示)</summary>
+
+  * Romaji: *Jitsu wa, chotto hoka no tokoro kara mo mitsumori o moratteru nde, isoide moraemasu ka.*
+  * 英: Actually, we've also received estimates from other companies, so could you hurry?
+
+  </details>
+* **女 (建設会社営業)**:
+  * **日 (Kanji):** あ、では、ちょっと社に連絡してみますので、お待ちいただけますか。
+  * **かな (Hiragana):** あ、では、ちょっとしゃにれんらくしてみますので、おまちいただけますか。
+  <details>
+  <summary>🔤 Romaji & 英語 (クリックで表示)</summary>
+
+  * Romaji: *A, dewa, chotto sha ni renraku shite mimasu node, o-machi itadakemasu ka.*
+  * 英: Ah, then let me try contacting the office right now; could you wait a moment?
+
+  </details>
+* **男 (顧客)**:
+  * **日 (Kanji):** はい。
+  * **かな (Hiragana):** はい。
+  <details>
+  <summary>🔤 Romaji & 英語 (クリックで表示)</summary>
+
+  * Romaji: *Hai.*
+  * 英: Yes.
+
+  </details>
+
+> 🎯 **話し方の公式:** `私個人の一存では何ともお返事いたしかねますので、一旦、社に持ち帰って検討させていただきたいのですが`
+>
+> 💡 **Gemini Suggestion:** **〜かねる** (`お返事いたしかねます`) is the gold-standard N2/N1 business verb suffix meaning 'unable to (even though I'd like to)'.
+
+### 📸 授業スライド・原本スクリーンショット (Original Class Slides & Screenshots)
+* **p.74 G：値下げ交渉（スクリプト・4択問題・語彙表）** ([Screenshot_2026-10-26_at_19.04.56.png](./images/screenshots/Screenshot_2026-10-26_at_19.04.56.png))
+  * *OCR 要約:* 74 G：値下げ交渉 · スクリプトと語彙 · 見積書 / 要望 / 取り入れる / ぎりぎり / 反映 / 親身 / 対処 / のむ / 一存 / 〜かねる · 問題解答：[1] 金額を下げられるか
+
+### 📖 語彙 (Vocabulary with JLPT Levels)
+| 日本語 (Kanji) | JLPT | ひらがな (Reading) |
+|---|---|---|
+| 見積書 | `N2` | みつもりしょ |
+| 要望 | `N2` | ようぼう |
+| 取り入れる | `N2` | とりいれる |
+| ぎりぎり | `N3` | ぎりぎり |
+| 反映する | `N2` | はんえいする |
+| 親身に | `N1` | しんみに |
+| 対処する | `N2` | たいしょする |
+| のむ | `N2` | のむ |
+| 一存 | `N1` | いちぞん |
+| 〜かねる | `N2` | 〜かねる |
+| 一旦 | `N2` | いったん |
+| 持ち帰る | `N3` | もちかえる |
+
+<details>
+<summary>🔤 ローマ字・英語対訳表 (クリックで表示 / Click to reveal Romaji & English)</summary>
+
+| 日本語 (Kanji) | JLPT | ひらがな | Romaji | 英語 (English) |
+|---|---|---|---|---|
+| 見積書 | `N2` | みつもりしょ | mitsumorisho | written estimate / quote |
+| 要望 | `N2` | ようぼう | yōbō | request / demand |
+| 取り入れる | `N2` | とりいれる | toriireru | to incorporate / adopt |
+| ぎりぎり | `N3` | ぎりぎり | girigiri | at the very limit / rock bottom |
+| 反映する | `N2` | はんえいする | han'ei suru | to reflect / incorporate |
+| 親身に | `N1` | しんみに | shinmi ni | kindly / attentively |
+| 対処する | `N2` | たいしょする | taisho suru | to deal with / handle |
+| のむ | `N2` | のむ | nomu | to accept (conditions/terms) |
+| 一存 | `N1` | いちぞん | ichizon | on one's own discretion/authority |
+| 〜かねる | `N2` | 〜かねる | ~kaneru | to be unable to / find it hard to |
+| 一旦 | `N2` | いったん | ittan | once / for the time being |
+| 持ち帰る | `N3` | もちかえる | mochikaeru | to take back (to review internally) |
+
+</details>
+
+---
+
+<a id="day-22-2026-10-27"></a>
+
+---
+
+## Day 22 (2026-10-27 / Tuesday): 価格交渉ロールプレイ・他社比較への対応（顧客役 vs 営業担当役）
+* **かな (Hiragana):** かかくこうしょうろーるぷれい・たしゃひかくへのたいおう（こきゃくやく vs えいぎょうたんとうやく）
+* **英語 (English):** Price Negotiation Roleplay: Handling ¥22M vs ¥20M Quotes & Competitor Comparisons
+* **分類:** `Negotiation Roleplay` | ⏱️ 学習目安: **30分** (復習 8分)
+
+> Live 5-6 minute B2B negotiation roleplay using Role Cards (顧客用 vs 営業担当用 & ロールカードB：他社との比較): 3 golden rules for sales reps (① receive request without immediate rejection ② explain cost/quality reasons ③ propose internal review & response deadline tomorrow morning).
+
+### 📝 文法・重要構文 (Grammar & Core Patterns)
+- **営業が気を付ける3原則（受け止める ➔ 理由説明 ➔ 次の対応）** (`Eigyō 3 Principles: Receive -> Explain -> Next Step`)
+  - 意味: ①相手の要望を受け止める（すぐに否定しない） ②自分の立場や理由を説明 ③次にどうするか・回答時期を伝える。
+  - 例文: **2,000万円というご予算は承知いたしました。ただ、品質確保のためこれ以上は厳しいのですが、上司に相談し明日の午前中までにお返事いたします。**
+  - かな: 2,000まんえんというごよさんはしょうちいたしました。ただ、ひんしつかくほのためこれいじょうはきびしいのですが、じょうしにそうだんしあしたのごぜんちゅうまでにおへんじいたします。
+  - 英訳: *I understand your 20M yen budget. However, to ensure quality this is tough, so I will consult my manager and reply by tomorrow morning.*
+- **仕様や工事内容を見直せば、調整できる可能性がございます** (`Shiyō ya kōji naiyō o minaoseba, chōsei dekiru kanōsei ga gozaimasu`)
+  - 意味: Offering a constructive alternative (reviewing specs/scope) instead of cutting margin blindly.
+  - 例文: **仕様や工事内容を見直せば、価格を調整できる可能性がございます。**
+  - かな: しようやこうじないようをみなおせば、かかくをちょうせいできるかのうせいがございます。
+  - 英訳: *If we review the specifications and scope of work, there is a possibility we can adjust the price.*
+- **安さだけでなく品質・アフターサービスも含めてご検討いただきたい** (`Yasusa dake de naku hinshitsu / afutā sābisu mo fukumete go-kentō itadakitai`)
+  - 意味: Handling Roll Card B ('他社はもっと安い'): shifting focus from price alone to total value, quality, and after-sales support.
+  - 例文: **安さだけでなく、工事内容や品質、アフターサービスも含めてご検討いただければと存じます。**
+  - かな: やすさだけでなく、こうじないようやひんしつ、あふたーさーびすもふくめてごけんとういただければとぞんじます。
+  - 英訳: *We hope you will consider not only price, but also work content, quality, and after-sales service.*
+
+### 💬 会話スクリプト (Kaiwa Dialogues)
+#### 会話 1：2,200万円見積もりへの値下げ交渉ロールプレイ（顧客用 vs 営業担当用）
+* **かな (Hiragana):** かいわ 1：2,200まんえんみつもりへのねさげこうしょうろーるぷれい
+> ⏱️ **学習目安:** 暗記 **16分** ｜ 復習 **5分** ｜ 🟡 N4中級
+>
+> 🎙️ **口頭ロールプレイ:** Explain you cannot decide alone, suggest reviewing specs/scope, consult your manager, and give a clear deadline (tomorrow morning).
+
+* **顧客 (Customer)**:
+  * **日 (Kanji):** 先日いただいた2,200万円のお見積りですが、弊社の予算は2,000万円なんです。2,000万円までお値下げいただけませんか。
+  * **かな (Hiragana):** せんじついただいた2,200まんえんのおみつもりですが、へいしゃのよさんは2,000まんえんなんです。2,000まんえんまでおねさげいただけませんか。
+  <details>
+  <summary>🔤 Romaji & 英語 (クリックで表示)</summary>
+
+  * Romaji: *Senjitsu itadaita ni-sen-nihyaku-man-en no o-mitsumori desu ga, heisha no yosan wa ni-sen-man-en nan desu. Ni-sen-man-en made o-nesage itadakemasen ka.*
+  * 英: Regarding the ¥22M quote we received, our budget is ¥20M. Could you lower it to ¥20M?
+
+  </details>
+* **営業担当 (Sales Rep)**:
+  * **日 (Kanji):** ご予算について承知いたしました。ただ、今回の見積もりは必要な工事内容と品質を考慮して作成しており、2,000万円まで下げますと利益の確保が難しくなります。
+  * **かな (Hiragana):** ごよさんについてしょうちいたしました。ただ、こんかいのみつもりはひつようなこうじないようとひんしつをこうりょしてさくせいしており、2,000まんえんまでさげますとりえきのかくほがむずかしくなります。
+  <details>
+  <summary>🔤 Romaji & 英語 (クリックで表示)</summary>
+
+  * Romaji: *Go-yosan ni tsuite shōchi itashimashita. Tada, konkai no mitsumori wa hitsuyō na kōji naiyō to hinshitsu o kōryo shite sakusei shite ori, ni-sen-man-en made sagemasu to rieki no kakuho ga muzukashiku narimasu.*
+  * 英: I understand your budget. However, this quote was made considering necessary work scope and quality, and lowering to ¥20M makes securing profit difficult.
+
+  </details>
+* **顧客 (Customer)**:
+  * **日 (Kanji):** そこを何とかお願いできませんか。他社からも見積もりを取っていまして、できれば今日中に回答が欲しいのですが。
+  * **かな (Hiragana):** そこをなんとかおねがいできませんか。たしゃからもみつもりをとっていまして、できればきょうじゅうにかいとうがほしいのですが。
+  <details>
+  <summary>🔤 Romaji & 英語 (クリックで表示)</summary>
+
+  * Romaji: *Soko o nantoka onegai dekimasen ka. Tasha kara mo mitsumori o totte imashite, dekireba kyōjū ni kaitō ga hoshii no desu ga.*
+  * 英: Couldn't you please do something? We have quotes from other firms too, and ideally we'd like an answer today.
+
+  </details>
+* **営業担当 (Sales Rep)**:
+  * **日 (Kanji):** お急ぎのところ恐れ入りますが、私一人では値下げを決定いたしかねます。仕様や工事内容を見直せば調整できる可能性もございますので、上司に相談し、明日の午前中までに必ずご回答いたします。
+  * **かな (Hiragana):** おいそぎのところおそれいりますが、わたしひとりではねさげをけっていいたしかねます。しようやこうじないようをみなおせばちょうせいできるかのうせいもございますので、じょうしにそうだんし、あしたのごぜんちゅうまでにかならずごかいとういたします。
+  <details>
+  <summary>🔤 Romaji & 英語 (クリックで表示)</summary>
+
+  * Romaji: *O-isogi no tokoro osoreirimasu ga, watashi hitori de wa nesage o kettei itashikanemasu. Shiyō ya kōji naiyō o minaoseba chōsei dekiru kanōsei mo gozaimasu node, jōshi ni sōdan shi, ashita no gozenchū made ni kanarazu go-kaitō itashimasu.*
+  * 英: I apologize when you're in a hurry, but I cannot decide a discount alone. Since we may be able to adjust by reviewing specs/scope, I will consult my boss and definitely reply by tomorrow morning.
+
+  </details>
+
+> 🎯 **話し方の公式:** `要望を受け止める ➔ 品質・利益理由＋仕様見直し提案 ➔ 一人では決定できないため上司に相談＋明日の午前中までに回答`
+>
+> 💡 **Gemini Suggestion:** Offering **仕様や工事内容を見直す (reviewing specs/scope)** turns a price fight into a collaborative problem-solving discussion.
+
+#### 会話 2：他社比較への切り返し（ロールカードB：安さだけでなく品質・サポート）
+* **かな (Hiragana):** かいわ 2：たしゃひかくへのきりかえし（ろーるかーどB）
+> ⏱️ **学習目安:** 暗記 **14分** ｜ 復習 **3分** ｜ 🟡 N4中級
+>
+> 🎙️ **口頭ロールプレイ:** Reframe politely around quality, work scope, and after-sales service, not just low price.
+
+* **顧客 (Customer)**:
+  * **日 (Kanji):** 実は、他社はもっと安い金額を提示してくれています。このままでは御社にお願いするのは難しいですね。
+  * **かな (Hiragana):** じつは、たしゃはもっとやすいきんがくをていじしてくれています。このままではおんしゃにおねがいするのはむずかしいですね。
+  <details>
+  <summary>🔤 Romaji & 英語 (クリックで表示)</summary>
+
+  * Romaji: *Jitsu wa, tasha wa motto yasui kingaku o teiji shite kurete imasu. Kono mama de wa onsha ni onegai suru no wa muzukashii desu ne.*
+  * 英: Actually, another company offered a lower price. As things stand, it is difficult to go with your company.
+
+  </details>
+* **営業担当 (Sales Rep)**:
+  * **日 (Kanji):** 貴重なご指摘ありがとうございます。他社様の価格の詳細は分かりかねますが、弊社といたしましては、価格の安さだけでなく、工事内容や品質、そして導入後のアフターサービスも含めてご検討いただきたいと考えております。
+  * **かな (Hiragana):** きちょうなごしてきありがとうございます。たしゃさまのかかくのしょうさいはわかりかねますが、へいしゃといたしましては、かかくのやすさだけでなく、こうじないようやひんしつ、そしてどうにゅうごのあふたーさーびすもふくめてごけんとういただきたいとかんがえております。
+  <details>
+  <summary>🔤 Romaji & 英語 (クリックで表示)</summary>
+
+  * Romaji: *Kichō na go-shiteki arigatō gozaimasu. Tasha-sama no kakaku no shōsai wa wakarikanemasu ga, heisha to itashimashite wa, kakaku no yasusa dake de naku, kōji naiyō ya hinshitsu, soshite dōnyū-go no afutā sābisu mo fukumete go-kentō itadakitai to kangaete orimasu.*
+  * 英: Thank you for sharing that. While we do not know competitors' pricing details, we hope you will consider not only low price, but also our work content, quality, and after-sales support.
+
+  </details>
+
+> 🎯 **話し方の公式:** `他社の価格は分かりかねますが、安さだけでなく〔工事内容・品質・アフターサービス〕も含めてご検討いただきたい`
+>
+> 💡 **Gemini Suggestion:** Use **弊社といたしましては (Speaking for our company)** to sound executive and composed during tough comparisons.
+
+### 📸 授業スライド・原本スクリーンショット (Original Class Slides & Screenshots)
+* **ロールプレイ：価格交渉（営業が気を付ける3つのこと）** ([Screenshot_2026-10-27_at_18.45.53.png](./images/screenshots/Screenshot_2026-10-27_at_18.45.53.png))
+  * *OCR 要約:* 【ロールプレイ：価格交渉】①相手の要望を受け止める ②自分の立場や理由を説明 ③次にどうするかを伝える
+* **ロールプレイ注意事項（5〜6分商談・表現min.2個使用）** ([Screenshot_2026-10-27_at_18.47.21.png](./images/screenshots/Screenshot_2026-10-27_at_18.47.21.png))
+  * *OCR 要約:* 【ロールプレイの注意事項】会話を続けることを意識・目安5〜6分間・昨日学習した表現をmin.2個使う
+* **ロールカード：顧客用（予算2,000万円 vs 見積2,200万円）** ([Screenshot_2026-10-27_at_18.51.07.png](./images/screenshots/Screenshot_2026-10-27_at_18.51.07.png))
+  * *OCR 要約:* 【ロールカード：顧客用】予算2,000万円・相手見積2,200万円・他社見積あり・今日中回答希望
+* **ロールカード：営業担当用（仕様見直し可能性・上司相談）** ([Screenshot_2026-10-27_at_18.53.58.png](./images/screenshots/Screenshot_2026-10-27_at_18.53.58.png))
+  * *OCR 要約:* 【ロールカード：営業担当用】利益確保が難しい・仕様見直しで調整可能性・一人では決定不可・上司相談し明日午前中回答
+* **ロールカードB：他社との比較（顧客役セリフ）** ([Screenshot_2026-10-27_at_20.13.27.png](./images/screenshots/Screenshot_2026-10-27_at_20.13.27.png))
+  * *OCR 要約:* 【ロールカードB：他社との比較】「実は、他社はもっと安い金額を提示してくれています。このままでは御社にお願いするのは難しいですね。」
+* **ロールカードB：他社との比較（営業担当者の条件）** ([Screenshot_2026-10-27_at_20.14.13.png](./images/screenshots/Screenshot_2026-10-27_at_20.14.13.png))
+  * *OCR 要約:* 【ロールカードB：営業担当者の条件】安さだけでなく、工事内容や品質、アフターサービスも含めて検討してほしい
+
+### 📖 語彙 (Vocabulary with JLPT Levels)
+| 日本語 (Kanji) | JLPT | ひらがな (Reading) |
+|---|---|---|
+| 値下げ | `N2` | ねさげ |
+| 要求する | `N2` | ようきゅうする |
+| 提示する | `N2` | ていじする |
+| 利益 | `N3` | りえき |
+| 確保 | `N2` | かくほ |
+| 見直す | `N2` | みなおす |
+| 期限 | `N3` | きげん |
+| 比較 | `N3` | ひかく |
+| 否定する | `N3` | ひていする |
+| アフターサービス | `N3` | あふたーさーびす |
+
+<details>
+<summary>🔤 ローマ字・英語対訳表 (クリックで表示 / Click to reveal Romaji & English)</summary>
+
+| 日本語 (Kanji) | JLPT | ひらがな | Romaji | 英語 (English) |
+|---|---|---|---|---|
+| 値下げ | `N2` | ねさげ | nesage | price reduction / discount |
+| 要求する | `N2` | ようきゅうする | yōkyū suru | to demand / request |
+| 提示する | `N2` | ていじする | teiji suru | to present / offer (a quote/terms) |
+| 利益 | `N3` | りえき | rieki | profit / margin |
+| 確保 | `N2` | かくほ | kakuho | securing / ensuring |
+| 見直す | `N2` | みなおす | minaosu | to review / reconsider / revise |
+| 期限 | `N3` | きげん | kigen | deadline / time limit |
+| 比較 | `N3` | ひかく | hikaku | comparison |
+| 否定する | `N3` | ひていする | hitei suru | to deny / reject |
+| アフターサービス | `N3` | あふたーさーびす | afutā sābisu | after-sales service |
+
+</details>
+
+---
+
+<a id="day-23-2026-10-28"></a>
+
+---
+
+## Day 23 (2026-10-28 / Wednesday): 伝わるビジネスメール作成・AI翻訳の書き直しと5大チェックシート
+* **かな (Hiragana):** つたわるびじねすめーるさくせい・えーあいほんやくのかきなおしと5だいちぇっくしーと
+* **英語 (English):** Writing Actionable Business Emails: 5-Point Checklist & Rewriting AI Translations
+* **分類:** `Email Clarity` | ⏱️ 学習目安: **26分** (復習 7分)
+
+> Diagnosing vague emails ('資料について', '会議について'), using the 5-Point Email Checklist (Purpose, Recipient, Requested Action, Deadline, Essential Info), rewriting AI-generated Japanese into natural 'own Japanese' you understand and can actually use at work, and verifying clarity via oral summary tests.
+
+### 📝 文法・重要構文 (Grammar & Core Patterns)
+- **メールを書く時の5大チェックシート (Email 5-Point Checklist)** (`Mēru 5-Point Checklist`)
+  - 意味: ①何のために書くか ②誰に送るか ③相手に何をしてほしいか ④いつまでに対応してほしいか ⑤必ず伝える情報（資料名・日時・場所/URL・候補日）。
+  - 例文: **【件名】11/4 プロジェクト仕様書ご確認のお願い（10/30 17時締切）**
+  - かな: 【けんめい】11/4 ぷろじぇくとしようしょごかくにんのおねがい（10/30 17じしめきり）
+  - 英訳: *[Subject] Request to Review Project Specs for 11/4 (Deadline: 10/30 17:00)*
+- **AI翻訳を『自分の日本語』に書き直す3つの基準** (`AI hon'yaku o 'jibun no nihongo' ni kakinaosu 3 criteria`)
+  - 意味: 1. 自分で意味がわからない表現は削る 2. 自分が仕事で使える表現に置換 3. 相手に伝わりやすく具体的に書き換える。
+  - 例文: **「遅れが生じている旨を説明いたしました」➔「分析が遅れています。このことを説明しました。」**
+  - かな: 「おくれがしょうじているむねをせつめいいたしました」➔「ぶんせきがおくれています。このことをせつめいしました。」
+  - 英訳: *Simplify stiff AI phrasing into clear, direct Japanese you actually own.*
+
+### 💬 会話スクリプト (Kaiwa Dialogues)
+#### 会話 1：曖昧メール（「資料について」「会議について」）の改善ディスカッション
+* **かな (Hiragana):** かいわ 1：あいまいめーる（「しりょうについて」「かいぎについて」）のかいぜんでぃすかっしょん
+> ⏱️ **学習目安:** 暗記 **12分** ｜ 復習 **3分** ｜ 🟡 N4中級
+>
+> 🎙️ **口頭ロールプレイ:** Point out missing document name, unclear requested action, and lack of a concrete deadline.
+
+* **谷藤先生 (Teacher)**:
+  * **日 (Kanji):** 「件名：資料について／確認してください／できれば早めに返事をお願いします」このメールを受け取った人が困ることは何ですか？
+  * **かな (Hiragana):** 「けんめい：しりょうについて／かくにんしてください／できればはやめにへんじをおねがいします」このめーるをうけとったひとがこまることはなんですか？
+  <details>
+  <summary>🔤 Romaji & 英語 (クリックで表示)</summary>
+
+  * Romaji: *What troubles someone who receives 'Subject: About the document / Please check it / Please reply soon if possible'?*
+  * 英: What problems does the recipient face with this vague email?
+
+  </details>
+* **あなた (Boopalan)**:
+  * **日 (Kanji):** ①何の資料かわからない ②確認だけでいいのか承認が必要なのか不明 ③「早めに」の具体的な期限（何月何日何時まで）がない、の3点が困ります。
+  * **かな (Hiragana):** ①なんのしりょうかわからない ②かくにんだけでいいのかしょうにんがひつようなのかふめい ③「はやめに」のぐたいてきなきげん（なんがつなんにちなんじまで）がない、の3てんがこまります。
+  <details>
+  <summary>🔤 Romaji & 英語 (クリックで表示)</summary>
+
+  * Romaji: *Ichi: nan no shiryō ka wakaranai. Ni: kakunin dake de ii no ka shōnin ga hitsuyō na no ka fumei. San: 'hayame ni' no gutai-teki na kigen ga nai, no san-ten ga komarimasu.*
+  * 英: Three issues: (1) unclear which document it is, (2) unclear whether review or approval is needed, and (3) no concrete deadline for 'soon'.
+
+  </details>
+* **あなた (Boopalan)**:
+  * **日 (Kanji):** 日程変更のメールでも、「都合のよい日を教えてください」ではなく、こちらから候補日を2〜3個提案するべきです。
+  * **かな (Hiragana):** にっていへんこうのめーるでも、「つごうのよいひをおしえてください」ではなく、こちらからこうほびを2〜3こていあんするべきです。
+  <details>
+  <summary>🔤 Romaji & 英語 (クリックで表示)</summary>
+
+  * Romaji: *Nittei henkou no mēru de mo, 'tsugō no yoi hi o oshiete kudasai' de wa naku, kochira kara kōhobi o ni-san-ko teian subeki desu.*
+  * 英: Also for rescheduling emails, instead of asking 'tell me when you're free', we should propose 2-3 candidate dates.
+
+  </details>
+
+> 🎯 **話し方の公式:** `具体的な件名 ＋ 相手が取るべき行動（確認・承認） ＋ 明確な期限（〇月〇日〇時まで） ＋ 候補日の提示`
+>
+> 💡 **Gemini Suggestion:** An email only succeeds if the recipient knows **exactly what next action to take and by when** in 10 seconds.
+
+### 📸 授業スライド・原本スクリーンショット (Original Class Slides & Screenshots)
+* **タスク2：曖昧メールの問題点（「資料について」改善）** ([Screenshot_2026-10-28_at_18.46.11.png](./images/screenshots/Screenshot_2026-10-28_at_18.46.11.png))
+  * *OCR 要約:* 【タスク２】件名：資料について · お世話になっております。資料を送りましたので確認してください。できれば早めに返事をお願いします。→ 問題点と改善メール
+* **タスク2：受信者が困るメール（「会議について」日程変更）** ([Screenshot_2026-10-28_at_19.13.14.png](./images/screenshots/Screenshot_2026-10-28_at_19.13.14.png))
+  * *OCR 要約:* 【タスク２】このメールを受け取った人が困ることをリストアップ · 件名：会議について · 会議の日程を変更したいです。都合のよい日を教えてください。
+* **メールを書く時の5大チェックシート** ([Screenshot_2026-10-28_at_19.33.39.png](./images/screenshots/Screenshot_2026-10-28_at_19.33.39.png))
+  * *OCR 要約:* 【メールを書く時のチェックシート】①何のために ②誰に ③何をしてほしいか ④いつまでに対応 ⑤必ず伝えなければならない情報
+* **AI翻訳を『自分の日本語』に書き直す3基準** ([Screenshot_2026-10-28_at_19.45.53.png](./images/screenshots/Screenshot_2026-10-28_at_19.45.53.png))
+  * *OCR 要約:* 【AI翻訳を書き直す】1.自分で意味がわからない表現はどれか 2.自分が仕事で使える表現はどれか 3.伝わりやすく書き換えるべき箇所
+* **メール伝達力チェック（口頭要約ペアワーク）** ([Screenshot_2026-10-28_at_20.45.53.png](./images/screenshots/Screenshot_2026-10-28_at_20.45.53.png))
+  * *OCR 要約:* 【メールの内容が本当に伝わるか？】1)誰が誰に 2)何を依頼 3)いつまでに 4)次に取るべき行動は何か
+
+### 📖 語彙 (Vocabulary with JLPT Levels)
+| 日本語 (Kanji) | JLPT | ひらがな (Reading) |
+|---|---|---|
+| 問題点 | `N3` | もんだいてん |
+| 改善する | `N3` | かいぜんする |
+| 情報 | `N4` | じょうほう |
+| 書き換える | `N3` | かきかえる |
+| 口頭 | `N2` | こうとう |
+| 画面共有 | `N3` | がめんきょうゆう |
+| 伝わる | `N3` | つたわる |
+| 候補日 | `N2` | こうほび |
+
+<details>
+<summary>🔤 ローマ字・英語対訳表 (クリックで表示 / Click to reveal Romaji & English)</summary>
+
+| 日本語 (Kanji) | JLPT | ひらがな | Romaji | 英語 (English) |
+|---|---|---|---|---|
+| 問題点 | `N3` | もんだいてん | mondaiten | problem point / issue |
+| 改善する | `N3` | かいぜんする | kaizen suru | to improve |
+| 情報 | `N4` | じょうほう | jōhō | information |
+| 書き換える | `N3` | かきかえる | kakikaeru | to rewrite |
+| 口頭 | `N2` | こうとう | kōtō | verbal / oral |
+| 画面共有 | `N3` | がめんきょうゆう | gamen kyōyū | screen sharing |
+| 伝わる | `N3` | つたわる | tsutawaru | to be conveyed / get across |
+| 候補日 | `N2` | こうほび | kōhobi | candidate date |
+
+</details>
+
+---
+
+<a id="day-24-2026-10-30"></a>
+
+---
+
+## Day 24 (2026-10-30 / Friday): メール課題実践：PFM会議議事録・AI敬語から「自分の日本語」へのリライト
+* **かな (Hiragana):** めーるかだいじっせん：PFMかいぎぎじろく・AIけいごから「じぶんのにほんご」へのりらいと
+* **英語 (English):** Email Rewriting Assignment: PFM Meeting Minutes (AI Output vs Natural Revised Email)
+* **分類:** `Email Assignment` | ⏱️ 学習目安: **18分** (復習 5分)
+
+> Practical homework applying Day 23's rewriting rules to a real engineering email (PFM Meeting Minutes for tickets 4750, 4731, 4461): simplifying stiff AI expressions ('遅れが生じている旨を説明いたしました', '着手する前に〜必要がございます') into clean, readable team Japanese.
+
+### 📝 文法・重要構文 (Grammar & Core Patterns)
+- **AI硬直表現 → 自然で分かりやすいエンジニアの日本語** (`AI stiff keigo -> Natural clear engineering Japanese`)
+  - 意味: 共有させていただきます ➔ 共有します / 遅れが生じている旨を説明いたしました ➔ 遅れています。このことを説明しました / 着手する前に ➔ 修正を始める前に / 必要がございます ➔ 必要があります。
+  - 例文: **現在、SブランチのCTSの問題に対応しています。そのため、以下のチケットの分析が遅れています。**
+  - かな: げんざい、えすぶらんちのしーてぃーえすのもんだいにたいおうしています。そのため、いかのちけっとのぶんせきがおくれています。
+  - 英訳: *Currently, we are handling the S-branch CTS issue. Therefore, the analysis of the following tickets is delayed.*
+- **ご確認いただけますと幸いです（結びの定番表現）** (`Go-kakunin itadakemasu to saiwai desu`)
+  - 意味: Polite, clean closing asking the team member to review the minutes.
+  - 例文: **ご確認いただけますと幸いです。よろしくお願いいたします。**
+  - かな: ごかくにんいただけますとさいわいです。よろしくお願いいたします。
+  - 英訳: *I would appreciate it if you could check this. Thank you.*
+
+### 💬 会話スクリプト (Kaiwa Dialogues)
+#### 会話 1：PFM会議の議事録メール（AI作成版 vs 自分の修正版）
+* **かな (Hiragana):** かいわ 1：PFMかいぎのぎじろくめーる（えーあいさくせいばん vs じぶんのしゅうせいばん）
+> ⏱️ **学習目安:** 暗記 **14分** ｜ 復習 **4分** ｜ 🟡 N4中級
+>
+> 🎙️ **口頭ロールプレイ:** Explain clearly in simple polite Japanese that you are handling the S-branch CTS issue so ticket analysis is delayed, and you explained this to Cai-san.
+
+* **AI作成版 (Stiff AI)**:
+  * **日 (Kanji):** 7月28日に開催されたPFM会議の議事録を共有させていただきます。現在、優先度の高いSブランチのCTS問題への対応を優先しているため、以下のチケットの分析に遅れが生じている旨をCaiさんに説明いたしました。
+  * **かな (Hiragana):** 7がつ28にちにかいさいされたPFMかいぎのぎじろくをきょうゆうさせていただきます。げんざい、ゆうせんどのたかいSぶらんちのCTSもんだいへのたいおうをゆうせんしているため、いかのちけっとのぶんせきにおくれがしょうじているむねをCaiさんにせつめいいたしました。
+  <details>
+  <summary>🔤 Romaji & 英語 (クリックで表示)</summary>
+
+  * Romaji: *Shichigatsu nijūhachi-nichi ni kaisai sareta PFM kaigi no gijiroku o kyōyū sasete itadakimasu...*
+  * 英: Overly dense single-sentence AI version with 開催された / 生じている旨 / いたしました.
+
+  </details>
+* **自分の修正版 (Boopalan)**:
+  * **日 (Kanji):** Shashikantさん お疲れ様です。KPITのブーパランです。7月28日のPFM会議の議事録を共有します。現在、SブランチのCTSの問題に対応しています。そのため、以下のチケットの分析が遅れています。このことをCaiさんに説明しました。
+  * **かな (Hiragana):** Shashikantさん おつかれさまです。KPITのぶーぱらんです。7がつ28にちのPFMかいぎのぎじろくをきょうゆうします。げんざい、SぶらんちのCTSのもんだいにたいおうしています。そのため、いかのちけっとのぶんせきがおくれています。このことをCaiさんにせつめいしました。
+  <details>
+  <summary>🔤 Romaji & 英語 (クリックで表示)</summary>
+
+  * Romaji: *Shashikant-san, otsukaresama desu. KPIT no Būparan desu. Shichigatsu nijūhachi-nichi no PFM kaigi no gijiroku o kyōyū shimasu. Genzai, S-buranchi no CTS no mondai ni taiō shite imasu. Sono tame, ika no chiketto no bunseki ga okurete imasu. Kono koto o Cai-san ni setsumei shimashita.*
+  * 英: Shashikant-san, thank you for your work. This is Boopalan from KPIT. I am sharing the minutes of the July 28 PFM meeting. Currently we are handling the S-branch CTS issue, so analysis of these tickets is delayed. I explained this to Cai-san.
+
+  </details>
+* **チケット詳細 (Tickets)**:
+  * **日 (Kanji):** ・4750：修正を始める前に、KPITで不具合を再現する必要があります。・4731：KPITは7月29日から分析を始めます。・4461：KPITは7月29日から分析を始めます。ご確認いただけますと幸いです。よろしくお願いいたします。
+  * **かな (Hiragana):** ・4750：しゅうせいをはじめるまえに、KPITでふぐあいをさいげんするひつようがあります。・4731：KPITは7がつ29にちからぶんせきをはじめます。・4461：KPITは7がつ29にちからぶんせきをはじめます。ごかくにんいただけますとさいわいです。よろしくお願いいたします。
+  <details>
+  <summary>🔤 Romaji & 英語 (クリックで表示)</summary>
+
+  * Romaji: *4750: Shūsei o hajimeru mae ni, KPIT de fuguai o saigen suru hitsuyō ga arimasu. 4731 & 4461: KPIT wa shichigatsu nijūku-nichi kara bunseki o hajimemasu. Go-kakunin itadakemasu to saiwai desu.*
+  * 英: 4750: Before starting fixes, KPIT needs to reproduce the bug. 4731 & 4461: KPIT will begin analysis on July 29. I would appreciate your review.
+
+  </details>
+
+> 🎯 **話し方の公式:** `1文を短く切る（〜対応しています。そのため、〜遅れています。このことを説明しました。） ＋ ご確認いただけますと幸いです`
+>
+> 💡 **Gemini Suggestion:** Adding **ご確認いただけますと幸いです** at the end gives your simplified email a polished professional finish without stiff jargon.
+
+### 📸 授業スライド・原本スクリーンショット (Original Class Slides & Screenshots)
+* **日本語メール課題：PFM会議の議事録（AI作成版 vs 修正版）** ([Screenshot_2026-10-30_at_18.37.14.png](./images/screenshots/Screenshot_2026-10-30_at_18.37.14.png))
+  * *OCR 要約:* 日本語メール課題：PFM会議の議事録 · 1. AIが作成したメール（遅れが生じている旨・着手する前・必要がございます） vs 2. 自分で作った修正版メール（共有します・遅れています・始める前・ご確認いただけますと幸いです）
+
+### 📖 語彙 (Vocabulary with JLPT Levels)
+| 日本語 (Kanji) | JLPT | ひらがな (Reading) |
+|---|---|---|
+| 議事録 | `N2` | ぎじろく |
+| 優先度 | `N2` | ゆうせんど |
+| 遅れ | `N3` | おくれ |
+| 着手する | `N1` | ちゃくしゅする |
+| 再現する | `N2` | さいげんする |
+| 分析 | `N3` | ぶんせき |
+| 共有する | `N3` | きょうゆうする |
+| 幸いです | `N2` | さいわいです |
+
+<details>
+<summary>🔤 ローマ字・英語対訳表 (クリックで表示 / Click to reveal Romaji & English)</summary>
+
+| 日本語 (Kanji) | JLPT | ひらがな | Romaji | 英語 (English) |
+|---|---|---|---|---|
+| 議事録 | `N2` | ぎじろく | gijiroku | meeting minutes |
+| 優先度 | `N2` | ゆうせんど | yūsendō | priority level |
+| 遅れ | `N3` | おくれ | okure | delay |
+| 着手する | `N1` | ちゃくしゅする | chakushu suru | to start / embark on (formal) |
+| 再現する | `N2` | さいげんする | saigen suru | to reproduce (a defect/bug) |
+| 分析 | `N3` | ぶんせき | bunseki | analysis |
+| 共有する | `N3` | きょうゆうする | kyōyū suru | to share |
+| 幸いです | `N2` | さいわいです | saiwai desu | I would be grateful / fortunate |
+
+</details>
+
+---
+
+<a id="day-25-2026-11-02"></a>
+
+---
+
+## Day 25 (2026-11-02 / Monday): Chapter I 営業ロールプレイ：ECUテスト自動化サービスのヒアリングと提案商談
+* **かな (Hiragana):** Chapter I えいぎょうろーるぷれい：ECUてすとじどうかさーびすのひありんぐとていあんしょうだん
+* **英語 (English):** Chapter I B2B Sales Roleplay: Needs Discovery Hearing & Proposal for ECU Test Automation
+* **分類:** `B2B Sales Roleplay` | ⏱️ 学習目安: **36分** (復習 10分)
+
+> Two-stage sales roleplay (261102_授業メモ.pptx): ① Needs Discovery Hearing (asking current test methods, pain points, time, desired improvements, constraints without pitching prematurely) and ② Proposal Meeting (ECU Test Automation Service: 50 test cases, 6 months, ¥30M vs Client A's ¥25M budget & legacy system question).
+
+### 📝 文法・重要構文 (Grammar & Core Patterns)
+- **商談の導入・課題ヒアリング（ご紹介したく、伺いました / どのような課題をお持ちでしょうか）** (`Go-shōkai shitaku, ukagaimashita / Dono yō na kadai o o-mochi deshō ka`)
+  - 意味: Opening a B2B sales discovery call politely and uncovering pain points before pitching.
+  - 例文: **本日は、ECUのテスト工程を効率化するシステムをご紹介したく、伺いました。現在、テスト工程ではどのような課題をお持ちでしょうか。**
+  - かな: ほんじつは、ECUのてすとこうていをこうりつかするしすてむをごしょうかいしたく、うかがいました。げんざい、てすとこうていではどのようなかだいをおもちでしょうか。
+  - 英訳: *Today I came to introduce a system that streamlines ECU testing processes. Currently, what challenges do you have in your testing process?*
+- **深掘り＆解決策の提案（お役に立てると考えております）** (`O-yaku ni tateru to kangaete orimasu`)
+  - 意味: Connecting the customer's stated pain point directly to your product feature.
+  - 例文: **その課題でしたら、こちらのレポート機能がお役に立てると考えております。**
+  - かな: そのかだいでしたら、こちらのれぽーときのうがおやくにたてるとかんがえております。
+  - 英訳: *For that challenge, we believe this reporting feature can be of help.*
+- **技術・価格の保留表現（技術担当に確認のうえ、改めて回答いたします）** (`Gijutsu tantō ni kakunin no ue, aratamete kaitō itashimasu`)
+  - 意味: Crucial sales rule: never promise unverified specs (e.g., legacy system connection) or discounts on the spot.
+  - 例文: **正確にご案内するため、技術担当に確認のうえ、改めて回答いたします。**
+  - かな: せいかくにごあんないするため、ぎじゅつたんとうにかくにんのうえ、あらためてかいとういたします。
+  - 英訳: *To give you accurate guidance, I will check with our technical specialist and reply again.*
+- **クロージング（正式なご提案とお見積りを準備させていただきます）** (`Seishiki na go-teian to o-mitsumori o junbi sasete itadakimasu`)
+  - 意味: Closing the proposal meeting with clear next actions and timeline.
+  - 例文: **本日伺った内容をもとに、正式なご提案とお見積りを準備させていただきます。来週中にご提示させていただきます。**
+  - かな: ほんじつうかがったないようをもとに、せいしきなごていあんとおみつもりをじゅんびさせていただきます。らいしゅうちゅうにごていじさせていただきます。
+  - 英訳: *Based on what we heard today, we will prepare a formal proposal and estimate, and present it next week.*
+
+### 💬 会話スクリプト (Kaiwa Dialogues)
+#### 会話 1：ヒアリング商談（ECUテスト工程の現状・困りごと・時間・条件の聞き出し）
+* **かな (Hiragana):** かいわ 1：ひありんぐしょうだん（ECUてすとこうていのげんじょう・こまりごと）
+> ⏱️ **学習目安:** 暗記 **16分** ｜ 復習 **5分** ｜ 🔴 営業必須
+>
+> 🎙️ **口頭ロールプレイ:** Ask politely if you may ask a few questions, and ask what challenges they currently face in their test process.
+
+* **営業担当 (Sales Rep)**:
+  * **日 (Kanji):** 本日はお時間をいただき、ありがとうございます。いくつか質問させていただいてもよろしいでしょうか。現在、どのような方法でテストをされていますか？
+  * **かな (Hiragana):** ほんじつはおじかんをいただき、ありがとうございます。いくつかしつもんさせていただいてもよろしいでしょうか。げんざい、どのようなほうほうでてすとをされていますか？
+  <details>
+  <summary>🔤 Romaji & 英語 (クリックで表示)</summary>
+
+  * Romaji: *Honjitsu wa o-jikan o itadaki, arigatō gozaimasu. Ikutsu ka shitsumon sasete itadaite mo yoroshii deshō ka. Genzai, dono yō na hōhō de tesuto o sarete imasu ka?*
+  * 英: Thank you for your time today. May I ask a few questions? Currently, how are you conducting your testing?
+
+  </details>
+* **顧客A社 (Client A)**:
+  * **日 (Kanji):** テスト担当者が足りなくて、手作業の負担が大きいんです。まずは50件のテストを自動化したいと考えています。
+  * **かな (Hiragana):** てすとたんとうしゃがたりなくて、てさぎょうのふたんがおおきいんです。まずは50けんのてすとをじどうかしたいとかんがえています。
+  <details>
+  <summary>🔤 Romaji & 英語 (クリックで表示)</summary>
+
+  * Romaji: *Tesuto tantōsha ga tarinakute, tesagyō no futan ga ōkii n desu. Mazu wa gojuk-ken no tesuto o jidōka shitai to kangaete imasu.*
+  * 英: We don't have enough test engineers, so manual work is a heavy burden. First we want to automate 50 test cases.
+
+  </details>
+* **営業担当 (Sales Rep)**:
+  * **日 (Kanji):** 特に時間がかかっているのは、どの作業でしょうか。導入する場合、何か条件や制約はありますか？
+  * **かな (Hiragana):** とくにじかんがかかっているのは、どのさぎょうでしょうか。どうにゅうするばあい、なにかじょうけんやせいやくはありますか？
+  <details>
+  <summary>🔤 Romaji & 英語 (クリックで表示)</summary>
+
+  * Romaji: *Toku ni jikan ga kakatte iru no wa, dono sagyou deshō ka. Dōnyū suru baai, nani ka jōken ya seiyaku wa arimasu ka?*
+  * 英: Which task takes the most time? When introducing a solution, are there any conditions or constraints?
+
+  </details>
+* **顧客A社 (Client A)**:
+  * **日 (Kanji):** 予算は2,500万円くらいで、半年以内の導入を希望しています。あと、社内の古いシステムと接続できるかが心配です。
+  * **かな (Hiragana):** よさんは2,500まんえんくらいで、はんとし以内のどうにゅうをきぼうしています。あと、しゃないのふるいしすてむとせつぞくできるかがしんぱいです。
+  <details>
+  <summary>🔤 Romaji & 英語 (クリックで表示)</summary>
+
+  * Romaji: *Yosan wa ni-sen-gohyaku-man-en kurai de, hantoshi inai no dōnyū o kibō shite imasu. Ato, shanai no furui shisutemu to setsuzoku dekiru ka ga shinpai desu.*
+  * 英: Our budget is around ¥25M and we hope to deploy within 6 months. Also, we're concerned whether it can connect with our old internal system.
+
+  </details>
+
+> 🎯 **話し方の公式:** `本日はお時間をいただき、ありがとうございます ＋ いくつか質問させていただいてもよろしいでしょうか ＋ 現状・困りごと・時間・希望・条件`
+>
+> 💡 **Gemini Suggestion:** Using **どのような課題をお持ちでしょうか (What challenges do you have?)** sounds genuinely consultative rather than pushy.
+
+#### 会話 2：提案商談（ECUテスト自動化サービス3,000万円 vs 予算2,500万円・古いシステム接続）
+* **かな (Hiragana):** かいわ 2：ていあんしょうだん（ECUてすとじどうかさーびす3,000まんえん vs よさん2,500まんえん）
+> ⏱️ **学習目安:** 暗記 **18分** ｜ 復習 **5分** ｜ 🔴 提案必出
+>
+> 🎙️ **口頭ロールプレイ:** Acknowledge budget (consider phased rollout internally) and defer technical compatibility to check with your tech specialist.
+
+* **営業担当 (Sales Rep)**:
+  * **日 (Kanji):** 先ほど伺った「50件の自動化」と「半年以内の導入」という課題でしたら、弊社のECUテスト自動化サービスがお役に立てると考えております。既存テスト項目50件の自動化と結果レポート作成まで、約6か月で導入可能です。
+  * **かな (Hiragana):** さきほどうかがった「50けんのじどうか」と「はんとし以内のどうにゅう」というかだいでしたら、へいしゃのECUてすとじどうかさーびすがおやくにたてるとかんがえております。きぞんてすとこうもく50けんのじどうかとけっかれぽーとさくせいまで、やく6かげでどうにゅうかのうです。
+  <details>
+  <summary>🔤 Romaji & 英語 (クリックで表示)</summary>
+
+  * Romaji: *Sakihodo ukagatta 'gojuk-ken no jidōka' to 'hantoshi inai no dōnyū' to iu kadai deshitara, heisha no ECU tesuto jidōka sābisu ga o-yaku ni tateru to kangaete orimasu...*
+  * 英: For your goals of automating 50 cases within 6 months, we believe our ECU Test Automation Service can help. It automates 50 existing test items and generates result reports in about 6 months.
+
+  </details>
+* **顧客A社 (Client A)**:
+  * **日 (Kanji):** ただ、価格は3,000万円なんですね。予算は2,500万円くらいですし、社内の古いシステムと接続できるかどうかも確認したいです。
+  * **かな (Hiragana):** ただ、かかくは3,000まんえんなんですね。よさんは2,500まんえんくらいですし、しゃないのふるいしすてむとせつぞくできるかどうかもかくにんしたいです。
+  <details>
+  <summary>🔤 Romaji & 英語 (クリックで表示)</summary>
+
+  * Romaji: *Tada, kakaku wa sanzen-man-en nan desu ne. Yosan wa ni-sen-gohyaku-man-en kurai desu shi, shanai no furui shisutemu to setsuzoku dekiru ka dō ka mo kakunin shitai desu.*
+  * 英: However, the price is ¥30M. Our budget is around ¥25M, and we also want to verify if it connects to our legacy internal system.
+
+  </details>
+* **営業担当 (Sales Rep)**:
+  * **日 (Kanji):** ご予算について承知しました。導入範囲を分ける方法も含め、社内で検討いたします。また、古いシステムとの接続につきましては、正確にご案内するため、技術担当に確認のうえ、改めて回答いたします。
+  * **かな (Hiragana):** ごよさんについてしょうちしました。どうにゅうはんいをわけるほうほうもふくめ、しゃないでけんとういたします。また、ふるいしすてむとのせつぞくにつきましては、せいかくにごあんないするため、ぎじゅつたんとうにかくにんのうえ、あらためてかいとういたします。
+  <details>
+  <summary>🔤 Romaji & 英語 (クリックで表示)</summary>
+
+  * Romaji: *Go-yosan ni tsuite shōchi shimashita. Dōnyū han'i o wakeru hōhō mo fukume, shanai de kentō itashimasu. Mata, furui shisutemu to no setsuzoku ni tsukimashite wa, seikaku ni go-annai suru tame, gijutsu tantō ni kakunin no ue, aratamete kaitō itashimasu.*
+  * 英: I understand regarding your budget. We will review internally, including phasing the rollout scope. As for legacy system integration, to guide you accurately, I will check with our tech team and respond again.
+
+  </details>
+* **営業担当 (Sales Rep)**:
+  * **日 (Kanji):** 本日伺った内容をもとに、正式なご提案とお見積りを準備させていただきます。来週中にご提示させていただきます。
+  * **かな (Hiragana):** ほんじつうかがったないようをもとに、せいしきなごていあんとおみつもりをじゅんびさせていただきます。らいしゅうちゅうにごていじさせていただきます。
+  <details>
+  <summary>🔤 Romaji & 英語 (クリックで表示)</summary>
+
+  * Romaji: *Honjitsu ukagatta naiyō o moto ni, seishiki na go-teian to o-mitsumori o junbi sasete itadakimasu. Raishūchū ni go-teiji sasete itadakimasu.*
+  * 英: Based on what we heard today, we will prepare a formal proposal and estimate, and present it next week.
+
+  </details>
+
+> 🎯 **話し方の公式:** `導入範囲を分ける方法も含め、社内で検討いたします ＋ 技術担当に確認のうえ、改めて回答いたします ＋ 正式なご提案とお見積りを来週中にご提示`
+>
+> 💡 **Gemini Suggestion:** Mentioning **最大10名への操作説明の研修・導入後3か月のサポート** directly reassures the customer's worry about whether field work will become easier!
+
+### 📸 授業スライド・原本スクリーンショット (Original Class Slides & Screenshots)
+* **本日の営業ロールプレイ目標とタイムスケジュール** ([Screenshot_2026-11-02_at_18.44.14.png](./images/screenshots/Screenshot_2026-11-02_at_18.44.14.png))
+  * *OCR 要約:* 【本日の営業のロールプレイの目標】お客様の要望・課題を聞き出し、それにあった解決策を提案する · 1)内容確認 2)ヒアリング商談 3)提案準備 4)提案商談 5)発表
+* **ロールカード：営業担当用（ECUテスト自動化サービス）** ([Screenshot_2026-11-02_at_18.49.33.png](./images/screenshots/Screenshot_2026-11-02_at_18.49.33.png))
+  * *OCR 要約:* 【ロールカード：営業担当用】ECUテスト自動化サービス · 既存50件の自動化・結果レポート · 約6か月 · 3,000万円（税別）· 最大10名研修・3か月サポート
+* **ロールカード：顧客担当用 A社（自動車部品メーカー）** ([Screenshot_2026-11-02_at_18.50.02.png](./images/screenshots/Screenshot_2026-11-02_at_18.50.02.png))
+  * *OCR 要約:* 【ロールカード：顧客担当用】A社 · 担当者不足で負担大 · 50件自動化希望 · 予算2,500万円 · 半年以内希望 · 古いシステムと接続できるか
+* **261102_授業メモ：営業の場面で使える表現一覧** ([Screenshot_2026-11-02_at_18.51.37.png](./images/screenshots/Screenshot_2026-11-02_at_18.51.37.png))
+  * *OCR 要約:* 【例：営業の場面で使える表現】商談の最初 / 課題ヒアリング / 深掘り / 提案 / 価格対応 / 仕様確認 / クロージング / 次のアクション
+* **11月2日 クラス集合写真（Microsoft Teams）** ([Screenshot_2026-11-02_at_18.58.32.png](./images/screenshots/Screenshot_2026-11-02_at_18.58.32.png))
+  * *OCR 要約:* Yuri Tanifuji【ASIA to JAPAN】・Boopalan V 他クラスメンバー全員の集合画面
+* **ヒアリング質問テンプレート（現状・問題・時間・希望・条件）** ([Screenshot_2026-11-02_at_20.53.38.png](./images/screenshots/Screenshot_2026-11-02_at_20.53.38.png))
+  * *OCR 要約:* 【会話の最初に】本日はお時間をいただき、ありがとうございます / いくつか質問させていただいてもよろしいでしょうか 【質問の例】現状・問題・時間・希望・条件
+
+### 📖 語彙 (Vocabulary with JLPT Levels)
+| 日本語 (Kanji) | JLPT | ひらがな (Reading) |
+|---|---|---|
+| 効率化 | `N2` | こうりつか |
+| 自動化 | `N3` | じどうか |
+| 導入期間 | `N2` | どうにゅうきかん |
+| 研修 | `N3` | けんしゅう |
+| 補足情報 | `N2` | ほそくじょうほう |
+| 負担 | `N2` | ふたん |
+| 接続 | `N3` | せつぞく |
+| 制約 | `N2` | せいやく |
+| 商談 | `N2` | しょうだん |
+| 深掘り | `N1` | ふかぼり |
+| 税別 | `N3` | ぜいべつ |
+| 導入範囲 | `N2` | どうにゅうはんい |
+
+<details>
+<summary>🔤 ローマ字・英語対訳表 (クリックで表示 / Click to reveal Romaji & English)</summary>
+
+| 日本語 (Kanji) | JLPT | ひらがな | Romaji | 英語 (English) |
+|---|---|---|---|---|
+| 効率化 | `N2` | こうりつか | kōritsuka | streamlining / improving efficiency |
+| 自動化 | `N3` | じどうか | jidōka | automation |
+| 導入期間 | `N2` | どうにゅうきかん | dōnyū kikan | implementation / deployment period |
+| 研修 | `N3` | けんしゅう | kenshū | training |
+| 補足情報 | `N2` | ほそくじょうほう | hosoku jōhō | supplementary information |
+| 負担 | `N2` | ふたん | futan | burden / workload |
+| 接続 | `N3` | せつぞく | setsuzoku | connection / integration |
+| 制約 | `N2` | せいやく | seiyaku | constraint / limitation |
+| 商談 | `N2` | しょうだん | shōdan | business negotiation / sales meeting |
+| 深掘り | `N1` | ふかぼり | fukabori | digging deeper / probing |
+| 税別 | `N3` | ぜいべつ | zeibetsu | excluding tax |
+| 導入範囲 | `N2` | どうにゅうはんい | dōnyū han'i | rollout scope |
+
+</details>
+
+---
+
+<a id="day-26-2026-11-20"></a>
+
+---
+
+## Day 26 (2026-11-20 / Friday): 職場での割り込み対応と質問表現（AtoJ KATSUYAKU Can-do 16）
+* **かな (Hiragana):** しょくばでのわりこみたいおうとしつもんひょうげん（AtoJ KATSUYAKU Can-do 16）
+* **英語 (English):** Workplace Can-do 16: Asking Supervisor to Wait & Clarifying Unclear Explanations
+* **分類:** `Workplace Can-do` | ⏱️ 学習目安: **16分** (復習 5分)
+
+> AtoJ KATSUYAKU Can-do 16 practical scenarios: ① How to politely ask your supervisor to wait a moment when you are in the middle of work and cannot reply immediately, and ② How to ask for clarification when you didn't understand part of an explanation.
+
+### 📝 文法・重要構文 (Grammar & Core Patterns)
+- **少し待ってほしい時（今これを終わらせているので、少しお待ちいただけますか）** (`Ima kore o owarasete iru node, sukoshi o-machi itadakemasu ka`)
+  - 意味: Polite way to tell a supervisor or coworker you need a minute to finish what you're doing before responding.
+  - 例文: **すみません、今これを終わらせているので、2〜3分ほどお待ちいただけますか。**
+  - かな: すみません、いまこれをおわらせているので、2〜3ぷんほどおまちいただけますか。
+  - 英訳: *Excuse me, I'm finishing this right now, so could you wait 2–3 minutes?*
+- **説明が分からなかった時（すみません、もう一度ご説明いただけますか）** (`Sumimasen, mō ichido go-setsumei itadakemasu ka`)
+  - 意味: Politely asking for repetition or confirming your understanding when an explanation isn't clear.
+  - 例文: **恐れ入りますが、今のところがよくわからなかったので、もう一度ご説明いただけますか。**
+  - かな: おそれいりますが、いまのところがよくわからなかったので、もういちどごせつめいいただけますか。
+  - 英訳: *Excuse me, I didn't quite catch that last part; could you explain it one more time?*
+
+### 💬 会話スクリプト (Kaiwa Dialogues)
+#### 会話 1：作業中の声かけ対応＆説明の聞き返し（Can-do 16 やってみよう）
+* **かな (Hiragana):** かいわ 1：さぎょうちゅうのこえかけたいおう＆せつめいのききかえし
+> ⏱️ **学習目安:** 暗記 **12分** ｜ 復習 **4分** ｜ 🟡 N4中級
+>
+> 🎙️ **口頭ロールプレイ:** Politely ask your supervisor to wait a couple of minutes while you finish what you're doing.
+
+* **上司 (Supervisor)**:
+  * **日 (Kanji):** ボーパランさん、今ちょっとこの件で話せるかな。
+  * **かな (Hiragana):** ボーパランさん、いまちょっとこのけんではなせるかな。
+  <details>
+  <summary>🔤 Romaji & 英語 (クリックで表示)</summary>
+
+  * Romaji: *Bōparan-san, ima chotto kono ken de hanaseru ka na.*
+  * 英: Boopalan, can you talk about this matter for a moment now?
+
+  </details>
+* **あなた (Boopalan)**:
+  * **日 (Kanji):** すみません、今、別の作業のキリのいいところまで終わらせているので、2分ほどお待ちいただけますでしょうか。
+  * **かな (Hiragana):** すみません、いま、べつのさぎょうのきりのいいところまでおわらせているので、2ふんほどおまちいただけますでしょうか。
+  <details>
+  <summary>🔤 Romaji & 英語 (クリックで表示)</summary>
+
+  * Romaji: *Sumimasen, ima, betsu no sagyō no kiri no ii tokoro made owarasete iru node, ni-fun hodo o-machi itadakemasu deshō ka.*
+  * 英: Excuse me, I am just finishing a stopping point on another task right now, so could you wait about 2 minutes?
+
+  </details>
+* **上司 (Supervisor)**:
+  * **日 (Kanji):** わかった。終わったら来てね。……（説明後）……これで進めておいて。
+  * **かな (Hiragana):** わかった。おわったらきてね。……これですすめておいて。
+  <details>
+  <summary>🔤 Romaji & 英語 (クリックで表示)</summary>
+
+  * Romaji: *Wakatta. Owattara kite ne... Kore de susumete oite.*
+  * 英: Sure. Come over when you're done... (after explaining) ...Go ahead with this.
+
+  </details>
+* **あなた (Boopalan)**:
+  * **日 (Kanji):** 恐れ入りますが、最後のところが少しわかりにくかったので、もう一度ゆっくりご説明いただけますでしょうか。
+  * **かな (Hiragana):** おそれいりますが、さいごのところがすこしわかりにくかったので、もういちどゆっくりごせつめいいただけますでしょうか。
+  <details>
+  <summary>🔤 Romaji & 英語 (クリックで表示)</summary>
+
+  * Romaji: *Osoreirimasu ga, saigo no tokoro ga sukoshi wakarinikukatta node, mō ichido yukkuri go-setsumei itadakemasu deshō ka.*
+  * 英: Excuse me, the last part was a bit unclear, so could you please explain it once more slowly?
+
+  </details>
+
+> 🎯 **話し方の公式:** `①待ってほしい：今〜しているので、〇分ほどお待ちいただけますか ／ ②聞き返し：恐れ入りますが、もう一度ご説明いただけますか`
+>
+> 💡 **Gemini Suggestion:** Adding **〜という意味でしょうか (Does it mean ~?)** after asking for clarification confirms you understood accurately.
+
+### 📸 授業スライド・原本スクリーンショット (Original Class Slides & Screenshots)
+* **AtoJ KATSUYAKU Can-do 16：やってみよう Let's try（少し待つ・質問）** ([Screenshot_2026-11-20_at_19.35.30.png](./images/screenshots/Screenshot_2026-11-20_at_19.35.30.png))
+  * *OCR 要約:* やってみよう Let's try · 上司が話しかけてきました。①少し待ってほしいとき、何と言いますか ②説明が分からなかったとき、何と聞きますか
+
+### 📖 語彙 (Vocabulary with JLPT Levels)
+| 日本語 (Kanji) | JLPT | ひらがな (Reading) |
+|---|---|---|
+| 話しかける | `N3` | はなしかける |
+| 返事 | `N4` | へんじ |
+| 説明 | `N4` | せつめい |
+| 質問 | `N5` | しつもん |
+| 少々 | `N3` | しょうしょう |
+| 分かりにくい | `N3` | わかりにくい |
+
+<details>
+<summary>🔤 ローマ字・英語対訳表 (クリックで表示 / Click to reveal Romaji & English)</summary>
+
+| 日本語 (Kanji) | JLPT | ひらがな | Romaji | 英語 (English) |
+|---|---|---|---|---|
+| 話しかける | `N3` | はなしかける | hanashikakeru | to address / start talking to someone |
+| 返事 | `N4` | へんじ | henji | reply / response |
+| 説明 | `N4` | せつめい | setsumei | explanation |
+| 質問 | `N5` | しつもん | shitsumon | question |
+| 少々 | `N3` | しょうしょう | shōshō | a little / a moment |
+| 分かりにくい | `N3` | わかりにくい | wakarinikui | hard to understand |
+
+</details>
+
+---
+
+<a id="day-27-2026-11-25"></a>
+
+---
+
+## Day 27 (2026-11-25 / Wednesday): スピーチ作文：日本で驚いたこと（電車・バスの整列と時間の正確さ）
+* **かな (Hiragana):** すぴーちさくぶん：にほんでおどろいたこと（でんしゃ・ばすのせいれつとじかんのせいかくさ）
+* **英語 (English):** Japanese Speech Composition: What Surprised Me in Japan (Queues & Punctual Transit)
+* **分類:** `Speech Composition` | ⏱️ 学習目安: **18分** (復習 5分)
+
+> Structured 4-part Japanese speech composition ('日本で驚いたこと'): ① 言いたいこと (Main point) ② くわしく (Details: 1-minute accuracy, waiting for passengers to get off first) ③ 母国では (Comparison with home country) ④ どちらがいいですか (Balanced personal reflection).
+
+### 📝 文法・重要構文 (Grammar & Core Patterns)
+- **スピーチ4部構成 (言いたいこと ➔ くわしく ➔ 母国では ➔ どちらがいいか)** (`Speech 4-Part Framework`)
+  - 意味: Clear Japanese presentation template: State conclusion first, elaborate with concrete behavior, contrast with home country, conclude warmly.
+  - 例文: **日本で驚いたことは、電車やバスでみんながきちんと並んでいることです。**
+  - かな: にほんでおどろいたことは、でんしゃやばすでみんながきちんとならんでいることです。
+  - 英訳: *What surprised me in Japan is that everyone lines up neatly for trains and buses.*
+- **〜てから〜（動作の順序：降りる人を待ってから乗ります）** (`~te kara ~ (Sequential order)`)
+  - 意味: Expressing sequential actions: doing B after A finishes.
+  - 例文: **降りる人を待ってから乗ります。**
+  - かな: おりるひとをまってからのります。
+  - 英訳: *They wait for people getting off before boarding.*
+
+### 💬 会話スクリプト (Kaiwa Dialogues)
+#### 会話 1：1分間スピーチ「日本で驚いたこと：電車やバスの整列と正確さ」
+* **かな (Hiragana):** かいわ 1：1ぷんかんすぴーち「にほんでおどろいたこと」
+> ⏱️ **学習目安:** 暗記 **12分** ｜ 復習 **4分** ｜ 🟡 N4中級
+>
+> 🎙️ **口頭ロールプレイ:** Deliver the main surprise (lining up for trains/buses) and details (punctuality, waiting for people to get off before boarding).
+
+* **あなた (言いたいこと)**:
+  * **日 (Kanji):** 日本で驚いたことは、電車やバスでみんながきちんと並んでいることです。
+  * **かな (Hiragana):** にほんでおどろいたことは、でんしゃやばすでみんながきちんとならんでいることです。
+  <details>
+  <summary>🔤 Romaji & 英語 (クリックで表示)</summary>
+
+  * Romaji: *Nihon de odoroita koto wa, densha ya basu de minna ga kichinto narande iru koto desu.*
+  * 英: What surprised me in Japan is that everyone lines up neatly for trains and buses.
+
+  </details>
+* **あなた (くわしく)**:
+  * **日 (Kanji):** 日本の交通機関は時間に正確で1分遅れることもありません。そして、もっと驚いたのは、みなさんがきちんと並んでいます。降りる人を待ってから乗ります。
+  * **かな (Hiragana):** にほんのこうつうきかんはじかんにせいかくで1ぷんおくれることもありません。そして、もっとおどろいたのは、みなさんがきちんとならんでいます。おりるひとをまってからのります。
+  <details>
+  <summary>🔤 Romaji & 英語 (クリックで表示)</summary>
+
+  * Romaji: *Nihon no kōtsū kikan wa jikan ni seikaku de ippun okureru koto mo arimasen. Soshite, motto odoroita no wa, minasan ga kichinto narande imasu. Oriru hito o matte kara norimasu.*
+  * 英: Japanese public transit is punctual and isn't even a minute late. Even more surprising, everyone lines up properly and waits for passengers to get off before boarding.
+
+  </details>
+* **あなた (母国では)**:
+  * **日 (Kanji):** 私の国では、電車やバスが時間通りにくることはありません。そして、乗り物が着く前には、誰も並んでいません。
+  * **かな (Hiragana):** わたしのくにでは、でんしゃやばすがじかんどおりにくることはありません。そして、のりものがつくまえには、だれもならんでいません。
+  <details>
+  <summary>🔤 Romaji & 英語 (クリックで表示)</summary>
+
+  * Romaji: *Watashi no kuni de wa, densha ya basu ga jikan-dōri ni kuru koto wa arimasen. Soshite, norimono ga tsuku mae ni wa, dare mo narande imasen.*
+  * 英: In my country, trains and buses rarely arrive on time, and before a vehicle arrives, nobody lines up.
+
+  </details>
+* **あなた (どちらがいいですか)**:
+  * **日 (Kanji):** 日本の場合は安全でとてもいいと思いました。でも、母国はのんびり待つので、それもいいですね。
+  * **かな (Hiragana):** にほんのばあいはあんぜんでとてもいいとおもいました。でも、ぼこくはのんびりまつので、それもいいですね。
+  <details>
+  <summary>🔤 Romaji & 英語 (クリックで表示)</summary>
+
+  * Romaji: *Nihon no baai wa anzen de totemo ii to omoimashita. Demo, bokoku wa nonbiri matsu node, sore mo ii desu ne.*
+  * 英: I thought Japan's way is safe and very good. However, in my home country people wait in a relaxed way, so that's nice too.
+
+  </details>
+
+> 🎯 **話し方の公式:** `〔驚いたこと〕は〜ことです ＋ くわしく（正確に・〜てから〜） ＋ 母国では〜 ＋ どちらがいいか（安全でいい / のんびりもいい）`
+>
+> 💡 **Gemini Suggestion:** Great speech rhythm! Using **時間通りに (on time)** and **きちんと (neatly/properly)** makes your Japanese sound natural.
+
+### 📸 授業スライド・原本スクリーンショット (Original Class Slides & Screenshots)
+* **Word作文：日本で驚いたこと（電車・バス・母国比較スピーチ）** ([Screenshot_2026-11-25_at_20.30.07.png](./images/screenshots/Screenshot_2026-11-25_at_20.30.07.png))
+  * *OCR 要約:* (言いたいこと) 日本で驚いたことは、電車やバスでみんながきちんと並んでいることです (くわしく) 交通機関は時間に正確・降りる人を待ってから乗ります (母国では) (どちらがいいですか)
+
+### 📖 語彙 (Vocabulary with JLPT Levels)
+| 日本語 (Kanji) | JLPT | ひらがな (Reading) |
+|---|---|---|
+| 交通機関 | `N3` | こうつうきかん |
+| 正確 | `N3` | せいかく |
+| 並ぶ | `N5` | ならぶ |
+| 降りる | `N5` | おりる |
+| 時間通り | `N3` | じかんどおり |
+| 安全 | `N4` | あんぜん |
+| のんびり | `N3` | のんびり |
+| 母国 | `N3` | ぼこく |
+| 驚く | `N4` | おどろく |
+
+<details>
+<summary>🔤 ローマ字・英語対訳表 (クリックで表示 / Click to reveal Romaji & English)</summary>
+
+| 日本語 (Kanji) | JLPT | ひらがな | Romaji | 英語 (English) |
+|---|---|---|---|---|
+| 交通機関 | `N3` | こうつうきかん | kōtsū kikan | public transportation |
+| 正確 | `N3` | せいかく | seikaku | accurate / punctual |
+| 並ぶ | `N5` | ならぶ | narabu | to line up / queue |
+| 降りる | `N5` | おりる | oriru | to get off (a train/bus) |
+| 時間通り | `N3` | じかんどおり | jikan-dōri | on time / on schedule |
+| 安全 | `N4` | あんぜん | anzen | safe / safety |
+| のんびり | `N3` | のんびり | nonbiri | relaxed / leisurely |
+| 母国 | `N3` | ぼこく | bokoku | home country / motherland |
+| 驚く | `N4` | おどろく | odoroku | to be surprised |
+
+</details>
+
+---
+
+<a id="day-28-2026-12-02"></a>
+
+---
+
+## Day 28 (2026-12-02 / Wednesday): 会議進行・2レベル敬語（社内 vs 社外）とIT開発トラブル報告（Short Kaiwa 1–4 & 定例会）
+* **かな (Hiragana):** かいぎしんこう・2れべるけいご（しゃない vs しゃがい）とITかいはつとらぶるほうこく
+* **英語 (English):** Running Regular Meetings & Two-Level Tech Trouble Reporting (Team vs Customer)
+* **分類:** `Meetings & QA Reporting` | ⏱️ 学習目安: **48分** (復習 14分)
+
+> Massive 2-part engineering Japanese workshop: Part 1 covers full regular meetings (定例会: preparing projectors/mics, online screen/audio trouble 〜ようです, chairing, cutting in politely, proposing regression tests, accepting then disagreeing diplomatically, confirming decisions & minutes, plus N3 politer upgrades). Part 2 introduces the Two-Level Rule (社内 Easy です・ます vs 社外 6 Set Customer Phrases), QA/bug vocabulary (報連相・不具合報告書・再現手順・真因・なぜなぜ分析・暫定対策・ホットフィックス・工数), and Short Kaiwa 1–3.
+
+### 📝 文法・重要構文 (Grammar & Core Patterns)
+- **2レベル敬語システム：社内（Easy です・ます） vs 社外（6大定型フレーズ）** (`Two-Level System: Shanai (Team) vs Shagai (Customer)`)
+  - 意味: 社内 (manager & team): Keep です・ます (never casual ごめん; use すみません). 社外 (customers): Memorize 6 set polite phrases by heart.
+  - 例文: **社内：課長、今ちょっといいですか。 ／ 社外：お忙しいところ恐れ入ります。今、少しよろしいでしょうか。**
+  - かな: しゃない：かちょう、いまちょっといいですか。 ／ しゃがい：おいそがしいところおそれいります。いま、すこしよろしいでしょうか。
+  - 英訳: *Internal: Manager, do you have a minute? / External: Sorry to bother you when busy. Do you have a moment now?*
+- **会議での提案とクッション反論（〜というのはいかがでしょうか / おっしゃることはわかりますが）** (`~to iu no wa ikaga deshō ka / Ossharu koto wa wakarimasu ga`)
+  - 意味: Proposing technical actions cleanly (回帰テストを追加する、というのはいかがでしょうか) and disagreeing softly by validating first (確かにそのご意見には一理あります。ただ、……).
+  - 例文: **リリースの前に、回帰テストを追加する、というのはいかがでしょうか。／ おっしゃることはわかりますが、そうすると納期に間に合わないかもしれません。**
+  - かな: りりーすのまえに、かいきてすとをついかする、というのはいかがでしょうか。／ おっしゃることはわかりますが、そうするとおうきにまにあわないかもしれません。
+  - 英訳: *How about adding regression tests before the release? / I understand what you're saying, but if we do that, we might miss the deadline.*
+- **会議開始・割り込み・閉会フレーズ（Book p.23, 38, 62, 66, 154, NHK Easy Japanese）** (`Meeting Chairing & Interruption Patterns`)
+  - 意味: 割り込み: あの、すみません。私からひとつよろしいでしょうか / 閉会: 以上をもちまして、本日の会議を終了とさせていただきます / 議事録は後ほどチャットで共有いたします。
+  - 例文: **本日の決定事項を再確認します。議事録は後ほどチャットで共有いたします。以上をもちまして、本日の会議を終了とさせていただきます。**
+  - かな: ほんじつのけっていじこうをさいかくにんします。ぎじろくはのちほどちゃっとできょうゆういたします。いじょうをもちまして、ほんじつのかいぎをしゅうりょうとさせていただきます。
+  - 英訳: *Let me reconfirm today's decisions. I will share the minutes in chat later. That concludes today's meeting.*
+- **トラブル切り出し＆確認約束（実は、〜 / すぐ確認します / 時間がかかっています）** (`Jitsu wa ~ / Sugu kakunin shimasu / Jikan ga kakatte imasu`)
+  - 意味: Reporting delays or bugs internally ('実は、テストで不具合が見つかりました / 思ったより時間がかかっています') vs externally ('弊社検証で不具合が見つかりましたのでご報告いたします / 作業に時間がかかっておりまして').
+  - 例文: **実は、回帰テストが思ったより時間がかかっていて、今日中は難しそうです。明日の午前中には終わります。**
+  - かな: じつは、かいきてすとがおもったよりじかんがかかっていて、きょうじゅうはむずかしそうです。あしたのごぜんちゅうにはおわります。
+  - 英訳: *Actually, regression testing is taking longer than expected, so finishing today looks difficult. It will finish by tomorrow morning.*
+
+### 💬 会話スクリプト (Kaiwa Dialogues)
+#### 会話 1：会議室の準備とオンライン接続トラブル（Short Kaiwa 1 & 2）
+* **かな (Hiragana):** かいわ 1：かいぎしつのじゅんびとおんらいんせつぞくとらぶる
+> ⏱️ **学習目安:** 暗記 **10分** ｜ 復習 **3分** ｜ 🟡 N4中級
+>
+> 🎙️ **口頭ロールプレイ:** Thank them and ask for 8 copies.
+
+* **A**:
+  * **日 (Kanji):** 田中さん、今ちょっといいですか。3時からの定例会なんですが、会議室にプロジェクターの準備をお願いできますか。
+  * **かな (Hiragana):** たなかさん、いまちょっといいですか。3じからのていれいかいなんですが、かいぎしつにぷろじぇくたのじゅんびをおねがいできますか。
+  <details>
+  <summary>🔤 Romaji & 英語 (クリックで表示)</summary>
+
+  * Romaji: *Tanaka-san, ima chotto ii desu ka. San-ji kara no teireikai nan desu ga, kaigishitsu ni purojekutā no junbi o onegai dekimasu ka.*
+  * 英: Tanaka-san, do you have a minute? For the 3:00 regular meeting, could you prepare the projector in the meeting room?
+
+  </details>
+* **田中 (Colleague)**:
+  * **日 (Kanji):** はい、わかりました。資料も印刷しておきましょうか。
+  * **かな (Hiragana):** はい、わかりました。しりょうもいんさつしておきましょうか。
+  <details>
+  <summary>🔤 Romaji & 英語 (クリックで表示)</summary>
+
+  * Romaji: *Hai, wakarimashita. Shiryō mo insatsu shite okimashō ka.*
+  * 英: Yes, got it. Should I print the materials in advance too?
+
+  </details>
+* **A**:
+  * **日 (Kanji):** ありがとうございます。じゃあ、8部お願いします。
+  * **かな (Hiragana):** ありがとうございます。じゃあ、8ぶおねがいします。
+  <details>
+  <summary>🔤 Romaji & 英語 (クリックで表示)</summary>
+
+  * Romaji: *Arigatō gozaimasu. Jā, hachi-bu onegai shimasu.*
+  * 英: Thank you. Then 8 copies, please.
+
+  </details>
+* **田中 (Colleague)**:
+  * **日 (Kanji):** 8部ですね。コピーして会議室にお持ちします。
+  * **かな (Hiragana):** 8ぶですね。こぴーしてかいぎしつにおもちします。
+  <details>
+  <summary>🔤 Romaji & 英語 (クリックで表示)</summary>
+
+  * Romaji: *Hachi-bu desu ne. Kopī shite kaigishitsu ni o-mochi shimasu.*
+  * 英: 8 copies, understood. I'll copy them and bring them to the meeting room.
+
+  </details>
+* **司会 (Online Check)**:
+  * **日 (Kanji):** では、画面を共有します……見えていますか。
+  * **かな (Hiragana):** では、がめんをきょうゆうします……みえていますか。
+  <details>
+  <summary>🔤 Romaji & 英語 (クリックで表示)</summary>
+
+  * Romaji: *Dewa, gamen o kyōyū shimasu... miete imasu ka.*
+  * 英: Now I'll share my screen... can you see it?
+
+  </details>
+* **A (Online Check)**:
+  * **日 (Kanji):** すみません、画面が共有されていません。あと、マイクがミュートになっているようです。
+  * **かな (Hiragana):** すみません、がめんがきょうゆうされていません。あと、まいくがみゅーとになっているようです。
+  <details>
+  <summary>🔤 Romaji & 英語 (クリックで表示)</summary>
+
+  * Romaji: *Sumimasen, gamen ga kyōyū sarete imasen. Ato, maiku ga myūto ni natte iru yō desu.*
+  * 英: Sorry, the screen isn't being shared. Also, it looks like your mic is on mute.
+
+  </details>
+
+> 🎯 **話し方の公式:** `会議室に〜の準備をお願いします ＋ 8部コピーしてお持ちします ＋ 画面が共有されていません / ミュートになっているようです`
+>
+> 💡 **Gemini Suggestion:** Keep **集音マイク (conference microphone)** and **8部 (8 copies, counter 部 bu)** in your active meeting vocabulary.
+
+#### 会話 2：定例会ロールプレイ全編（開会・進捗報告・割り込み・提案・反論・議事録閉会）
+* **かな (Hiragana):** かいわ 2：ていれいかいろーるぷれいぜんぺん
+> ⏱️ **学習目安:** 暗記 **16分** ｜ 復習 **5分** ｜ 🔴 定例会必須
+>
+> 🎙️ **口頭ロールプレイ:** Accept their point first ('おっしゃることはわかりますが / 確かに一理あります'), then raise the deadline risk.
+
+* **司会 (Chair)**:
+  * **日 (Kanji):** それでは、時間になりましたので、始めさせていただきます。本日の司会を務めさせていただきます、ボーパランです。本日の議題は2点です。1点目は単体テストの進捗報告、2点目は量産開始の準備についてです。では、本題に入らせていただきます。
+  * **かな (Hiragana):** それでは、じかんになりましたので、はじめさせていただきます。ほんじつのしかいをつとめさせていただきます、ボーパランです。ほんじつのぎだいは2てんです。1てんめはたんたいてすとのしんちょくほうこく、2てんめはりょうさんかいしのじゅんびについてです。では、ほんだいにはいらせていただきます。
+  <details>
+  <summary>🔤 Romaji & 英語 (クリックで表示)</summary>
+
+  * Romaji: *Sore dewa, jikan ni narimashita node, hajime sasete itadakimasu. Honjitsu no shikai o tsutome sasete itadakimasu, Bōparan desu...*
+  * 英: Now that it's time, let's begin. I am Boopalan, chairing today's meeting. Today's agenda has 2 items: (1) unit test progress report, (2) preparation for start of mass production. Let's move to the main topic.
+
+  </details>
+* **A (報告者)**:
+  * **日 (Kanji):** 結合テストは300件中240件が完了していますが、不具合の件数は横ばいです。
+  * **かな (Hiragana):** けつごうてすとは300けんちゅう240けんがかんりょうしていますが、ふぐあいのけんすうはよこばいです。
+  <details>
+  <summary>🔤 Romaji & 英語 (クリックで表示)</summary>
+
+  * Romaji: *Ketsugō tesuto wa sanbyak-ken-chū nihyaku-yonjuk-ken ga kanryō shite imasu ga, fuguai no kensū wa yokobai desu.*
+  * 英: 240 out of 300 integration tests are complete, and the bug count is flat.
+
+  </details>
+* **B (参加者)**:
+  * **日 (Kanji):** あの、すみません。私からひとつよろしいでしょうか。不具合が減らない原因は、わかっていますか。
+  * **かな (Hiragana):** あの、すみません。わたしからひとつよろしいでしょうか。ふぐあいがへらないげんいんは、わかっていますか。
+  <details>
+  <summary>🔤 Romaji & 英語 (クリックで表示)</summary>
+
+  * Romaji: *Ano, sumimasen. Watashi kara hitotsu yoroshii deshō ka. Fuguai ga heranai gen'in wa, wakatte imasu ka.*
+  * 英: Excuse me, may I say one thing? Do we know why the defects aren't decreasing?
+
+  </details>
+* **A (報告者)**:
+  * **日 (Kanji):** ECUの通信部分で同じような不具合が出ていて、今、調査中です。来週の定例会でご報告いたします。
+  * **かな (Hiragana):** ECUのつうしんぶぶんでおなじようなふぐあいがでていて、いま、ちょうさちゅうです。らいしゅうのていれいかいでごほうこくいたします。
+  <details>
+  <summary>🔤 Romaji & 英語 (クリックで表示)</summary>
+
+  * Romaji: *ECU no tsūshin bubun de onaji yō na fuguai ga dete ite, ima, chōsachū desu. Raishū no teireikai de go-hōkoku itashimasu.*
+  * 英: Similar bugs are occurring in the ECU communication part and are currently under investigation. I will report at next week's meeting.
+
+  </details>
+* **司会 (Chair)**:
+  * **日 (Kanji):** わかりました。では、次の議題に移らせていただきます。来月のリリースについてです。
+  * **かな (Hiragana):** わかりました。では、つぎのぎだいにうつらせていただきます。らいげつのりりーすについてです。
+  <details>
+  <summary>🔤 Romaji & 英語 (クリックで表示)</summary>
+
+  * Romaji: *Wakarimashita. Dewa, tsugi no gidai ni utsurasete itadakimasu. Raigetsu no rirīsu ni tsuite desu.*
+  * 英: Understood. Now let's move on to the next agenda item: next month's release.
+
+  </details>
+* **B (提案)**:
+  * **日 (Kanji):** リリースの前に、回帰テストを追加する、というのはいかがでしょうか。
+  * **かな (Hiragana):** りりーすのまえに、かいきてすとをついかする、というのはいかがでしょうか。
+  <details>
+  <summary>🔤 Romaji & 英語 (クリックで表示)</summary>
+
+  * Romaji: *Rirīsu no mae ni, kaiki tesuto o tsuika suru, to iu no wa ikaga deshō ka.*
+  * 英: How about adding regression tests before the release?
+
+  </details>
+* **C (反論)**:
+  * **日 (Kanji):** 確かにそのご意見には一理あります。ただ、そうすると納期に間に合わない可能性があります。
+  * **かな (Hiragana):** たしかにそのごいけんにはいちりあります。ただ、そうするとおうきにまにあわないかのうせいがあります。
+  <details>
+  <summary>🔤 Romaji & 英語 (クリックで表示)</summary>
+
+  * Romaji: *Tashika ni sono go-iken ni wa ichiri arimasu. Tada, sō suru to nōki ni maniawanai kanōsei ga arimasu.*
+  * 英: You certainly have a point. However, if we do that, we may miss the delivery deadline.
+
+  </details>
+* **司会 (クロージング)**:
+  * **日 (Kanji):** お戻りまでに検討しておきます。本日の決定事項を再確認します。議事録は後ほどチャットで共有いたします。以上をもちまして、本日の会議を終了とさせていただきます。
+  * **かな (Hiragana):** おもおどりまでにけんとうしておきます。ほんじつのけっていじこうをさいかくにんします。ぎじろくはのちほどちゃっとできょうゆういたします。いじょうをもちまして、ほんじつのかいぎをしゅうりょうとさせていただきます。
+  <details>
+  <summary>🔤 Romaji & 英語 (クリックで表示)</summary>
+
+  * Romaji: *O-modori made ni kentō shite okimasu. Honjitsu no kettei jikō o saikakunin shimasu. Gijiroku wa nochihodo chatto de kyōyū itashimasu. Ijō o mochimashite, honjitsu no kaigi o shūryō to sasete itadakimasu.*
+  * 英: I'll look into it before you get back. Let me reconfirm today's decisions. I will share the minutes in chat later. That concludes today's meeting.
+
+  </details>
+
+> 🎯 **話し方の公式:** `私からひとつよろしいでしょうか ＋ 〜というのはいかがでしょうか ＋ 確かに一理ありますが、ただ〜 ＋ 以上をもちまして終了とさせていただきます`
+>
+> 💡 **Gemini Suggestion:** N3 Politer upgrade: use **司会を務めさせていただきます** (chair), **何かご質問はございますか** (questions?), and **確かにそのご意見には一理あります** (valid point).
+
+#### 会話 3：社内2レベル表現 — 遅れの報告・ビルドエラー指摘・課長相談（Short Kaiwa 1–3）
+* **かな (Hiragana):** かいわ 3：しゃない2れべるひょうげん — おくれのほうこく・びるどえらーしてき・かちょうそうだん
+> ⏱️ **学習目安:** 暗記 **12分** ｜ 復習 **3分** ｜ 🟡 N4中級
+>
+> 🎙️ **口頭ロールプレイ:** Express surprise politely, apologize, promise immediate checking, and say you'll contact them once the cause is found.
+
+* **あなた (Short Kaiwa 1: 遅れの報告)**:
+  * **日 (Kanji):** 課長、今ちょっといいですか。実は、回帰テストが思ったより時間がかかっていて、今日中は難しそうです。明日の午前中には終わります。
+  * **かな (Hiragana):** かちょう、いまちょっといいですか。じつは、かいきてすとがおもったよりじかんがかかっていて、きょうじゅうはむずかしそうです。あしたのごぜんちゅうにはおわります。
+  <details>
+  <summary>🔤 Romaji & 英語 (クリックで表示)</summary>
+
+  * Romaji: *Kachō, ima chotto ii desu ka. Jitsu wa, kaiki tesuto ga omotta yori jikan ga kakatte ite, kyōjū wa muzukashisō desu. Ashita no gozenchū ni wa owarimasu.*
+  * 英: Manager, do you have a minute? Actually, regression testing is taking longer than expected, so today looks difficult. It'll finish by tomorrow morning.
+
+  </details>
+* **課長 (Manager)**:
+  * **日 (Kanji):** わかった。終わったら教えて。
+  * **かな (Hiragana):** わかった。おわったらおしえて。
+  <details>
+  <summary>🔤 Romaji & 英語 (クリックで表示)</summary>
+
+  * Romaji: *Wakatta. Owattara oshiete.*
+  * 英: Got it. Let me know when it finishes.
+
+  </details>
+* **B (Short Kaiwa 2: ビルドエラー指摘)**:
+  * **日 (Kanji):** Aさん、ちょっといいですか。昨日のビルドで、エラーが出ているんですが。
+  * **かな (Hiragana):** Aさん、ちょっといいですか。きのうのびるどで、えらーがでているんですが。
+  <details>
+  <summary>🔤 Romaji & 英語 (クリックで表示)</summary>
+
+  * Romaji: *A-san, chotto ii desu ka. Kinō no birudo de, erā ga dete iru n desu ga.*
+  * 英: A-san, do you have a minute? An error is appearing in yesterday's build.
+
+  </details>
+* **あなた (A)**:
+  * **日 (Kanji):** え、本当ですか。すみません、すぐ確認します。原因がわかったら、すぐ連絡します。
+  * **かな (Hiragana):** え、ほんとうですか。すみません、すぐかくにんします。げんいんがわかったら、すぐれんらくします。
+  <details>
+  <summary>🔤 Romaji & 英語 (クリックで表示)</summary>
+
+  * Romaji: *E, hontō desu ka. Sumimasen, sugu kakunin shimasu. Gen'in ga wakattara, sugu renraku shimasu.*
+  * 英: Oh, really? Sorry, I'll check right away. I'll contact you as soon as I find the cause.
+
+  </details>
+* **あなた (Short Kaiwa 3: 課長に相談)**:
+  * **日 (Kanji):** 課長、ちょっと相談があるんですが。お客さんから、納期を1週間早めてほしいと言われたんですが、どうしましょうか。今のメンバーだと、ちょっと厳しいです。
+  * **かな (Hiragana):** かちょう、ちょっとそうだんがあるんですが。おきゃくさんから、のうきを1しゅうかんはやめてほしいといわれたんですが、どうしましょうか。いまのめんばーだと、ちょっときびしいです。
+  <details>
+  <summary>🔤 Romaji & 英語 (クリックで表示)</summary>
+
+  * Romaji: *Kachō, chotto sōdan ga aru n desu ga. O-kyakusan kara, nōki o isshūkan hayamete hoshii to iwareta n desu ga, dō shimashō ka. Ima no menbā da to, chotto kibishii desu.*
+  * 英: Manager, I have something to consult about. The customer asked us to move up the deadline by 1 week; what should we do? With our current members, it's a bit tight.
+
+  </details>
+* **課長 (Manager)**:
+  * **日 (Kanji):** わかった。じゃあ、明日の定例会でみんなと話そう。
+  * **かな (Hiragana):** わかった。じゃあ、あしたのていれいかいでみんなとはなそう。
+  <details>
+  <summary>🔤 Romaji & 英語 (クリックで表示)</summary>
+
+  * Romaji: *Wakatta. Jā, ashita no teireikai de minna to hanasō.*
+  * 英: Got it. Let's discuss it with everyone at tomorrow's regular meeting.
+
+  </details>
+
+> 🎯 **話し方の公式:** `課長、今ちょっといいですか ＋ 実は、〜 ＋ すみません、すぐ確認します ＋ 〜と言われたんですが、どうしましょうか`
+>
+> 💡 **Gemini Suggestion:** Combining **〜と言われたんですが、どうしましょうか (They said ~; what should we do?)** is the fastest way to escalate customer requests internally.
+
+#### 会話 4：社外顧客向け6大フレーズと次回日程調整（Short Kaiwa 4 & 社外6フレーズ）
+* **かな (Hiragana):** かいわ 4：しゃがいこきゃくむけ6だいふれーずとじかいにっていちょうせい
+> ⏱️ **学習目安:** 暗記 **10分** ｜ 復習 **3分** ｜ 🟡 N4中級
+>
+> 🎙️ **口頭ロールプレイ:** Use the customer set phrases: thank them for pointing it out, apologize, promise immediate checking and follow-up once the cause is found.
+
+* **顧客対応 (社外6フレーズ 1-3)**:
+  * **日 (Kanji):** ①お忙しいところ恐れ入ります。②ご指摘ありがとうございます。③すぐに確認いたします。申し訳ございません。
+  * **かな (Hiragana):** ①おいそがしいところおそれいります。②ごしてきありがとうございます。③すぐにかくにんいたします。もうしわけございません。
+  <details>
+  <summary>🔤 Romaji & 英語 (クリックで表示)</summary>
+
+  * Romaji: *1. O-isogashii tokoro osoreirimasu. 2. Go-shiteki arigatō gozaimasu. 3. Sugu ni kakunin itashimasu. Mōshiwake gozaimasen.*
+  * 英: 1. Sorry to bother you when busy. 2. Thank you for pointing that out. 3. I will check right away. I am very sorry.
+
+  </details>
+* **顧客対応 (社外6フレーズ 4-6)**:
+  * **日 (Kanji):** ④原因がわかったら、すぐにご連絡いたします。⑤ご迷惑をおかけして、大変申し訳ございません。⑥今後はこのようなことがないよう、十分注意いたします。
+  * **かな (Hiragana):** ④げんいんがわかったら、すぐにごれんらくいたします。⑤ごめいわくをおかけして、たいへんもうしわけございません。⑥こんごはこのようなことがないよう、じゅうぶんちゅういいたします。
+  <details>
+  <summary>🔤 Romaji & 英語 (クリックで表示)</summary>
+
+  * Romaji: *4. Gen'in ga wakattara, sugu ni go-renraku itashimasu. 5. Go-meiwaku o o-kake shite, taihen mōshiwake gozaimasen. 6. Kongo wa kono yō na koto ga nai yō, jūbun chūi itashimasu.*
+  * 英: 4. We will contact you as soon as we find the cause. 5. Very sorry for the trouble. 6. We will be very careful so this does not happen again.
+
+  </details>
+* **A (Short Kaiwa 4: 日程調整)**:
+  * **日 (Kanji):** 課長、すみません。次回の定例会の日程なんですが。来週のご都合はいかがですか。
+  * **かな (Hiragana):** かちょう、すみません。じかいのていれいかいのにっていなんですが。らいしゅうのごつごうはいかがですか。
+  <details>
+  <summary>🔤 Romaji & 英語 (クリックで表示)</summary>
+
+  * Romaji: *Kachō, sumimasen. Jikai no teireikai no nittei nan desu ga. Raishū no go-tsugō wa ikaga desu ka.*
+  * 英: Manager, excuse me. Regarding the next regular meeting schedule, how is next week for you?
+
+  </details>
+* **課長 (Manager)**:
+  * **日 (Kanji):** 来週ね。月曜から水曜までは出張で、木曜の午前中なら空いてるよ。
+  * **かな (Hiragana):** らいしゅうね。げつようからすいようまではしゅっちょうで、もくようのごぜんちゅうならあいてるよ。
+  <details>
+  <summary>🔤 Romaji & 英語 (クリックで表示)</summary>
+
+  * Romaji: *Raishū ne. Getsuyō kara suiyō made wa shutchō de, mokuyō no gozenchū nara aiteru yo.*
+  * 英: Next week... I'm on a business trip Monday through Wednesday, so Thursday morning is open.
+
+  </details>
+
+> 🎯 **話し方の公式:** `社外6大フレーズ（恐れ入ります / ご指摘ありがとう / すぐ確認 / 原因後連絡 / ご迷惑お詫び / 今後注意）`
+>
+> 💡 **Gemini Suggestion:** Notice the contrast: internal team = **すぐ確認します**; external customer = **すぐに確認いたします。申し訳ございません。**
+
+### 📸 授業スライド・原本スクリーンショット (Original Class Slides & Screenshots)
+* **01 Preparing the meeting room（〜の準備をお願いします）** ([Screenshot_2026-12-02_at_18.38.48.png](./images/screenshots/Screenshot_2026-12-02_at_18.38.48.png))
+  * *OCR 要約:* 01 Preparing the meeting room · 会議室にプロジェクターの準備をお願いします · スクリーン／モニター／ホワイトボード／集音マイク · 8部コピー · Book p.23, p.26
+* **04 Online trouble（〜ようです）** ([Screenshot_2026-12-02_at_18.40.48.png](./images/screenshots/Screenshot_2026-12-02_at_18.40.48.png))
+  * *OCR 要約:* 04 Online trouble · 画面が共有されていません · 音声がよく聞こえないようです · マイクがミュートになっているようです
+* **05 Running the meeting（ご意見・質疑応答・多数決）** ([Screenshot_2026-12-02_at_18.41.06.png](./images/screenshots/Screenshot_2026-12-02_at_18.41.06.png))
+  * *OCR 要約:* 05 Running the meeting · みなさんのご意見をお聞きしたいと思っています · 質疑応答に入らせていただきます · 多数決を採らせていただきます
+* **07 Cutting in politely（私からひとつよろしいでしょうか）** ([Screenshot_2026-12-02_at_18.42.30.png](./images/screenshots/Screenshot_2026-12-02_at_18.42.30.png))
+  * *OCR 要約:* 07 Cutting in politely · あの、すみません。私からひとつよろしいでしょうか · 一点、確認させていただいてもよろしいでしょうか · NHK Easy Japanese
+* **08 Giving your opinion（〜がいいんじゃないでしょうか）** ([Screenshot_2026-12-02_at_18.43.34.png](./images/screenshots/Screenshot_2026-12-02_at_18.43.34.png))
+  * *OCR 要約:* 08 Giving your opinion · これはこれでいいとは思いますが… · 〜したほうがいいんじゃないかと思います · Book p.62, p.66, p.154
+* **09 Proposing（〜というのはいかがでしょうか）** ([Screenshot_2026-12-02_at_18.44.29.png](./images/screenshots/Screenshot_2026-12-02_at_18.44.29.png))
+  * *OCR 要約:* 09 Proposing · 回帰テストを追加する、というのはいかがでしょうか · デザインレビューをもう一度行う、というのはいかがでしょうか
+* **10 Accept first, then disagree（おっしゃることはわかりますが）** ([Screenshot_2026-12-02_at_18.45.14.png](./images/screenshots/Screenshot_2026-12-02_at_18.45.14.png))
+  * *OCR 要約:* 10 Accept first, then disagree · おっしゃることはわかりますが… · 確かにそのご意見には一理あります。ただ、…
+* **11 Confirming and closing（〜ということでよろしいでしょうか）** ([Screenshot_2026-12-02_at_18.46.01.png](./images/screenshots/Screenshot_2026-12-02_at_18.46.01.png))
+  * *OCR 要約:* 11 Confirming and closing · 本日の決定事項を再確認します · 議事録は後ほどチャットで共有いたします · 以上をもちまして本日の会議を終了とさせていただきます
+* **12 After the meeting: next steps（〜までに検討しておきます）** ([Screenshot_2026-12-02_at_18.46.48.png](./images/screenshots/Screenshot_2026-12-02_at_18.46.48.png))
+  * *OCR 要約:* 12 After the meeting: next steps · お戻りまでに検討しておきます · 開発チームのほうにも相談してみます · Book p.62, 132, 154, 158
+* **Short Kaiwa 1：会議の準備（プロジェクター・資料8部）** ([Screenshot_2026-12-02_at_18.47.01.png](./images/screenshots/Screenshot_2026-12-02_at_18.47.01.png))
+  * *OCR 要約:* Short Kaiwa 1 : 会議の準備 · 3時からの定例会なんですが、会議室にプロジェクターの準備をお願いできますか · 資料も8部お願いします
+* **Short Kaiwa 2：Translation (2/2) Online Screen Share** ([Screenshot_2026-12-02_at_18.47.17.png](./images/screenshots/Screenshot_2026-12-02_at_18.47.17.png))
+  * *OCR 要約:* Short Kaiwa 2 : Translation (2/2) · Now I'll share my screen... Sorry, the screen isn't being shared
+* **Kaiwa (1/6)：定例会スタート・議題2点・画面共有** ([Screenshot_2026-12-02_at_18.47.38.png](./images/screenshots/Screenshot_2026-12-02_at_18.47.38.png))
+  * *OCR 要約:* Kaiwa (1/6) · Start the meeting · 2 agenda items（結合テストの進捗報告／来月のリリース）· Share screen
+* **Kaiwa (2/6)：進捗報告（300件中240件完了・横ばい）** ([Screenshot_2026-12-02_at_18.48.29.png](./images/screenshots/Screenshot_2026-12-02_at_18.48.29.png))
+  * *OCR 要約:* Kaiwa (2/6) · 結合テスト ／ 300件中240件 完了 ／ 不具合の件数は横ばい · 何か質問はありますか
+* **Kaiwa (3/6)：丁寧な割り込みと調査中報告** ([Screenshot_2026-12-02_at_18.49.00.png](./images/screenshots/Screenshot_2026-12-02_at_18.49.00.png))
+  * *OCR 要約:* Kaiwa (3/6) · Cut in politely · 不具合が減らない原因はわかっていますか · 一部の機能で同じような不具合・調査中・来週報告
+* **Kaiwa (4/6)：議題移行・回帰テスト提案・反論プロンプト** ([Screenshot_2026-12-02_at_18.49.19.png](./images/screenshots/Screenshot_2026-12-02_at_18.49.19.png))
+  * *OCR 要約:* Kaiwa (4/6) · Move on to next agenda item（来月のリリース）· Propose 回帰テスト · Accept then disagree（納期に間に合わないかも）
+* **Kaiwa (4/6)：スクリプト解答例** ([Screenshot_2026-12-02_at_18.49.25.png](./images/screenshots/Screenshot_2026-12-02_at_18.49.25.png))
+  * *OCR 要約:* Kaiwa (4/6) · 次の議題に移らせていただきます · 回帰テストを追加する、というのはいかがでしょうか · おっしゃることはわかりますが、納期に間に合わないかもしれません
+* **Change the blue words（実務プロジェクト用語への置換）** ([Screenshot_2026-12-02_at_18.49.49.png](./images/screenshots/Screenshot_2026-12-02_at_18.49.49.png))
+  * *OCR 要約:* Change the blue words · 結合テスト→単体テスト／システムテスト · 来月のリリース→量産開始の準備 · 回帰テスト→実車評価 · 一部の機能→ECUの通信部分
+* **Example : Your project version (1/5)** ([Screenshot_2026-12-02_at_18.49.59.png](./images/screenshots/Screenshot_2026-12-02_at_18.49.59.png))
+  * *OCR 要約:* Example : Your project version (1/5) · 本日の司会を担当します〇〇です · 単体テストの進捗報告／量産開始の準備 · 画面を共有します
+* **Politer version (N3) アップグレード表現** ([Screenshot_2026-12-02_at_18.50.26.png](./images/screenshots/Screenshot_2026-12-02_at_18.50.26.png))
+  * *OCR 要約:* Politer version (N3) · 本日の司会を務めさせていただきます · 何かご質問はございますか · ご報告いたします · 確かにそのご意見には一理あります
+* **Your ていれいかい（グループ3–4名ロールプレイ手順）** ([Screenshot_2026-12-02_at_18.51.14.png](./images/screenshots/Screenshot_2026-12-02_at_18.51.14.png))
+  * *OCR 要約:* Your ていれいかい · 司会・報告・参加者 · Topic: Your real project (status, one problem, one proposal) · 5 min then change roles
+* **No idea? Pick one（定例会トピック選択肢A/B/C）** ([Screenshot_2026-12-02_at_18.52.20.png](./images/screenshots/Screenshot_2026-12-02_at_18.52.20.png))
+  * *OCR 要約:* A. テストの遅れ · B. お客様からの仕様変更 · C. 新しいツールの導入
+* **Short Kaiwa 4：日程を決める (1/2)** ([Screenshot_2026-12-02_at_18.53.41.png](./images/screenshots/Screenshot_2026-12-02_at_18.53.41.png))
+  * *OCR 要約:* Short Kaiwa 4 : 日程を決める (1/2) · 次回の定例会の日程 · 来週のご都合はいかがですか · 月曜から水曜までは出張で、木曜の午前中なら空いてるよ
+* **Two levels：社内（Easy です・ます）and 社外（6大定型フレーズ）** ([Screenshot_2026-12-02_at_19.40.23.png](./images/screenshots/Screenshot_2026-12-02_at_19.40.23.png))
+  * *OCR 要約:* Two levels : 社内 and 社外 · 01 社内: Easy です・ます · 02 社外: Polite phrases, learn 6 by heart · 03 Not casual: ごめん✗ すみません✓
+* **Vocabulary Check (1/2)：報連相・不具合報告書・真因** ([Screenshot_2026-12-02_at_19.44.05.png](./images/screenshots/Screenshot_2026-12-02_at_19.44.05.png))
+  * *OCR 要約:* Vocabulary Check (1/2) · 報連相 · 不具合報告書 · 再現手順 · 重大度 · 根本原因 · 真因
+* **Vocabulary Check (2/2)：なぜなぜ分析・暫定対策・ホットフィックス・工数** ([Screenshot_2026-12-02_at_19.48.01.png](./images/screenshots/Screenshot_2026-12-02_at_19.48.01.png))
+  * *OCR 要約:* Vocabulary Check (2/2) · なぜなぜ分析 · 原因究明 · 暫定対策 · ホットフィックス · 遅延 · 工数
+* **01 Getting someone's attention（ちょっといいですか ／ よろしいでしょうか）** ([Screenshot_2026-12-02_at_19.54.04.png](./images/screenshots/Screenshot_2026-12-02_at_19.54.04.png))
+  * *OCR 要約:* 01 Getting someone's attention · 社内: 課長、今ちょっといいですか · 社外: お忙しいところ恐れ入ります。今、少しよろしいでしょうか · Book p.44
+* **02 Saying what happened（実は、〜）** ([Screenshot_2026-12-02_at_19.58.08.png](./images/screenshots/Screenshot_2026-12-02_at_19.58.08.png))
+  * *OCR 要約:* 02 Saying what happened · 社内: 実は、テストで不具合が見つかりました · 社外: 実は、弊社の検証で不具合が見つかりましたので、ご報告いたします · Book p.44
+* **03 When someone tells you about a problem（すぐ確認します ／ 確認いたしますので）** ([Screenshot_2026-12-02_at_20.03.07.png](./images/screenshots/Screenshot_2026-12-02_at_20.03.07.png))
+  * *OCR 要約:* 03 When someone tells you about a problem · 社内: え、本当ですか。すぐ確認するのでログを送ってもらえますか · 社外: ご指摘ありがとうございます · Book p.38
+* **05 When it's taking longer（時間がかかっています ／ おります）** ([Screenshot_2026-12-02_at_20.08.17.png](./images/screenshots/Screenshot_2026-12-02_at_20.08.17.png))
+  * *OCR 要約:* 05 When it's taking longer · 社内: 思ったより時間がかかっています。今日中は難しそうです · 社外: 作業に時間がかかっておりまして。大変申し訳ございません · Book p.45
+* **社内 : your everyday lines (6つの日常フレーズ)** ([Screenshot_2026-12-02_at_20.26.18.png](./images/screenshots/Screenshot_2026-12-02_at_20.26.18.png))
+  * *OCR 要約:* 社内 : your everyday lines · 1.今ちょっといいですか 2.実は、〜 3.すぐ確認します 4.〜と言われたんですが、どうしましょうか 5.〜てもいいですか 6.次から気を付けます
+* **社外 : 6 set phrases for customers (顧客向け6大フレーズ)** ([Screenshot_2026-12-02_at_20.28.06.png](./images/screenshots/Screenshot_2026-12-02_at_20.28.06.png))
+  * *OCR 要約:* 社外 : 6 set phrases for customers · 1.お忙しいところ恐れ入ります 2.ご指摘ありがとうございます 3.すぐに確認いたします 4.原因がわかったらご連絡 5.ご迷惑をおかけして 6.今後十分注意
+* **Short Kaiwa 1：遅れの報告（回帰テスト遅延）** ([Screenshot_2026-12-02_at_20.31.31.png](./images/screenshots/Screenshot_2026-12-02_at_20.31.31.png))
+  * *OCR 要約:* Short Kaiwa 1 : 遅れの報告 · 課長、今ちょっといいですか · 回帰テストが思ったより時間がかかっていて今日中は難しそうです · 明日の午前中には終わります
+* **Short Kaiwa 2：同僚からの指摘（昨日のビルドでエラー）** ([Screenshot_2026-12-02_at_20.31.46.png](./images/screenshots/Screenshot_2026-12-02_at_20.31.46.png))
+  * *OCR 要約:* Short Kaiwa 2 : 同僚からの指摘 · 昨日のビルドでエラーが出ているんですが · え、本当ですか。すみません、すぐ確認します · 原因がわかったらすぐ連絡します
+* **Short Kaiwa 3：課長に相談（納期1週間前倒し要求）** ([Screenshot_2026-12-02_at_20.34.02.png](./images/screenshots/Screenshot_2026-12-02_at_20.34.02.png))
+  * *OCR 要約:* Short Kaiwa 3 : 課長に相談 · 納期を1週間早めてほしいと言われたんですが、どうしましょうか · 工数は足りる？ · 今のメンバーだとちょっと厳しいです
+
+### 📖 語彙 (Vocabulary with JLPT Levels)
+| 日本語 (Kanji) | JLPT | ひらがな (Reading) |
+|---|---|---|
+| 報連相 | `N2` | ほうれんそう |
+| 不具合報告書 | `N2` | ふぐあいほうこくしょ |
+| 再現手順 | `N2` | さいげんてじゅん |
+| 重大度 | `N2` | じゅうだいど |
+| 根本原因 | `N2` | こんぽんげんいん |
+| 真因 | `N1` | しんいん |
+| なぜなぜ分析 | `N2` | なぜなぜぶんせき |
+| 原因究明 | `N1` | げんいんきゅうめい |
+| 暫定対策 | `N2` | ざんていたいさく |
+| ホットフィックス | `N3` | ほっとふぃっくす |
+| 遅延 | `N2` | ちえん |
+| 工数 | `N2` | こうすう |
+| 集音マイク | `N3` | しゅうおんまいく |
+| 質疑応答 | `N2` | しつぎおうとう |
+| 多数決 | `N2` | たすうけつ |
+| 議事録 | `N2` | ぎじろく |
+| 決定事項 | `N2` | けっていじこう |
+| 回帰テスト | `N2` | かいきてすと |
+| 横ばい | `N2` | よこばい |
+| 実車評価 | `N2` | じっしゃひょうか |
+| 弊社 | `N2` | へいしゃ |
+| 検証 | `N2` | けんしょう |
+| 一理 | `N1` | いちり |
+| 単体テスト | `N2` | たんたいてすと |
+| システムテスト | `N3` | しすてむてすと |
+| 量産開始 | `N2` | りょうさんかいし |
+| 側面 | `N2` | そくめん |
+| 以前 | `N4` | いぜん |
+| 迷う | `N4` | まよう |
+| デザインレビュー | `N3` | でざいんれびゅー |
+| 仕様変更 | `N2` | しようへんこう |
+| 導入 | `N2` | どうにゅう |
+
+<details>
+<summary>🔤 ローマ字・英語対訳表 (クリックで表示 / Click to reveal Romaji & English)</summary>
+
+| 日本語 (Kanji) | JLPT | ひらがな | Romaji | 英語 (English) |
+|---|---|---|---|---|
+| 報連相 | `N2` | ほうれんそう | hōrensō | Report, Inform, Consult |
+| 不具合報告書 | `N2` | ふぐあいほうこくしょ | fuguai hōkokusho | defect / bug report |
+| 再現手順 | `N2` | さいげんてじゅん | saigen tejun | steps to reproduce |
+| 重大度 | `N2` | じゅうだいど | jūdaido | severity |
+| 根本原因 | `N2` | こんぽんげんいん | konpon gen'in | root cause |
+| 真因 | `N1` | しんいん | shin'in | true cause (found via 5-whys) |
+| なぜなぜ分析 | `N2` | なぜなぜぶんせき | nazenaze bunseki | Why-why analysis (5 Whys) |
+| 原因究明 | `N1` | げんいんきゅうめい | gen'in kyūmei | investigating the cause |
+| 暫定対策 | `N2` | ざんていたいさく | zantei taisaku | interim / temporary measure |
+| ホットフィックス | `N3` | ほっとふぃっくす | hottofikkusu | hotfix |
+| 遅延 | `N2` | ちえん | chien | delay |
+| 工数 | `N2` | こうすう | kōsū | effort / man-hours |
+| 集音マイク | `N3` | しゅうおんまいく | shūon maiku | conference / sound-collection microphone |
+| 質疑応答 | `N2` | しつぎおうとう | shitsugi ōtō | Q&A session |
+| 多数決 | `N2` | たすうけつ | tasūketsu | majority vote |
+| 議事録 | `N2` | ぎじろく | gijiroku | meeting minutes |
+| 決定事項 | `N2` | けっていじこう | kettei jikō | decided items / decisions |
+| 回帰テスト | `N2` | かいきてすと | kaiki tesuto | regression test |
+| 横ばい | `N2` | よこばい | yokobai | flat / leveling off / unchanged |
+| 実車評価 | `N2` | じっしゃひょうか | jissha hyōka | actual vehicle evaluation |
+| 弊社 | `N2` | へいしゃ | heisha | our company (humble) |
+| 検証 | `N2` | けんしょう | kenshō | validation / verification |
+| 一理 | `N1` | いちり | ichiri | a point / some truth |
+| 単体テスト | `N2` | たんたいてすと | tantai tesuto | unit test |
+| システムテスト | `N3` | しすてむてすと | shisutemu tesuto | system test |
+| 量産開始 | `N2` | りょうさんかいし | ryōsan kaishi | start of mass production |
+| 側面 | `N2` | そくめん | sokumen | aspect / side |
+| 以前 | `N4` | いぜん | izen | before / previously |
+| 迷う | `N4` | まよう | mayou | to hesitate / be unsure |
+| デザインレビュー | `N3` | でざいんれびゅー | dezain rebyū | design review |
+| 仕様変更 | `N2` | しようへんこう | shiyō henkō | specification change |
+| 導入 | `N2` | どうにゅう | dōnyū | introduction / adoption |
+
+</details>
+
+---
+
+<a id="day-29-2026-12-04"></a>
+
+---
+
+## Day 29 (2026-12-04 / Friday): 社内外の依頼表現・確認留保・日程変更と顧客クレーム電話応対（Short Kaiwa 5）
+* **かな (Hiragana):** しゃないがいのいらいひょうげん・かくにんりゅうほ・にっていへんこうとこきゃくくれーむでんわおうたい
+* **英語 (English):** Two-Level Requests, Deferring Decisions, Meeting Changes & Customer Defect Call (Short Kaiwa 5)
+* **分類:** `Requests & Claims` | ⏱️ 学習目安: **34分** (復習 9分)
+
+> Applying the Two-Level system across Requests (Who are you asking?: 〜てもらえない -> 〜てもらえませんか -> 〜ていただけないでしょうか), Handling Customer Defect Calls (Short Kaiwa 5: XY自動車 山本様 + Round 1 Team Escalation + Round 2 Customer Callback using 6 set phrases), Not Deciding on the Spot (チームに連絡してみます / 部長に通してみます), and Setting/Changing Meetings (30時間 p.70 & All-in-One p.76-77, p.179).
+
+### 📝 文法・重要構文 (Grammar & Core Patterns)
+- **相手別の依頼敬語 3段階（Who are you asking?: 社内 ➔ 社外）** (`3 Tiers of Request Politeness`)
+  - 意味: 1. 親しい人・後輩: 〜てくれる / 〜てもらえる / 〜てもらえない · 2. 同僚・後輩: 〜てくれませんか / 〜てもらえませんか / 〜てほしいんですが · 3. 社外・目上の人: 〜ていただけませんか / 〜ていただけないでしょうか。
+  - 例文: **ログを送ってもらえませんか。（同僚） ／ ご確認いただけないでしょうか。（社外・上司）**
+  - かな: ろぐをおくってもらえませんか。（どうりょう） ／ ごかくにんいただけないでしょうか。（しゃがい・じょうし）
+  - 英訳: *Could you send me the log? (colleague) / Could you please check it? (client/superior)*
+- **その場で即決しない留保表現（〜に連絡してみます / 〜に通してみます）** (`~ni renraku shite mimasu / ~ni tōshite mimasu`)
+  - 意味: Buying time safely with a customer before committing (All-in-One p.76-77): check with your team or run it past your superior.
+  - 例文: **あ、では、ちょっとチームに連絡してみますので、お待ちいただけますか。／ 部長に通してみますので、お待ちいただけますか。**
+  - かな: あ、では、ちょっとちーむにれんらくしてみますので、おまちいただけますか。／ ぶちょうにとおしてみますので、おまちいただけますか。
+  - 英訳: *Ah, then let me contact my team; could you wait a moment? / I will take it to the department manager, so could you wait?*
+- **日程設定と急な変更（ご都合はいかがですか / 変更させていただけないでしょうか）** (`Go-tsugō wa ikaga desu ka / Henkō sasete itadakenai deshō ka`)
+  - 意味: Setting meetings (明日のご都合はいかがですか / 3日はいかがでしょうか) and changing appointments politely (急に出張することになりまして…来週後半に変更させていただけないでしょうか).
+  - 例文: **先日お約束しました木曜日の件なんですが、実は、急に出張することになりまして…。誠に申し訳ございませんが、来週後半に変更させていただけないでしょうか。**
+  - かな: せんじつおやくそくしましたもくようびのけんなんですが、じつは、きゅうにしゅっちょうすることになりまして…。まことにもうしわけございませんが、らいしゅうこうはんにへんこうさせていただけないでしょうか。
+  - 英訳: *About Thursday, which we arranged the other day: actually, I suddenly have to go on a business trip... I am terribly sorry, but could we change it to the latter half of next week?*
+
+### 💬 会話スクリプト (Kaiwa Dialogues)
+#### 会話 1：お客様からのソフトエラー電話応対と2レベル連鎖練習（Short Kaiwa 5）
+* **かな (Hiragana):** かいわ 1：おきゃくさまからのそふとえらーでんわおうたいと2れべるれんされんしゅう
+> ⏱️ **学習目安:** 暗記 **18分** ｜ 復習 **5分** ｜ 🔴 実戦必出
+>
+> 🎙️ **口頭ロールプレイ:** Respond as customer-facing rep: thank them for pointing it out, apologize, promise immediate checking and contact once cause is found.
+
+* **A (ABCテック)**:
+  * **日 (Kanji):** はい、ABCテックでございます。
+  * **かな (Hiragana):** はい、えーびーしーてっくでございます。
+  <details>
+  <summary>🔤 Romaji & 英語 (クリックで表示)</summary>
+
+  * Romaji: *Hai, ABC Tekku de gozaimasu.*
+  * 英: Hello, this is ABC Tech.
+
+  </details>
+* **お客様 (XY自動車・山本)**:
+  * **日 (Kanji):** XY自動車の山本です。お世話になっております。
+  * **かな (Hiragana):** XYじどうしゃのやまもとです。おせわになっております。
+  <details>
+  <summary>🔤 Romaji & 英語 (クリックで表示)</summary>
+
+  * Romaji: *XY Jidōsha no Yamamoto desu. O-sewa ni natte orimasu.*
+  * 英: This is Yamamoto from XY Motors. Thank you for your continued support.
+
+  </details>
+* **A (ABCテック)**:
+  * **日 (Kanji):** お世話になっております。
+  * **かな (Hiragana):** おせわになっております。
+  <details>
+  <summary>🔤 Romaji & 英語 (クリックで表示)</summary>
+
+  * Romaji: *O-sewa ni natte orimasu.*
+  * 英: Thank you for your continued support.
+
+  </details>
+* **お客様 (XY自動車・山本)**:
+  * **日 (Kanji):** 昨日いただいたソフトなんですが、エラーが出るようなので、確認をお願いできますか。
+  * **かな (Hiragana):** きのういただいたそふとなんですが、えらーがでるようなので、かくにんをおねがいできますか。
+  <details>
+  <summary>🔤 Romaji & 英語 (クリックで表示)</summary>
+
+  * Romaji: *Kinō itadaita sofuto nan desu ga, erā ga deru yō na node, kakunin o onegai dekimasu ka.*
+  * 英: Regarding the software we received yesterday, an error seems to occur, so could you please check it?
+
+  </details>
+* **A (Round 1: 社内報告)**:
+  * **日 (Kanji):** 課長、今ちょっといいですか。実は、XY自動車の山本様から、昨日納品したソフトでエラーが出るとお電話がありました。私の方でログを確認しましたが、修正に時間がかかりそうです。どうしましょうか。
+  * **かな (Hiragana):** かちょう、いまちょっといいですか。じつは、XYじどうしゃのやまもとさまから、きのうのうひんしたそふとでえらーがでるとおでんわがありました。わたしのほうでろぐをかくにんしましたが、しゅうせいにじかんがかかりそうです。どうしましょうか。
+  <details>
+  <summary>🔤 Romaji & 英語 (クリックで表示)</summary>
+
+  * Romaji: *Kachō, ima chotto ii desu ka. Jitsu wa, XY Jidōsha no Yamamoto-sama kara, kinō nōhin shita sofuto de erā ga deru to o-denwa ga arimashita...*
+  * 英: Manager, do you have a minute? Actually, Yamamoto-sama from XY Motors called saying an error occurs in the software we delivered yesterday. I checked the logs, and the fix looks like it'll take time. What should we do?
+
+  </details>
+* **A (Round 2: 社外コールバック)**:
+  * **日 (Kanji):** お忙しいところ恐れ入ります。ご指摘ありがとうございます。すぐに確認いたします。申し訳ございません。原因がわかったら、すぐにご連絡いたします。ご迷惑をおかけして、大変申し訳ございません。今後はこのようなことがないよう、十分注意いたします。
+  * **かな (Hiragana):** おいそがしいところおそれいります。ごしてきありがとうございます。すぐにかくにんいたします。もうしわけございません。げんいんがわかったら、すぐにごれんらくいたします。ごめいわくをおかけして、たいへんもうしわけございません。こんごはこのようなことがないよう、じゅうぶんちゅういいたします。
+  <details>
+  <summary>🔤 Romaji & 英語 (クリックで表示)</summary>
+
+  * Romaji: *O-isogashii tokoro osoreirimasu. Go-shiteki arigatō gozaimasu. Sugu ni kakunin itashimasu...*
+  * 英: Sorry to trouble you when busy. Thank you for pointing that out. We will check immediately. We apologize. Once we find the cause, we will contact you right away. Very sorry for the trouble; we will be very careful so this does not happen again.
+
+  </details>
+
+> 🎯 **話し方の公式:** `Short Kaiwa 5 ➔ Round 1 社内 (実は〜＋状況＋どうしましょうか) ➔ Round 2 社外 (顧客6大フレーズ)`
+>
+> 💡 **Gemini Suggestion:** Practicing the exact transition from **Round 1 (社内)** to **Round 2 (社外)** trains your brain to switch registers effortlessly.
+
+#### 会話 2：確認留保・日程設定・日程変更（社内 vs 社外 2レベル対比）
+* **かな (Hiragana):** かいわ 2：かくにんりゅうほ・にっていせってい・にっていへんこう（しゃない vs しゃがい）
+> ⏱️ **学習目安:** 暗記 **16分** ｜ 復習 **4分** ｜ 🟡 N4中級
+>
+> 🎙️ **口頭ロールプレイ:** Apologize politely, explain a sudden business trip came up, and ask to reschedule to the latter half of next week.
+
+* **社内 (Getting attention & checking)**:
+  * **日 (Kanji):** 部長、お忙しいところすみません。ちょっとよろしいでしょうか。ちょっと課長に確認してみます。
+  * **かな (Hiragana):** ぶちょう、おいそがしいところすみません。ちょっとよろしいでしょうか。ちょっとかちょうにかくにんしてみます。
+  <details>
+  <summary>🔤 Romaji & 英語 (クリックで表示)</summary>
+
+  * Romaji: *Buchō, o-isogashii tokoro sumimasen. Chotto yoroshii deshō ka. Chotto kachō ni kakunin shite mimasu.*
+  * 英: Manager, sorry to bother you while busy. Do you have a moment? Let me check with the section chief.
+
+  </details>
+* **社外 (Attention & holding decision)**:
+  * **日 (Kanji):** お忙しいところ恐れ入ります。早速ですが、先日お届けしました見積書と工事計画案はご覧いただけましたでしょうか。あ、では、部長に通してみますので、お待ちいただけますか。
+  * **かな (Hiragana):** おいそがしいところおそれいります。さっそくですが、せんじつおとどけしましたみつもりしょとこうじけいかくあんはごらんいただけましたでしょうか。あ、では、ぶちょうにとおしてみますので、おまちいただけますか。
+  <details>
+  <summary>🔤 Romaji & 英語 (クリックで表示)</summary>
+
+  * Romaji: *O-isogashii tokoro osoreirimasu. Sassoku desu ga, senjitsu o-todoke shimashita mitsumorisho to kōji keikaku-an wa go-ran itadakemashita deshō ka. A, dewa, buchō ni tōshite mimasu node, o-machi itadakemasu ka.*
+  * 英: Sorry to trouble you when busy. To get straight to the point, have you looked at the estimate and construction plan we delivered? Ah, then I'll run it past my manager, so could you wait?
+
+  </details>
+* **社内 (Setting & changing meeting)**:
+  * **日 (Kanji):** 部長、開発のことでご相談があるんですが、ちょっとお時間いただけないでしょうか。お疲れ様です。打ち合わせの日程を調整させていただいてもよろしいでしょうか。
+  * **かな (Hiragana):** ぶちょう、かいはつのことでごそうだんがあるんですが、ちょっとおじかんいただけないでしょうか。おつかれさまです。うちあわせのにっていをちょうせいさせていただいてもよろしいでしょうか。
+  <details>
+  <summary>🔤 Romaji & 英語 (クリックで表示)</summary>
+
+  * Romaji: *Buchō, kaihatsu no koto de go-sōdan ga aru n desu ga, chotto o-jikan itadakenai deshō ka. Otsukaresama desu. Uchiawase no nittei o chōsei sasete itadaite mo yoroshii deshō ka.*
+  * 英: Manager, I'd like to consult you about development; could you spare a little time? / Would it be alright if we adjusted the meeting schedule?
+
+  </details>
+* **社外 (Setting & changing meeting)**:
+  * **日 (Kanji):** 明日のご都合はいかがですか。先日お約束しました木曜日の件なんですが、実は、急に出張することになりまして…。誠に申し訳ございませんが、来週後半に変更させていただけないでしょうか。
+  * **かな (Hiragana):** あしたのごつごうはいかがですか。せんじつおやくそくしましたもくようびのけんなんですが、じつは、きゅうにしゅっちょうすることになりまして…。まことにもうしわけございませんが、らいしゅうこうはんにへんこうさせていただけないでしょうか。
+  <details>
+  <summary>🔤 Romaji & 英語 (クリックで表示)</summary>
+
+  * Romaji: *Ashita no go-tsugō wa ikaga desu ka. Senjitsu o-yakusoku shimashita mokuyōbi no ken nan desu ga, jitsu wa, kyū ni shutchō suru koto ni narimashite... Makoto ni mōshiwake gozaimasen ga, raishū kōhan ni henkō sasete itadakenai deshō ka.*
+  * 英: How is tomorrow for you? Regarding Thursday that we arranged, I suddenly have to go on a business trip... Terribly sorry, could we move it to the latter half of next week?
+
+  </details>
+
+> 🎯 **話し方の公式:** `留保：チームに連絡してみます / 部長に通してみます ＋ 日程：ご都合はいかがですか / 来週後半に変更させていただけないでしょうか`
+>
+> 💡 **Gemini Suggestion:** Adding **先日お約束しました〜の件なんですが (Regarding ~ that we arranged the other day)** sets clear context before asking to reschedule.
+
+### 📸 授業スライド・原本スクリーンショット (Original Class Slides & Screenshots)
+* **Short Kaiwa 5：お客様からの電話（XY自動車 山本様 1/2）** ([Screenshot_2026-12-04_at_18.42.45.png](./images/screenshots/Screenshot_2026-12-04_at_18.42.45.png))
+  * *OCR 要約:* Short Kaiwa 5 : お客様からの電話 (1/2) · はい、ABCテックでございます · XY自動車の山本です · 昨日いただいたソフトなんですが、エラーが出るようなので、確認をお願いできますか
+* **Your trouble, two levels（3人ロールプレイ：Round 1 社内 & Round 2 社外）** ([Screenshot_2026-12-04_at_18.45.07.png](./images/screenshots/Screenshot_2026-12-04_at_18.45.07.png))
+  * *OCR 要約:* Your trouble, two levels · 01 Groups of 3 (A・課長・お客様) · 02 Round 1: 社内 (実は→what you did→どうしましょうか) · 03 Round 2: 社外 (6 customer phrases) · 04 Change roles
+* **No idea? Pick one（実務トラブル4シナリオ A/B/C/D）** ([Screenshot_2026-12-04_at_18.45.27.png](./images/screenshots/Screenshot_2026-12-04_at_18.45.27.png))
+  * *OCR 要約:* No idea? Pick one · A.実車評価で不具合 (brake warning light) · B.資料の間違い · C.テストの遅れ · D.納期を早めてほしい
+* **Who are you asking?（依頼表現 社内➔社外 3段階）** ([Screenshot_2026-12-04_at_19.27.48.png](./images/screenshots/Screenshot_2026-12-04_at_19.27.48.png))
+  * *OCR 要約:* Who are you asking? 社内➔社外 · 1.〜てくれる/もらえる/もらえない · 2.〜てくれませんか/もらえませんか/てほしいんですが · 3.〜ていただけませんか/ていただけないでしょうか
+* **01 Getting someone's attention（30時間 p.70 & All-in-One p.76）** ([Screenshot_2026-12-04_at_19.44.40.png](./images/screenshots/Screenshot_2026-12-04_at_19.44.40.png))
+  * *OCR 要約:* 01 Getting someone's attention · 社内: お忙しいところすみません。ちょっとよろしいでしょうか(30時間 p.70) · 社外: お忙しいところ恐れ入ります。見積書と工事計画案はご覧いただけましたでしょうか(All-in-One p.76)
+* **06 Not deciding on the spot（チームに連絡・部長に通してみる）** ([Screenshot_2026-12-04_at_19.50.29.png](./images/screenshots/Screenshot_2026-12-04_at_19.50.29.png))
+  * *OCR 要約:* 06 Not deciding on the spot · 社内: ちょっと課長に確認してみます · 社外: チームに連絡してみますので、お待ちいただけますか(p.76) / 部長に通してみますので、お待ちいただけますか(p.77)
+* **07 Setting a meeting（お時間いただけないでしょうか ／ ご都合はいかがですか）** ([Screenshot_2026-12-04_at_19.52.32.png](./images/screenshots/Screenshot_2026-12-04_at_19.52.32.png))
+  * *OCR 要約:* 07 Setting a meeting · 社内: ちょっとお時間いただけないでしょうか · 社外: 明日のご都合はいかがですか(All-in-One p.179) / 3日はいかがでしょうか
+* **08 Changing a meeting（日程調整・急な出張による変更依頼）** ([Screenshot_2026-12-04_at_19.55.38.png](./images/screenshots/Screenshot_2026-12-04_at_19.55.38.png))
+  * *OCR 要約:* 08 Changing a meeting · 社内: 打ち合わせの日程を調整させていただいてもよろしいでしょうか · 社外: 予定の変更をお願いできますか(p.179) / 急に出張することになりまして…来週後半に変更させていただけないでしょうか
+
+### 📖 語彙 (Vocabulary with JLPT Levels)
+| 日本語 (Kanji) | JLPT | ひらがな (Reading) |
+|---|---|---|
+| 依頼 | `N3` | いらい |
+| 早速 | `N3` | さっそく |
+| 工事計画案 | `N2` | こうじけいかくあん |
+| 通す | `N3` | とおす |
+| 都合 | `N4` | つごう |
+| 調整する | `N2` | ちょうせいする |
+| 出張 | `N4` | しゅっちょう |
+| 後半 | `N3` | こうはん |
+| 実車評価 | `N2` | じっしゃひょうか |
+| 間違い | `N4` | まちがい |
+| ソフト | `N4` | そふと |
+| 目上 | `N2` | めうえ |
+| 警告灯 | `N2` | けいこくとう |
+| 点灯 | `N2` | てんとう |
+
+<details>
+<summary>🔤 ローマ字・英語対訳表 (クリックで表示 / Click to reveal Romaji & English)</summary>
+
+| 日本語 (Kanji) | JLPT | ひらがな | Romaji | 英語 (English) |
+|---|---|---|---|---|
+| 依頼 | `N3` | いらい | irai | request |
+| 早速 | `N3` | さっそく | sassoku | at once / to get straight to the point |
+| 工事計画案 | `N2` | こうじけいかくあん | kōji keikaku-an | construction plan draft |
+| 通す | `N3` | とおす | tōsu | to run by / escalate for approval |
+| 都合 | `N4` | つごう | tsugō | convenience / availability |
+| 調整する | `N2` | ちょうせいする | chōsei suru | to adjust / coordinate |
+| 出張 | `N4` | しゅっちょう | shutchō | business trip |
+| 後半 | `N3` | こうはん | kōhan | latter half |
+| 実車評価 | `N2` | じっしゃひょうか | jissha hyōka | actual vehicle evaluation |
+| 間違い | `N4` | まちがい | machigai | mistake / error |
+| ソフト | `N4` | そふと | sofuto | software |
+| 目上 | `N2` | めうえ | meue | superior / senior person |
+| 警告灯 | `N2` | けいこくとう | keikokutō | warning light (vehicle) |
+| 点灯 | `N2` | てんとう | tentō | lighting up / turning on (lamp) |
+
+</details>
 
 ---
