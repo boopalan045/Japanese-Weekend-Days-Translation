@@ -1,4 +1,4 @@
-# 日本語ビジネス会話マスター ｜ 29-Day Executive Japanese Mastery
+# 日本語ビジネス会話マスター ｜ 31-Day Executive Japanese Mastery
 
 [![Public Repository](https://img.shields.io/badge/Visibility-Public-blue.svg)](https://github.com/boopalan045/Japanese-Weekend-Days-Translation)
 [![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-Live%20Portal-brightgreen.svg)](https://boopalan045.github.io/Japanese-Weekend-Days-Translation/)
@@ -14,7 +14,7 @@ A high-impact, 17-day Japanese business conversation mastery portal and AI spoke
 This repository contains the following comprehensive study guides and curriculum files:
 
 1. **[Japanese-Kaiwa-Index-and-Translations.md](./Japanese-Kaiwa-Index-and-Translations.md)**:
-   * **The Master Curriculum Index**: Complete 29-day, 70-dialogue master dataset with Kanji, visible Hiragana readings, collapsed Romaji/English active recall pills, vocabulary breakdowns with JLPT levels (N5-N1), hints, and memory maps.
+   * **The Master Curriculum Index**: Complete 31-day, 76-dialogue master dataset with Kanji, visible Hiragana readings, collapsed Romaji/English active recall pills, vocabulary breakdowns with JLPT levels (N5-N1), hints, and memory maps.
    * Includes the 80/20 Rule: **7 Universal Business Speaking Formulas** with plug-and-play slots.
 
 2. **[SUNDAY-BOOTCAMP-MARATHON.md](./SUNDAY-BOOTCAMP-MARATHON.md)**:

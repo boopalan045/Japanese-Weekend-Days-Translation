@@ -1,5 +1,5 @@
 # 日本語ビジネス会話・学習マスターインデックスと翻訳・教材集
-## Japanese Business Conversation: 29-Day Executive Mastery (Kanji & Hiragana Active Recall with JLPT N5-N1 Vocab)
+## Japanese Business Conversation: 31-Day Executive Mastery (Kanji & Hiragana Active Recall with JLPT N5-N1 Vocab)
 
 > 💡 **アクティブリコール学習モード (Active Recall Mode):**
 > 画面上には「漢字」「ひらがな」「JLPT級 (N5〜N1)」を表示しています。ローマ字および英語訳はクリックしてアコーディオン（`<details>`）を開くと確認できます。
@@ -8423,6 +8423,261 @@ TEL: 080-XXXX-XXXX / Email: boopalan@kpit.com
 | 目上 | `N2` | めうえ | meue | superior / senior person |
 | 警告灯 | `N2` | けいこくとう | keikokutō | warning light (vehicle) |
 | 点灯 | `N2` | てんとう | tentō | lighting up / turning on (lamp) |
+
+</details>
+
+---
+
+
+## Day 30: 2026-12-07 (Monday)
+### 困難依頼2段階・電話応対チャート・不在／伝言／復唱／聞き返し＆Web会議（Short Kaiwa 1・4）
+*2-Level Hard Requests, Phone Call Flowchart, Absence/Messages/Confirmation/Asking Again & Online Meetings (Short Kaiwa 1 & 4)*
+
+#### 会話 1：困難な依頼の2レベル連鎖ロールプレイ（A–D 社外保留 ➔ 社内相談・事前共有）
+*Conversation 1: 2-Level Difficult Customer Request (Defer Externally -> Consult Internally & Proactive Follow-Up)*
+
+* **お客様 (Round 1・社外)**:
+  * **日 (Kanji):** 申し訳ないのですが、納期を2週間早めていただくことはできませんか。
+  * **かな (Hiragana):** もうしわけないのですが、のうきを2しゅうかんはやめていただくことはできませんか。
+  <details>
+  <summary>🔤 Romaji & 英語 (クリックで表示)</summary>
+
+  * Romaji: *Mōshiwakenai no desu ga, nōki o ni-shūkan hayamete itadaku koto wa dekimasen ka.*
+  * 英: I'm sorry to ask, but could you possibly move the delivery two weeks earlier?
+
+  </details>
+* **あなた A (社外で即決回避)**:
+  * **日 (Kanji):** 恐れ入りますが、私ひとりでは判断いたしかねますので、社に持ち帰って検討させていただきたいのですが、よろしいでしょうか。
+  * **かな (Hiragana):** おそれいりますが、わたしひとりでははんだんいたしかねますので、しゃにもちかえってけんとうさせていただきたいのですが、よろしいでしょうか。
+  <details>
+  <summary>🔤 Romaji & 英語 (クリックで表示)</summary>
+
+  * Romaji: *Osoreirimasu ga, watashi hitori dewa handan itashikanemasu node, sha ni mochikaette kentō sasete itadakitai no desu ga, yoroshii deshō ka.*
+  * 英: I'm terribly sorry, I cannot decide on my own, so I'd like to take this back to our company to consider—would that be all right?
+
+  </details>
+* **あなた A (Round 2・社内相談)**:
+  * **日 (Kanji):** 課長、お忙しいところすみません。納期の件でご相談があるんですが、ちょっとお時間いただけないでしょうか。
+  * **かな (Hiragana):** かちょう、おいそがしいところすみません。のうきのけんでごそうだんがあるんですが、ちょっとおじかんいただけないでしょうか。
+  <details>
+  <summary>🔤 Romaji & 英語 (クリックで表示)</summary>
+
+  * Romaji: *Kachō, o-isogashii tokoro sumimasen. Nōki no ken de go-sōdan ga aru n desu ga, chotto o-jikan itadakenai deshō ka.*
+  * 英: Section Chief, sorry to bother you when you're busy. I'd like to consult you about the delivery deadline; could you spare a little time?
+
+  </details>
+* **課長 (社内対応)**:
+  * **日 (Kanji):** すみません、今メールを送っているところなんです。後でもよろしいですか。10分後に会議室で進捗を確認しましょう。
+  * **かな (Hiragana):** すみません、いまメールをおくっているところなんです。あとでもよろしいですか。10ぷんごにかいぎしつでしんちょくをかくにんしましょう。
+  <details>
+  <summary>🔤 Romaji & 英語 (クリックで表示)</summary>
+
+  * Romaji: *Sumimasen, ima mēru o okutte iru tokoro nan desu. Ato de mo yoroshii desu ka. Juppun-go ni kaigishitsu de shinchoku o kakunin shimashō.*
+  * 英: Sorry, I'm just sending an email right now. Would later be alright? Let's check progress in the meeting room in 10 minutes.
+
+  </details>
+* **あなた A (事前対応報告)**:
+  * **日 (Kanji):** はい、承知しました。課題が多いので、定例会の前に進捗を確認します。成果物は、念のため前もってお客さまに送ります。
+  * **かな (Hiragana):** はい、しょうちしました。かだいがおおいので、ていれいかいのまえにしんちょくをかくにんします。せいかぶつは、ねんのためまえもっておきゃくさまにおくります。
+  <details>
+  <summary>🔤 Romaji & 英語 (クリックで表示)</summary>
+
+  * Romaji: *Hai, shōchi shimashita. Kadai ga ōi node, teireikai no mae ni shinchoku o kakunin shimasu. Seikabutsu wa, nen no tame maemotte o-kyakusama ni okurimasu.*
+  * 英: Yes, understood. Since there are many issues, I will check progress before the regular meeting, and send the deliverables to the customer in advance just in case.
+
+  </details>
+
+#### 会話 2：電話応対チャート（1/3–2/3）＆ 不在伝達・誤発信対応（Short Kaiwa 1）
+*Conversation 2: Business Phone Flowchart (1/3–2/3), Absence Handling & Wrong Number (Short Kaiwa 1)*
+
+* **受ける B (ABCカンパニー)**:
+  * **日 (Kanji):** はい、ABCカンパニーでございます。いつもお世話になっております。
+  * **かな (Hiragana):** はい、ABCカンパニーでございます。いつもおせわになっております。
+  <details>
+  <summary>🔤 Romaji & 英語 (クリックで表示)</summary>
+
+  * Romaji: *Hai, ABC Kanpanī de gozaimasu. Itsumo o-sewa ni natte orimasu.*
+  * 英: Hello, ABC Company speaking. Thank you for your continued business.
+
+  </details>
+* **かける A (Short Kaiwa 1・山崎)**:
+  * **日 (Kanji):** こちらこそ。私、さくら貿易の山崎と申しますが、課長の田中様おいでになりますか。
+  * **かな (Hiragana):** こちらこそ。わたくし、さくらぼうえきのやまざきともうしますが、かちょうのたなかさまおいでになりますか。
+  <details>
+  <summary>🔤 Romaji & 英語 (クリックで表示)</summary>
+
+  * Romaji: *Kochira koso. Watakushi, Sakura Bōeki no Yamazaki to mōshimasu ga, kachō no Tanaka-sama oide ni narimasu ka.*
+  * 英: Likewise. This is Yamazaki from Sakura Trading; is Section Chief Tanaka there?
+
+  </details>
+* **受ける B (不在を伝える)**:
+  * **日 (Kanji):** 申し訳ございません。田中はただいま席を外しておりますが。何か伝言がございましたら、お伝えいたしますが。
+  * **かな (Hiragana):** もうしわけございません。たなかはただいませきをはずしておりますが。なにかでんごんがございましたら、おつたえいたしますが。
+  <details>
+  <summary>🔤 Romaji & 英語 (クリックで表示)</summary>
+
+  * Romaji: *Mōshiwake gozaimasen. Tanaka wa tadaima seki o hazushite orimasu ga. Nani ka dengon ga gozaimashitara, o-tsutae itashimasu ga.*
+  * 英: I'm terribly sorry. Tanaka is away from his desk at the moment. If you have a message, I can pass it on.
+
+  </details>
+* **かける A (Short Kaiwa 1・伝言依頼)**:
+  * **日 (Kanji):** では、ご伝言をお願いできますか。午後に戻る予定でしたら、またお電話いただけますとお伝えください。
+  * **かな (Hiragana):** では、ごでんごんをおねがいできますか。ごごにもどるよていでしたら、またおでんわいただけますとおつたえください。
+  <details>
+  <summary>🔤 Romaji & 英語 (クリックで表示)</summary>
+
+  * Romaji: *Dewa, go-dengon o onegai dekimasu ka. Gogo ni modoru yotei deshitara, mata o-denwa itadakemasu to o-tsutae kudasai.*
+  * 英: Then could I leave a message? If they're scheduled to return in the afternoon, please tell them to call back.
+
+  </details>
+* **受ける B (承知＋別パターン注意)**:
+  * **日 (Kanji):** はい、かしこまりました。なお、相手が間違ってかけた場合は「おかけ間違いではないでしょうか」と案内します。
+  * **かな (Hiragana):** はい、かしこまりました。なお、あいてがまちがってかけたばあいは「おかけまちがいではないでしょうか」とあんないします。
+  <details>
+  <summary>🔤 Romaji & 英語 (クリックで表示)</summary>
+
+  * Romaji: *Hai, kashikomarimashita. Nao, aite ga machigatte kaketa baai wa 'O-kake machigai dewa nai deshō ka' to annai shimasu.*
+  * 英: Yes, certainly. (Note: If the caller dialed the wrong number, guide them with 'Could you have dialed the wrong number?')
+
+  </details>
+
+#### 会話 3：社名聞き返し・復唱確認・伝言6大表現 ＆ オンライン会議対応（Short Kaiwa 4）
+*Conversation 3: Asking Company Name Again, Repeating Back to Confirm, 6 Phone Phrases & Online Meetings (Short Kaiwa 4)*
+
+* **あなた A (電話応答・聞き返し)**:
+  * **日 (Kanji):** 申し訳ございません。どちらの山崎様でいらっしゃいますか。もう一度おっしゃっていただけますか。
+  * **かな (Hiragana):** もうしわけございません。どちらのやまざきさまでいらっしゃいますか。もういちどおっしゃっていただけますか。
+  <details>
+  <summary>🔤 Romaji & 英語 (クリックで表示)</summary>
+
+  * Romaji: *Mōshiwake gozaimasen. Dochira no Yamazaki-sama de irasshaimasu ka. Mō ichido osshatte itadakemasu ka.*
+  * 英: I'm sorry. Which company is that, Mr. Yamazaki? Could you say that once more?
+
+  </details>
+* **相手 B (Short Kaiwa 4)**:
+  * **日 (Kanji):** さくら貿易です。2時のお約束を3時に変更したいのですが、担当の方が戻られましたらお伝えいただけますか。
+  * **かな (Hiragana):** さくらぼうえきです。にじのおやくそくをさんじにへんこうしたいのですが、たんとうのかたがもどられましたらおつたえいただけますか。
+  <details>
+  <summary>🔤 Romaji & 英語 (クリックで表示)</summary>
+
+  * Romaji: *Sakura Bōeki desu. Niji no o-yakusoku o sanji ni henkō shitai no desu ga, tantō no kata ga modoraremashitara o-tsutae itadakemasu ka.*
+  * 英: Sakura Trading. I'd like to change our 2 o'clock appointment to 3 o'clock; could you tell them when the person in charge returns?
+
+  </details>
+* **あなた A (復唱確認・申し伝え)**:
+  * **日 (Kanji):** 失礼いたしました。念のため復唱いたします。2時のお約束を3時に変更なさりたいということでよろしいでしょうか。戻りましたら、必ず申し伝えます。
+  * **かな (Hiragana):** しつれいいたしました。ねんのためふくしょういたします。にじのおやくそくをさんじにへんこうなさりたいということでよろしいでしょうか。もどりましたら、かならずもうしつたえます。
+  <details>
+  <summary>🔤 Romaji & 英語 (クリックで表示)</summary>
+
+  * Romaji: *Shitsurei itashimashita. Nen no tame fukushō itashimasu. Niji no o-yakusoku o sanji ni henkō nasaritai to iu koto de yoroshii deshō ka. Modorimashitara, kanarazu mōshitsutaemasu.*
+  * 英: Excuse me (for asking again). Just to be sure, let me repeat that: you'd like to change the 2 o'clock appointment to 3 o'clock, correct? When they return, I will be sure to tell them.
+
+  </details>
+* **あなた A (オンライン会議へ移動)**:
+  * **日 (Kanji):** （Web会議にて）画面を共有いたします。いま画面で共有した資料、見えますでしょうか。音声は聞こえていますか。
+  * **かな (Hiragana):** （ウェブかいぎにて）がめんをきょうゆういたします。いまがめんできょうゆうしたしりょう、みえますでしょうか。おんせいはきこえていますか。
+  <details>
+  <summary>🔤 Romaji & 英語 (クリックで表示)</summary>
+
+  * Romaji: *(Web kaigi nite) Gamen o kyōyū itashimasu. Ima gamen de kyōyū shita shiryō, miemasu deshō ka. Onsei wa kikoete imasu ka.*
+  * 英: (In online meeting) I will share my screen. Can you see the materials I just shared on the screen? Can you hear me?
+
+  </details>
+* **同僚 B (オンライン会議トラブル・社内)**:
+  * **日 (Kanji):** 画面が共有されていません。あと、すみません、音声がよく聞こえないようです。マイクがミュートになっているようです。
+  * **かな (Hiragana):** がめんがきょうゆうされていません。あと、すみません、おんせいがよくきこえないようです。まいくがミュートになっているようです。
+  <details>
+  <summary>🔤 Romaji & 英語 (クリックで表示)</summary>
+
+  * Romaji: *Gamen ga kyōyū sarete imasen. Ato, sumimasen, onsei ga yoku kikoenai yō desu. Maiku ga myūto ni natte iru yō desu.*
+  * 英: The screen is not being shared. Also, sorry, I can't hear properly—it looks like your microphone is on mute.
+
+  </details>
+
+### 📸 授業スライド・原本スクリーンショット (Original Class Slides & Screenshots)
+* **What You Will Learn（本日の4つの学習目標）** ([Screenshot_2026-12-07_at_18.53.57.png](./images/screenshots/Screenshot_2026-12-07_at_18.53.57.png))
+  * *OCR 要約:* What You Will Learn · 01 Ask, negotiate and decline politely (〜てもらえませんか / 〜ていただけないでしょうか) · 02 Don't decide on the spot (社に持ち帰って検討させていただきたいのですが) · 03 Set and change meetings · 04 Follow up softly (先日の件、いかがでしょうか)
+* **社内：your everyday lines — Manager and team（基本編）** ([Screenshot_2026-12-07_at_18.59.08.png](./images/screenshots/Screenshot_2026-12-07_at_18.59.08.png))
+  * *OCR 要約:* 社内 : your everyday lines (Manager and team) · お忙しいところすみません · 〜てもらえませんか · はい。〜ですね · すみません、今〜ところなんです。後でもよろしいですか · 〜のことでご相談があるんですが、ちょっとお時間いただけないでしょうか · 〜、もう〜ましたか
+* **A hard request, two levels（3人ロールプレイ・社外➔社内）** ([Screenshot_2026-12-07_at_19.00.15.png](./images/screenshots/Screenshot_2026-12-07_at_19.00.15.png))
+  * *OCR 要約:* A hard request, two levels · 01 Groups of 3 (A・課長・お客様) · 02 Round 1: 社外 (The customer asks for something hard. A doesn't decide on the spot) · 03 Round 2: 社内 (A calls meeting with the manager and consults) · 04 Change roles (Everyone plays A once, about 6 minutes each)
+* **No idea? Pick one（難しい依頼 4シナリオ A/B/C/D）** ([Screenshot_2026-12-07_at_19.00.32.png](./images/screenshots/Screenshot_2026-12-07_at_19.00.32.png))
+  * *OCR 要約:* No idea? Pick one · 01 A. Earlier delivery (2 weeks earlier) · 02 B. A lower estimate (cut by 10%) · 03 C. A spec change (one week before release) · 04 D. A meeting today (but you're busy)
+* **Use it about your work（念のため ／ 前もって）** ([Screenshot_2026-12-07_at_19.57.13.png](./images/screenshots/Screenshot_2026-12-07_at_19.57.13.png))
+  * *OCR 要約:* Use it about your work: 念のため ／ 前もって · 課題が多いので、定例会の前に進捗を確認します · 成果物は、念のため前もってお客さまに送ります
+* **A phone call, step by step (1/3) — 電話会話のチャート** ([Screenshot_2026-12-07_at_20.00.37.png](./images/screenshots/Screenshot_2026-12-07_at_20.00.37.png))
+  * *OCR 要約:* A phone call, step by step (1/3) 電話会話のチャート · 受ける: [社名]でございます · かける: 私、[社名]の[名前]と申します · 受ける: いつもお世話になっております · かける: こちらこそ。あのう、Cさん／様 おいでになりますか · 受ける: はい。少々お待ちください
+* **A phone call, step by step (2/3) — 電話会話のチャート** ([Screenshot_2026-12-07_at_20.02.08.png](./images/screenshots/Screenshot_2026-12-07_at_20.02.08.png))
+  * *OCR 要約:* A phone call, step by step (2/3) 電話会話のチャート · 受ける: お待たせいたしました。Cです · 申し訳ございません。Cはただいま／本日 ＿＿＿ · 何か伝言がございましたら、お伝えいたしますが · よろしければ、ご用件を承りますが
+* **Which one fits? (2/3) 電話を受ける（⑤〜⑧クイズ）** ([Screenshot_2026-12-07_at_20.09.55.png](./images/screenshots/Screenshot_2026-12-07_at_20.09.55.png))
+  * *OCR 要約:* Which one fits? (2/3) 電話を受ける · ⑤ 担当者が席にいないとき -> ただいま席を外しております · ⑥ 午前中外出で午後戻るとき -> ただいま外出中で、午後に戻る予定です · ⑦ 用件を聞く申し出 -> よろしければ、ご用件を承りますが · ⑧ 間違い電話 -> おかけ間違いではないでしょうか
+* **Saying the person is out（ただいま〜ております ／ 〜中でございます）** ([Screenshot_2026-12-07_at_20.25.44.png](./images/screenshots/Screenshot_2026-12-07_at_20.25.44.png))
+  * *OCR 要約:* Saying the person is out: ただいま〜ております / 〜中でございます · 社内: 〇〇さんは今、席を外しています / 〇〇さんは今日、外出しています · 社外: ただいま席をはずしておりますが / ただいま外出中でございますが / 鈴木はただいま外出しておりまして
+* **03 Taking and leaving a message（伝言を受け・残す）** ([Screenshot_2026-12-07_at_20.26.40.png](./images/screenshots/Screenshot_2026-12-07_at_20.26.40.png))
+  * *OCR 要約:* 03 Taking and leaving a message: 何か伝言がございましたら / ご伝言をお願いできますか · 社内: 〇〇さんにつたえておきます / 〇〇さんに〜と伝えてもらえますか · 社外: 何か伝言がございましたら、お伝えいたしますが / [名前]が戻りましたら、申し伝えます / ご伝言をお願いできますか / 後ほどかけ直します
+* **04 Repeating back to confirm（念のため復唱いたします）** ([Screenshot_2026-12-07_at_20.29.15.png](./images/screenshots/Screenshot_2026-12-07_at_20.29.15.png))
+  * *OCR 要約:* 04 Repeating back to confirm: 念のため復唱いたします / 〜ということでよろしいでしょうか · 社内: はい。先月のデータですね / 大事な内容なので、念のため確認させてください · 社外: 念のため復唱いたします / 2時のお約束を3時に変更なさりたいということでよろしいでしょうか / 念のためお電話番号をいただけますでしょうか
+* **05 Asking again（もう一度〜ていただけますか）** ([Screenshot_2026-12-07_at_20.30.20.png](./images/screenshots/Screenshot_2026-12-07_at_20.30.20.png))
+  * *OCR 要約:* 05 Asking again: もう一度〜ていただけますか · 社内: すみません、分かりませんでした。もう一度、違う言葉で説明していただけませんか · 社外: 申し訳ございません。どちらの山崎様でいらっしゃいますか / もう一度お名前をお願いできますか / もう一度おっしゃっていただけますか
+* **06 Online meetings（画面共有 ＆ 音声トラブル・発表画面）** ([Screenshot_2026-12-07_at_20.31.14.png](./images/screenshots/Screenshot_2026-12-07_at_20.31.14.png))
+  * *OCR 要約:* 06 Online meetings: 画面を共有します / 画面は見えていますか · Sharing: 画面を共有します(いたします) / 画面は見えていますか / ファイルをチャットで共有します / いま画面で共有した資料、見えますでしょうか · Problems: 画面が共有されていません / 音声がよく聞こえないようです / 音声は聞こえていますか / マイクがミュートになっているようです
+* **06 Online meetings（画面共有 ＆ 音声トラブル・クリア版）** ([Screenshot_2026-12-07_at_20.32.45.png](./images/screenshots/Screenshot_2026-12-07_at_20.32.45.png))
+  * *OCR 要約:* 06 Online meetings (Clean capture): Sharing (画面を共有します / 画面は見えていますか / ファイルをチャットで共有します / 共有した資料見えますでしょうか) & Problems (画面が共有されていません / 音声がよく聞こえないようです / マイクがミュートになっているようです)
+* **社内：your everyday lines — Manager, team, online meetings** ([Screenshot_2026-12-07_at_20.32.52.png](./images/screenshots/Screenshot_2026-12-07_at_20.32.52.png))
+  * *OCR 要約:* 社内 : your everyday lines (Manager, team, online meetings) · はい。〜ですね · 大事な内容なので、念のため確認させてください · もう一度、違う言葉で説明していただけませんか · いま画面で共有した資料、見えますでしょうか · 〜だと遅すぎませんか · 画面は見えていますか。／音声は聞こえていますか
+* **社外：6 set phrases for the phone — Learn them by heart** ([Screenshot_2026-12-07_at_20.33.48.png](./images/screenshots/Screenshot_2026-12-07_at_20.33.48.png))
+  * *OCR 要約:* 社外 : 6 set phrases for the phone (30時間 p.36, p.37, p.41 · All-in-One 別冊 p.4) · 1. ただいま席を外しております · 2. 何か伝言がございましたら、お伝えいたしますが · 3. ご伝言をお願いできますか · 4. 念のため復唱いたします · 5. 〜ということでよろしいでしょうか · 6. [名前]が戻りましたら、申し伝えます
+* **Short Kaiwa 1：不在を伝える（さくら貿易 山崎様）** ([Screenshot_2026-12-07_at_20.34.37.png](./images/screenshots/Screenshot_2026-12-07_at_20.34.37.png))
+  * *OCR 要約:* Short Kaiwa 1：不在を伝える · A: 私、さくら貿易の山崎と申しますが、課長の田中様おいでになりますか · B: 申し訳ございません。田中はただいま席をはずしておりますが · A: では、ご伝言をお願いできますか · B: はい、かしこまりました
+* **Short Kaiwa 4：相手の社名や名前を聞き返す（ABCカンパニー）** ([Screenshot_2026-12-07_at_20.37.08.png](./images/screenshots/Screenshot_2026-12-07_at_20.37.08.png))
+  * *OCR 要約:* Short Kaiwa 4：相手の社名や名前を聞き返す · A: はい、ABCカンパニーでございます · B: 私、さくら貿易の山崎と申しますが… · A: 申し訳ございません。どちらの山崎様でいらっしゃいますか · B: さくら貿易です · A: 失礼いたしました
+
+### 📖 語彙 (Vocabulary with JLPT Levels)
+| 日本語 (Kanji) | JLPT | ひらがな (Reading) |
+|---|---|---|
+| 持ち帰る | `N4` | もちかえる |
+| 検討 | `N3` | けんとう |
+| 成果物 | `N2` | せいかぶつ |
+| 前もって | `N2` | まえもって |
+| 念のため | `N3` | ねんのため |
+| おいでになる | `N3` | おいでになる |
+| 承る | `N3` | うけたまわる |
+| 席を外す | `N3` | せきをはずす |
+| 外出中 | `N4` | がいしゅつちゅう |
+| おかけ間違い | `N3` | おかけまちがい |
+| 申し伝える | `N2` | もうしつたえる |
+| 後ほど | `N3` | のちほど |
+| かけ直す | `N3` | かけなおす |
+| 復唱 | `N2` | ふくしょう |
+| なさる | `N4` | なさる |
+| おっしゃる | `N4` | おっしゃる |
+| 不在 | `N3` | ふざい |
+| 貿易 | `N4` | ぼうえき |
+
+<details>
+<summary>🔤 ローマ字・英語対訳表 (クリックで表示 / Click to reveal Romaji & English)</summary>
+
+| 日本語 (Kanji) | JLPT | ひらがな | Romaji | 英語 (English) |
+|---|---|---|---|---|
+| 持ち帰る | `N4` | もちかえる | mochikaeru | to take back (a request/decision to office) |
+| 検討 | `N3` | けんとう | kentō | consideration / review |
+| 成果物 | `N2` | せいかぶつ | seikabutsu | deliverables / work output |
+| 前もって | `N2` | まえもって | maemotte | in advance / beforehand |
+| 念のため | `N3` | ねんのため | nen no tame | just to be sure / just in case |
+| おいでになる | `N3` | おいでになる | oide ni naru | to be present / be there (respectful) |
+| 承る | `N3` | うけたまわる | uketamawaru | to receive / take (a message/order - humble) |
+| 席を外す | `N3` | せきをはずす | seki o hazusu | to step away from one's desk |
+| 外出中 | `N4` | がいしゅつちゅう | gaishutsu-chū | out of the office |
+| おかけ間違い | `N3` | おかけまちがい | o-kake machigai | wrong number (phone call) |
+| 申し伝える | `N2` | もうしつたえる | mōshitsutaeru | to pass on a message (humble) |
+| 後ほど | `N3` | のちほど | nochihodo | later on (polite) |
+| かけ直す | `N3` | かけなおす | kakenaosu | to call back / redial |
+| 復唱 | `N2` | ふくしょう | fukushō | repeating back to confirm |
+| なさる | `N4` | なさる | nasaru | to do (honorific / ~なさりたい) |
+| おっしゃる | `N4` | おっしゃる | ossharu | to say (honorific) |
+| 不在 | `N3` | ふざい | fuzai | absence / away |
+| 貿易 | `N4` | ぼうえき | bōeki | trade / commerce |
 
 </details>
 
