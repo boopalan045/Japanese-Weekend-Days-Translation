@@ -1,7 +1,7 @@
-# 日本語ビジネス会話・学習マスター完全版 (31-Day Executive Japanese Mastery)
+# 日本語ビジネス会話・学習マスター完全版 (32-Day Executive Japanese Mastery)
 
-> **Complete Deduplicated Master Study Guide — All 31 Days Properly Sectioned**  
-> **Coverage:** `31` Days (`2026-08-24` to `2026-12-08`) · **`76` Unique Dialogues** · **`387` Unique Vocabulary Words (0 Duplicates)** · **`147` Unique Class Slides** · **Total Study Estimate:** `1104 mins (18.4h)` + `319 mins (5.3h)` revision
+> **Complete Deduplicated Master Study Guide — All 32 Days Properly Sectioned**  
+> **Coverage:** `32` Days (`2026-08-24` to `2026-12-09`) · **`79` Unique Dialogues** · **`405` Unique Vocabulary Words (0 Duplicates)** · **`166` Unique Class Slides** · **Total Study Estimate:** `1149 mins (19.1h)` + `333 mins (5.5h)` revision
 
 ---
 
@@ -19,7 +19,7 @@
 4. **Humble Holding / Escalation (`持ち帰って検討 / 部長に通してみる`):** `社に持ち帰って検討させていただきたいのですが / 部長に通してみますのでお待ちいただけますか`
 5. **Accept First, Disagree Gently (`おっしゃることはわかりますが / 一理あります`):** `確かにそのご意見には一理あります。ただ、対応するには〜が必要になりますね`
 6. **Telephone 6 Golden Phrases:** `ただいま席を外しております` / `何か伝言がございましたら、お伝えいたしますが` / `ご伝言をお願いできますか` / `念のため復唱いたします` / `〜ということでよろしいでしょうか` / `[名前]が戻りましたら、申し伝えます`
-7. **Soft Meeting/Status Checks (`〜ようです / いかがでしょうか`):** `画面が共有されていません / マイクがミュートになっているようです / 先日の件、いかがでしょうか`
+7. **Soft Feedback & Reception Loop (`〜んじゃないかな / お取り次ぎ / 今後気をつけます`):** `お取り次ぎいただきたいんですが / 今後気をつけます。またお気づきの点がありましたら、おっしゃってください / 今後も今まで同様、よろしくお願いいたします`
 
 ### 1.3 Quick Reference: Self-Introduction, Business Emails & Hō-Ren-Sō
 - **自己紹介 (*Self-Intro*):** `はじめまして。〇〇（会社名・部署名）の△△（名前）と申します。普段は□□を担当しています。どうぞよろしくお願いいたします。`
@@ -28,7 +28,7 @@
 
 ---
 
-## Section 2 · Master Table of Contents (All 31 Days)
+## Section 2 · Master Table of Contents (All 32 Days)
 
 | Day | Date | Day | Focus Badge | Title (JP / EN) | Dialogues | Unique Vocab | Slides |
 |---|---|---|---|---|---:|---:|---:|
@@ -63,6 +63,7 @@
 | **Day 29** | `2026-12-04` | Friday | Requests & Claims | 社内外の依頼表現・確認留保・日程変更と顧客クレーム電話応対（Short Kaiwa 5） *(Two-Level Requests, Deferring Decisions, Meeting Changes & Customer Defect Call (Short Kaiwa 5))* | 2 | 13 | 8 |
 | **Day 30** | `2026-12-07` | Monday | Phone Chart & Escalation | 困難依頼2段階・電話応対チャート・不在／伝言／復唱／聞き返し＆Web会議（Short Kaiwa 1・4） *(2-Level Hard Requests, Phone Call Flowchart, Absence/Messages/Confirmation/Asking Again & Online Meetings (Short Kaiwa 1 & 4))* | 3 | 14 | 17 |
 | **Day 31** | `2026-12-08` | Tuesday | Day 31 Synthesis & Missed Notes | ネイティブ授業3原則・電話受発信(1/3・3/3)・KPIT障害＆検証報告・書籍語彙＆メール／報連相総まとめ *(3 Core Native Class Lessons, Missed Phone Quizzes (1/3 & 3/3), KPIT Root Cause/Regression Sync, Book Vocab & Email/Hō-Ren-Sō Synthesis)* | 3 | 24 | 0 |
+| **Day 32** | `2026-12-09` | Wednesday | Etiquette, Reception & Keigo Review | 問題5(電話＆メール)・注意を受ける／あいづち・敬語総復習・受付＆新担当紹介／辞去 *(Problem 5 (Phone + Email Fallback), Soft Corrections & Aizuchi, Keigo Forms Review, Reception Transfer & New Rep Handover / Leaving)* | 3 | 18 | 19 |
 
 ---
 
@@ -3113,7 +3114,7 @@ Context: Contrasting internal easy polite lines with All-in-One p.76-77 & p.179 
 
 ---
 
-## Section 6 · Phase 4 · Full Phone Flowchart, Hard Requests, Missed Quizzes & Native Class Synthesis (Days 30–31)
+## Section 6 · Phase 4 · Full Phone Flowchart, Hard Requests, Review & Client Visit Mastery (Days 30–32)
 
 ### Day 30 — 2026-12-07 (Monday) · [Phone Chart & Escalation]
 **困難依頼2段階・電話応対チャート・不在／伝言／復唱／聞き返し＆Web会議（Short Kaiwa 1・4）**  
@@ -3391,3 +3392,152 @@ Context: Covers the remaining missed Nov 30 items from your Gemini markdown: exp
 - **Trigger:** Applying native-teacher 3 core habits, acing missed phone quizzes (1/3 & 3/3), reporting KPIT defect/regression status, and navigating meetings with book vocabulary
 - **Mnemonic Flow:** 3 Native Rules (相槌・結論先・確認) ➔ KPIT Bug Sync (再現〇・原因明日・回帰テスト水曜) ➔ Phone 1/3 & 3/3 (別電話・何時戻り・折り返し) ➔ Book Vocab (たたき台・すり合わせ・一理あります)
 - **Trap to Avoid:** Don't pretend to understand ('だいたいわかりました') or give vague pushback—ask '〜という意味でしょうか', validate with '一理あります', and always check '別の電話に出ております' vs '何時ごろお戻りになりますでしょうか'.
+
+### Day 32 — 2026-12-09 (Wednesday) · [Etiquette, Reception & Keigo Review]
+**問題5(電話＆メール)・注意を受ける／あいづち・敬語総復習・受付＆新担当紹介／辞去**  
+*Reading:* `もんだい5(でんわ＆めーる)・ちゅういをうける／あいづち・けいごそうふくしゅう・うけつけ＆しんたんとうしょうかい／じきょ`  
+*Romaji:* *Mondai 5 (Denwa & Mēru), Chūi o ukeru / Aizuchi, Keigo sōfukushū, Uketsuke & Shintantō shōkai / Jikyo*  
+*English:* **Problem 5 (Phone + Email Fallback), Soft Corrections & Aizuchi, Keigo Forms Review, Reception Transfer & New Rep Handover / Leaving**
+
+> **Overview:** Comprehensive Wednesday textbook review session (19 slides, All-in-One p.32 / 別冊 p.3 / p.86): (1) 問題5 full phone call rescheduling + email fallback when out at desk, (2) Pointing things out softly (〜ほうがいいですよ / 〜んじゃないかな / 〜と思うけど) and receiving feedback well (今後気をつけます / ご忠告ありがとうございました / 郷に入っては郷に従え / 資料の表を大きく真ん中に), (3) Keigo matrix (相手がする ➔ 尊敬語 vs 自分がする ➔ 謙譲語), and (4) Client office visit flow: Reception transfer (Short Kaiwa 3, 来館者証, 437インターホン), Name reading (Short Kaiwa 4: 何とお読みするんですか), New Rep Handover (モロゾバ紹介・おつきあい), and Leaving politely (Short Kaiwa 5: 長居・今後も今まで同様).
+
+#### Grammar & Business Patterns
+- **電話＋メール折衷（問題5：電話させましょうか ／ 不在時はメールで回答）** *(Denwa sasemashō ka / Seki ni inai baai wa mēru de go-kaitō)*: When a client asks to reschedule tomorrow's meeting and your colleague is out, offer a callback using causative ('鈴木から電話させましょうか'), confirm their phone number, and note email fallback ('もし席にいない場合は、ご回答をメールでお知らせいただきたいのですが').
+  - 例: `では、鈴木から電話させましょうか。／ もし私が席にいない場合は、ご回答をメールでお知らせいただきたいのですが。` (では、すずきからでんわさせましょうか。／ もしわたしがせきにいないばあいは、ごかいとうをめーるでおしらせいただきたいのですが。)
+  - EN: *Then shall I have Suzuki call you? / If I'm not at my desk, could you let me know your reply by email?* (`Dewa, Suzuki kara denwa sasemashō ka. / Moshi watashi ga seki ni inai baai wa, go-kaitō o mēru de o-shirase itadakitai no desu ga.`)
+- **注意をする・受ける（〜ほうがいいですよ ／ 〜んじゃないかな ／ 今後気をつけます）** *(~hō ga ii desu yo / ~n ja nai ka na / Kongo ki o tsukemasu)*: Giving soft advice as a senior ('〜ほうがいいですよ', '〜んじゃないかな', '〜と思うけど') and accepting advice cleanly as a junior ('わかりました。今後気をつけます', 'ご忠告ありがとうございました', 'またお気づきの点がありましたら、おっしゃってください').
+  - 例: `おじぎをする時、もう少し深くしたほうがいいですよ。／ わかりました。今後気をつけます。` (おじぎをするとき、もうすこしふかくしたほうがいいですよ。／ わかりました。こんごきをつけます。)
+  - EN: *When bowing, you should bow a bit deeper. / Understood. I'll be careful from now on.* (`Ojigi o suru toki, mō sukoshi fukaku shita hō ga ii desu yo. / Wakarimashita. Kongo ki o tsukemasu.`)
+- **敬語の黄金ルール（相手がする ➔ 尊敬語 ／ 自分がする ➔ 謙譲語）** *(Aite -> Sonkeigo / Jibun -> Kenjōgo)*: 5 core patterns: Honorific (お〜になる / 〜れる・られる: お出かけになります・読まれます), Humble (お〜する / お〜いたす / 〜(さ)せていただきます: お持ちいたします・ご紹介いたします・失礼させていただきます).
+  - 例: `お出かけになります ／ ご見学になります ／ ご紹介いたします ／ 失礼させていただきます。` (おでかけになります ／ ごけんがくになります ／ ごしょうかいいたします ／ しつれいさせていただきます。)
+  - EN: *Go out (honorific) / Tour (honorific) / Introduce (humble) / Excuse myself (humble).* (`O-dekake ni narimasu / Go-kengaku ni narimasu / Go-shōkai itashimasu / Shitsurei sasete itadakimasu.`)
+- **受付・来館者証・名刺の読み方確認（お取り次ぎいただきたい ／ 何とお読みするんですか）** *(O-toritsugi itadakitai / Nan to o-yomi suru n desu ka)*: At client reception, request transfer with '〇〇様にお取り次ぎいただきたいんですが', handle visitor badge ('来館者証をお付けになって11階へ') and intercom ('437とお押しいただきますと吉田が参ります'), and ask kanji name readings politely.
+  - 例: `総務部の吉田様にお取り次ぎいただきたいんですが。／ 失礼ですが、お名前は何とお読みするんですか。` (そうむぶのよしださまにおとりつぎいただきたいんですが。／ しつれいですが、おなまえはなんとおよみするんですか。)
+  - EN: *Could you please put me through to Mr./Ms. Yoshida in General Affairs? / Excuse me, how do you read your name?* (`Sōmubu no Yoshida-sama ni o-toritsugi itadakitai n desu ga. / Shitsurei desu ga, o-namae wa nan to o-yomi suru n desu ka.`)
+- **新担当紹介・謙遜・辞去の挨拶（長居をいたしまして ／ 今後も今まで同様）** *(Tantō sasete itadaku / Nagai o itashimashite / Kongo mo ima made dōyō)*: Introducing a new representative ('今月より御社を担当させていただくことになりました〜'), responding modestly to compliments ('細かいニュアンスまではなかなか…'), and departing gracefully ('すっかり長居をいたしまして' / '今後も今まで同様、よろしくお願いいたします').
+  - 例: `すっかり長居をいたしまして申し訳ございません。今後も今まで同様、よろしくお願いいたします。` (すっかりながいをいたしましてもうしわけございません。こんごもいままでどうよう、よろしくお願いいたします。)
+  - EN: *I apologize for staying so long. I look forward to working with you just as before.* (`Sukkari nagai o itashimashite mōshiwake gozaimasen. Kongo mo ima made dōyō, yoroshiku onegai itashimasu.`)
+
+#### Dialogues (会話)
+##### 会話 1：問題5 ヤマト商事×水島物産 電話日程変更 ＆ 不在時メール回答依頼（All-in-One p.32） (2026-12-09_k1)
+*Conversation 1: Problem 5 Telephone Rescheduling & Email Reply Fallback (Yamato Trading & Mizushima Bussan)*  
+Context: From 問題5 (1/3 & 2/3): Takahashi (Mizushima Bussan) calls Matsuda (Yamato Sales) asking for Suzuki to move tomorrow's meeting to the afternoon, then gives callback number 4321-9867 and asks for an email reply if unavailable at the desk.
+
+- **松田 (ヤマト商事営業部)**: はい、ヤマト商事営業部でございます。いつもお世話になっております。
+  - ひらがな: はい、やまとしょうじえいぎょうぶでございます。いつもおせわになっております。
+  - Romaji: *Hai, Yamato Shōji eigyōbu de gozaimasu. Itsumo o-sewa ni natte orimasu.* — **EN:** Hello, Yamato Trading Sales Department. Thank you for your continued business.
+- **高橋様 (水島物産)**: 水島物産の高橋と申します。鈴木様はいらっしゃいますでしょうか。
+  - ひらがな: みずしまぶっさんのたかはしともうします。すずきさまはいらっしゃいますでしょうか。
+  - Romaji: *Mizushima Bussan no Takahashi to mōshimasu. Suzuki-sama wa irasshaimasu deshō ka.* — **EN:** This is Takahashi of Mizushima Bussan. Is Mr./Ms. Suzuki available?
+- **松田 ＆ 高橋様**: （松田）鈴木はただいま外出しておりまして。／（高橋）そうですか。実は、明日の打ち合わせの時間を、午後に変えてもらいたいと思ったんですが……。
+  - ひらがな: すずきはただいまがいしゅつしておりまして。／ そうですか。じつは、あしたのうちあわせのじかんを、ごごにかえてもらいたいとおもったんですが……。
+  - Romaji: *(Matsuda) Suzuki wa tadaima gaishutsu shite orimashite. / (Takahashi) Sō desu ka. Jitsu wa, ashita no uchiawase no jikan o, gogo ni kaete moraitai to omotta n desu ga......* — **EN:** (Matsuda) Suzuki is out of the office right now. / (Takahashi) I see. Actually, I was hoping to change tomorrow's meeting to the afternoon...
+- **松田 (折り返し確認)**: では、鈴木から電話させましょうか。電話番号をお聞きしてよろしいですか。4321の9867ですね。かしこまりました。
+  - ひらがな: では、すずきからでんわさせましょうか。でんわばんごうをおききしてよろしいですか。4321の9867ですね。かしこまりました。
+  - Romaji: *Dewa, Suzuki kara denwa sasemashō ka. Denwa bangō o o-kiki shite yoroshii deshō ka. Yon-san-ni-ichi no kyū-hachi-roku-nana desu ne. Kashikomarimashita.* — **EN:** Then shall I have Suzuki call you? May I ask your phone number? 4321-9867, right? Certainly.
+- **高橋様 (不在時メール依頼)**: すみませんが、もし私が席にいない場合は、ご回答をメールでお知らせいただきたいのですが。
+  - ひらがな: すみませんが、もしわたしがせきにいないばあいは、ごかいとうをめーるでおしらせいただきたいのですが。
+  - Romaji: *Sumimasen ga, moshi watashi ga seki ni inai baai wa, go-kaitō o mēru de o-shirase itadakitai no desu ga.* — **EN:** Excuse me, if I'm not at my desk, could you please let me know the reply by email?
+  - 🎯 **Formula:** `鈴木から電話させましょうか (Suzuki kara denwa sasemashō ka) ＋ ご回答をメールでお知らせいただきたいのですが = Offer callback (causative) + request email fallback`
+  - 💡 **Tip:** Notice how smoothly 問題5 chains: absence (外出しておりまして) -> causative callback offer (電話させましょうか) -> repeating the phone number back (4321の9867ですね) -> email backup.
+  - ⚠️ **Avoid:** Never forget to repeat back the caller's phone number aloud before saying かしこまりました.
+
+##### 会話 2：注意・アドバイスを受ける（あいづち・書類作成・先輩×後輩ロールプレイ） (2026-12-09_k2)
+*Conversation 2: Receiving Senior Feedback Gracefully (Aizuchi, Bowing & Table Layout in Docs)*  
+Context: Combines Short Kaiwa 1 (おじぎを深めに), 会話1 注意を受ける―あいづち― (1/2 & 2/2: 課長 & ダニー, 郷に入っては郷に従え), 会話2 アドバイスを受ける―書類作成― (部長 & チン: 表を大きく真ん中に), and the Senior/Junior roleplay.
+
+- **課長 / 先輩**: ダニーさん、お客様と話す時なんだけど…相手の方が話していらっしゃる時、「ああ、そうなんですか」とあいづちを打ったほうがいいですよ。あと、おじぎをする時ももう少し深くしたほうがいいですよ。
+  - ひらがな: だにーさん、おきゃくさまとはなすときなんだけど…あいてのかたがはなしていらっしゃるとき、「ああ、そうなんですか」とあいづちをうったほうがいいですよ。あと、おじぎをするときももうすこしふかくしたほうがいいですよ。
+  - Romaji: *Danī-san, o-kyakusama to hanasu toki nan da kedo... aite no kata ga hanashite irassharu toki, 'Ā, sō nan desu ka' to aizuchi o utta hō ga ii desu yo. Ato, ojigi o suru toki mo mō sukoshi fukaku shita hō ga ii desu yo.* — **EN:** Danny, when talking with clients... while they're speaking, it's better to give reactions like 'Oh, is that so?'. Also, you should bow a little deeper.
+- **ダニー / 後輩**: あいづち？どうしてですか。わたしの国とは違うんですね。
+  - ひらがな: あいづち？どうしてですか。わたしのくにとはちがうんですね。
+  - Romaji: *Aizuchi? Dōshite desu ka. Watashi no kuni to wa chigau n desu ne.* — **EN:** Reactions (aizuchi)? Why? It's different from my country.
+- **課長 (郷に入っては郷に従え)**: そのほうが、相手の方が話しやすいんですよ。「郷に入っては郷に従え」と言うでしょ。
+  - ひらがな: そのほうが、あいてのかたがはなしやすいんですよ。「ごうにいってはごうにしたがえ」というでしょ。
+  - Romaji: *Sono hō ga, aite no kata ga hanashiyasui n desu yo. 'Gō ni itte wa gō ni shitagae' to iu desho.* — **EN:** That way, it's easier for the other person to speak. You know the saying 'When in Rome, do as the Romans do.'
+- **部長 (会話2・書類作成アドバイス)**: チンさん、さっき作ってくれた資料なんだけど、この表、ちょっと小さいんじゃないかな。もう少し大きくして真ん中に持って来れば見やすくなると思うけど。
+  - ひらがな: ちんさん、さっきつくってくれたしりょうなんだけど、このひょう、ちょっとちいさいんじゃないかな。もうすこしおおきくしてまんなかにもってくればみやすくなるとおもうけど。
+  - Romaji: *Chin-san, sakki tsukutte kureta shiryō nan da kedo, kono hyō, chotto chiisai n ja nai ka na. Mō sukoshi ōkiku shite mannaka ni motte kureba miyasuku naru to omou kedo.* — **EN:** Chin, about the document you made earlier—this chart might be a bit small. If you make it a bit bigger and center it, I think it'll be easier to read.
+- **ダニー / チン (感謝と改善姿勢)**: わかりました。これから気をつけます。ご忠告ありがとうございました。では、もう一度やってみます。またお気づきの点がありましたら、おっしゃってください。
+  - ひらがな: わかりました。これからきをつけます。ごちゅうこくありがとうございました。では、もういちどやってみます。またおきづきのてんがありましたら、おっしゃってください。
+  - Romaji: *Wakarimashita. Korekara ki o tsukemasu. Go-chūkoku arigatō gozaimasu. Dewa, mō ichido yatte mimasu. Mata o-kizuki no ten ga arimashitara, osshatte kudasai.* — **EN:** Understood. I'll be careful from now on. Thank you for the advice. Let me try again—if you notice anything else, please tell me.
+  - 🎯 **Formula:** `わかりました。今後気をつけます ＋ またお気づきの点がありましたら、おっしゃってください = Accept correction cleanly + invite ongoing feedback`
+  - 💡 **Tip:** Notice the 3-step loop: ① Point out softly (~ほうがいいですよ / ~んじゃないかな / ~と思うけど) ➔ ② Apologize & commit (今後気をつけます) ➔ ③ Ask for future feedback (またお気づきの点がありましたらおっしゃってください).
+  - ⚠️ **Avoid:** Never get defensive when corrected by a Japanese manager ('でも私の国では…' alone)—acknowledge the reason and thank them ('ご忠告ありがとうございました').
+
+##### 会話 3：他社受付・来館者証・新担当モロゾバ紹介・名前の読み確認＆辞去（Short Kaiwa 3–5） (2026-12-09_k3)
+*Conversation 3: Client Reception (Intercom 437), Name Reading (武), New Rep Handover (Morozova) & Leaving Gracefully (Short Kaiwa 3–5)*  
+Context: Covers All-in-One p.86 Reception + Short Kaiwa 3 (総務部の吉田様にお取り次ぎ), 会話1 (2/2: 来館者証 & インターホン437), Short Kaiwa 4 (お名前は何とお読みするんですか: 武/たけし), 会話2 応接室 (1/3 & 2/3: 新担当モロゾバ紹介・おつきあい), and Short Kaiwa 5 (長居のお詫び・今後も今まで同様).
+
+- **中野 (Round 1・受付)**: 私、ABCカンパニーの中野と申しますが、総務部の吉田様にお取り次ぎいただきたいんですが。11時にお約束をいただいております。
+  - ひらがな: わたくし、えーびーしーかんぱにーのなかのともうしますが、そうむぶのよしださまにおとりつぎいただきたいんですが。11じにおやくそくをいただいております。
+  - Romaji: *Watakushi, ABC Kanpanī no Nakano to mōshimasu ga, Sōmubu no Yoshida-sama ni o-toritsugi itadakitai n desu ga. Jūichiji ni o-yakusoku o itadaite orimasu.* — **EN:** I'm Nakano from ABC Company; could you put me through to Mr./Ms. Yoshida in General Affairs? I have an 11 o'clock appointment.
+- **受付 (来館者証＆案内)**: かしこまりました。恐れ入りますが、こちらに御社名とお名前をいただけますでしょうか。では、こちらが来館者証でございますので、お付けになって11階へいらっしゃってください。右手のインターホンで437とお押しいただきますと、吉田が参ります。
+  - ひらがな: かしこまりました。おそれいりますが、こちらにおんしゃめいとおなまえをいただけますでしょうか。では、こちらがらいかんしゃしょうでございますので、おつけになって11かいへいらっしゃってください。みぎてのいんたーほんで437とおおしいただきますと、よしだがまいります。
+  - Romaji: *Kashikomarimashita. Osoreirimasu ga, kochira ni onshamei to o-namae o itadakemasu deshō ka. Dewa, kochira ga raikanshashō de gozaimasu node, o-tsuke ni natte jūikkai e irasshatte kudasai. Migite no intāhon de yon-san-nana to o-oshi itadakimasu to, Yoshida ga mairimasu.* — **EN:** Certainly. Could you write your company name and name here? Here is your visitor pass; please wear it and head up to the 11th floor. Press 437 on the intercom on the right and Yoshida will come.
+- **中野 ＆ オリガ (Round 2・新担当紹介)**: （中野）今月より御社を担当させていただくことになりましたモロゾバをご紹介させていただきます。／（オリガ）はじめまして。モロゾバと申します。精いっぱいがんばりますので、よろしくお願いいたします。
+  - ひらがな: こんげつよりおんしゃをたんとうさせていただくことになりましたもろぞばをごしょうかいさせていただきます。／ はじめまして。もろぞばともうします。せいいっぱいがんばりますので、よろしくお願いいたします。
+  - Romaji: *(Nakano) Kongetsu yori onsha o tantō sasete itadaku koto ni narimashita Morozoba o go-shōkai sasete itadakimasu. / (Origa) Hajimemashite. Morozoba to mōshimasu. Seiippai ganbarimasu node, yoroshiku onegai itashimasu.* — **EN:** (Nakano) I'd like to introduce Morozova, who will be taking charge of your company starting this month. / (Olga) Nice to meet you, I'm Morozova. I'll do my very best!
+- **吉田 ＆ オリガ (名刺・読み方・謙遜)**: （吉田）ちょうだいいたします。失礼ですが、お名前は何とお読みするんですか。（オリガ）武（たけし）と読むんです。日本語の細かいニュアンスまではなかなか…。／（吉田）いやいや、大したものですよ。これからいろいろおつきあいいただくことになると思いますので、どうぞよろしく。
+  - ひらがな: ちょうだいいたします。しつれいですが、おなまえはなんとおよみするんですか。／ たけしとよむんです。にほんごのこまかいにゅあんすまではなかなか…。／ いやいや、たいしたものですよ。これからいろいろおつきあいいただくことになるとおもいますので、どうぞよろしく。
+  - Romaji: *(Yoshida) Chōdai itashimasu. Shitsurei desu ga, o-namae wa nan to o-yomi suru n desu ka. / (Origa) Takeshi to yomu n desu. Nihongo no komakai nyuansu made wa nakanaka... / (Yoshida) Iyaiya, taishita mono desu yo. Korekara iroiro o-tsukiai itadaku koto ni naru to omoimasu node, dōzo yoroshiku.* — **EN:** (Yoshida) I accept your card humbly. Excuse me, how do you read your name? / (Olga) It's read Takeshi. As for subtle Japanese nuances, I still have trouble... / (Yoshida) No, no, you're doing wonderfully! We'll be working together closely from now on.
+- **A ＆ B (Short Kaiwa 5・辞去)**: すっかり長居をいたしまして申し訳ございません。本日はお忙しいところお時間をとっていただいてありがとうございました。今後も今まで同様、よろしくお願いいたします。本日はこれで失礼させていただきます。
+  - ひらがな: すっかりながいをいたしましてもうしわけございません。ほんじつはおいそがしいところおじかんをとっていただいてありがとうございました。こんごもいままでどうよう、よろしくお願いいたします。ほんじつはこれでしつれいさせていただきます。
+  - Romaji: *Sukkari nagai o itashimashite mōshiwake gozaimasen. Honjitsu wa o-isogashii tokoro o-jikan o totte itadaite arigatō gozaimashita. Kongo mo ima made dōyō, yoroshiku onegai itashimasu. Honjitsu wa kore de shitsurei sasete itadakimasu.* — **EN:** Sorry for staying so long. Thank you very much for taking time out of your busy schedule today. I look forward to continuing our relationship just as before. I'll take my leave now.
+  - 🎯 **Formula:** `〜様にお取り次ぎいただきたいんですが ＋ ちょうだいいたします ＋ 今後も今まで同様よろしくお願いいたします = Reception transfer + accept card + closing continuity`
+  - 💡 **Tip:** Pay special attention to honorific vs humble on the Keigo slide: reception tells YOU 'お付けになって / 11階へいらっしゃってください / お押しいただきますと' while saying of their own staff '吉田が参ります'.
+  - ⚠️ **Avoid:** Never say 'お名前は何ですか' for kanji business cards—always ask '失礼ですが、お名前は何とお読みするんですか'.
+
+#### Unique Vocabulary Introduced (語彙)
+| Japanese | JLPT | Hiragana | Romaji | English |
+|---|---|---|---|---|
+| お読みする | `N3` | およみする | *o-yomi suru* | to read (humble: 何とお読みするんですか) |
+| お取り次ぎ | `N2` | おとりつぎ | *o-toritsugi* | putting someone through / connecting at reception |
+| 長居 | `N2` | ながい | *nagai* | staying a long time (すっかり長居をいたしまして) |
+| 同様 | `N3` | どうよう | *dōyō* | same as / just like before (今まで同様) |
+| 足を組む | `N3` | あしをくむ | *ashi o kumu* | to cross one's legs |
+| おじぎ | `N4` | おじぎ | *ojigi* | bow / bowing |
+| 向かない | `N3` | むかない | *mukanai* | not suited for (~には向かないと思うけど) |
+| 御社名 | `N2` | おんしゃめい | *onshamei* | your company's name (polite reception form) |
+| 面会 | `N2` | めんかい | *menkai* | meeting in person / interview / client visit |
+| 精いっぱい | `N3` | せいいっぱい | *seiippai* | with all one's effort / do one's best |
+| ニュアンス | `N3` | にゅあんす | *nyuansu* | nuance / subtle shade of meaning |
+| 大したもの | `N3` | たいしたもの | *taishita mono* | impressive / quite remarkable |
+| お付き合い | `N3` | おつきあい | *o-tsukiai* | business relationship / working together |
+| 総務部 | `N2` | そうむぶ | *sōmubu* | General Affairs Department |
+| 営業部 | `N3` | えいぎょうぶ | *eigyōbu* | Sales Department |
+| ご回答 | `N2` | ごかいとう | *go-kaitō* | reply / response (polite) |
+| 真ん中 | `N4` | まんなか | *mannaka* | center / middle (真ん中に持って来る) |
+| 見やすい | `N4` | みやすい | *miyasui* | easy to read / easy to see |
+
+#### Practice Drills
+- **Pointing Something Out Softly (A: Senior -> B: Junior)**: `〜ほうがいいですよ ／ 〜んじゃないかな ／ 〜と思うけど ➔ わかりました。今後気をつけます ／ ご忠告ありがとうございました ／ お気づきの点がありましたらおっしゃってください` (〜ほうがいいですよ ／ 〜んじゃないかな ／ 〜とおもうけど ➔ わかりました。こんごきをつけます ／ ごちゅうこくありがとうございました) — *Soft correction triggers paired with gracious acceptance and requesting ongoing feedback.*
+- **Keigo Quick Matrix (Sonkeigo vs Kenjōgo)**: `尊敬語: お〜になる・〜れる/られる (お出かけになる・読まれる) ｜ 謙譲語: お〜する・お〜いたす・〜(さ)せていただく (お持ちいたします・ご紹介いたします)` (そんけいご：お〜になる・〜れる/られる ｜ けんじょうご：お〜する・お〜いたす・〜(さ)せていただく) — *Distinguish honorific forms for the client's actions vs humble forms for your own actions.*
+- **Short Kaiwa 3–5 Rapid Sequence (Reception -> Card -> Leaving)**: `SK3: 吉田様にお取り次ぎいただきたいんですが ｜ SK4: お名前は何とお読みするんですか (武/たけし) ｜ SK5: 今後も今まで同様、よろしくお願いいたします` (SK3: よしださまにおとりつぎいただきたいんですが ｜ SK4: おなまえはなんとおよみするんですか ｜ SK5: こんごもいままでどうよう、よろしくお願いいたします) — *Master the 3-step client office visit sequence from lobby reception to final goodbye.*
+- **問題5 Phone Number & Email Backup**: `では、鈴木から電話させましょうか ／ 4321の9867ですね ／ もし席にいない場合は、ご回答をメールでお知らせいただきたいのですが` (では、すずきからでんわさせましょうか ／ 4321の9867ですね ／ もしせきにいないばあいは、ごかいとうをめーるでおしらせいただきたいのですが) — *Causative callback offer, number confirmation, and asynchronous email fallback.*
+
+#### Memory Map & Quick Anchors
+- **Trigger:** Handling Problem 5 callback/email phone calls, receiving senior feedback gracefully (aizuchi/bowing/docs), distinguishing Sonkeigo vs Kenjōgo, and visiting a client company from reception to leaving
+- **Mnemonic Flow:** 問題5 (電話させましょうか＋メール回答) ➔ 注意・あいづち (〜んじゃないかな＋今後気をつけます＋郷に入っては郷に従え) ➔ 敬語 (お〜になる vs お〜いたす) ➔ 訪問 (お取り次ぎ ➔ 来館者証/437 ➔ 読み方確認 ➔ モロゾバ紹介 ➔ 長居お詫び・今まで同様)
+- **Trap to Avoid:** Don't mix up Sonkeigo and Kenjōgo at reception ('吉田が参ります' for your side vs '11階へいらっしゃってください' for visitors), and always read phone numbers digit-by-digit back to the caller.
+
+#### Class Slides
+- [問題5 (1/3)：ヤマト商事 松田 ＆ 水島物産 高橋様](./images/screenshots/Screenshot_2026-12-09_at_18.50.22.png) — 問題5 (1/3) · はい、ヤマト商事営業部でございます · 水島物産の高橋と申します · 鈴木様はいらっしゃいますでしょうか · 鈴木はただいま外出しておりまして · 明日の打ち合わせの時間を、午後に変えてもらいたいと思ったんですが…… (All-in-One p.32 · 別冊 p.3)
+- [問題5 (2/3)：折り返し電話番号確認 ＆ 不在時メール依頼](./images/screenshots/Screenshot_2026-12-09_at_18.54.16.png) — 問題5 (2/3) · では、鈴木から電話させましょうか · 電話番号をお聞きしてよろしいですか · 4321の9867ですね。かしこまりました · もし私が席にいない場合は、ご回答をメールでお知らせいただきたいのですが
+- [What we will review（本日の4つの復習テーマ）](./images/screenshots/Screenshot_2026-12-09_at_19.06.33.png) — What we will review · 01 Take advice well (わかりました。今後気をつけます) · 02 Point something out softly (〜んじゃないかな。〜と思うけど) · 03 Ask for someone at reception (〜様にお取り次ぎいただきたいんですが) · 04 Thank them when you leave (本日はお忙しいところお時間をとっていただいてありがとうございました)
+- [Pointing something out, and answering（注意をする ➔ あやまる ➔ 頼む）](./images/screenshots/Screenshot_2026-12-09_at_19.09.47.png) — Pointing something out, and answering · 〜ほうがいいですよ（お客様と話す時、足を組まないほうがいいですよ） · 〜んじゃないかな／〜んじゃないかと思うんですが（髪の毛が長すぎるんじゃないかな） · 〜と思うけど（営業には向かないと思うけど） · 申し訳ございません。今後／これから 気をつけます · 何かお気づきの点がありましたら、おっしゃってください
+- [Short Kaiwa 1：注意をする・あやまる（おじぎの深さ）](./images/screenshots/Screenshot_2026-12-09_at_19.11.42.png) — Short Kaiwa 1：注意をする・あやまる · A: ダニーさん、ちょっといいですか · B: はい、何でしょうか · A: おじぎをする時、もう少し深くしたほうがいいですよ · B: わかりました。今後気をつけます
+- [会話1 注意を受ける ―あいづち― (1/2)（課長・ダニー）](./images/screenshots/Screenshot_2026-12-09_at_19.13.10.png) — 会話1 注意を受ける ―あいづち― (1/2) · 課長: ダニーさん、お客様と話す時なんだけど… 相手の方が話していらっしゃる時、ちょっとうなずいたり、「はい」とか「ああ、そうなんですか」とか、あいづちを打ったほうがいいですよ · ダニー: あいづち？ どうしてですか
+- [会話1 注意を受ける ―あいづち― (2/2)（郷に入っては郷に従え）](./images/screenshots/Screenshot_2026-12-09_at_19.14.13.png) — 会話1 注意を受ける ―あいづち― (2/2) · 課長: そのほうが、相手の方が話しやすいんですよ · ダニー: そうですか。わたしの国とは違うんですね · 課長: でも、「郷に入っては郷に従え」と言うでしょ · ダニー: これから気をつけます。ご忠告ありがとうございました
+- [会話2 アドバイスを受ける ―書類作成―（部長・チン）](./images/screenshots/Screenshot_2026-12-09_at_19.15.05.png) — 会話2 アドバイスを受ける ―書類作成― · 部長: チンさん、ちょっと。さっき作ってくれた資料なんだけど、この表、ちょっと小さいんじゃないかな。もう少し大きくして真ん中に持って来れば見やすくなると思うけど · チン: わかりました。もう一度やってみます。またお気づきの点があったら、言ってください
+- [Role-play：your senior points something out（先輩 A ＆ 後輩 B）](./images/screenshots/Screenshot_2026-12-09_at_19.16.06.png) — Role-play: your senior points something out · 01 A: 先輩 (X社訪問直前、Bさんに直したほうがいい点を注意) · 02 B: 後輩 (あやまる・理由を聞く) · 03 A uses: 〜ほうがいいですよ / 〜んじゃないかな / 〜と思うけど · 04 B uses: わかりました。今後気をつけます / どうしてですか / またお気づきの点がありましたら、おっしゃってください
+- [Keigo forms（相手がする ➔ 尊敬語 ／ 自分がする ➔ 謙譲語）](./images/screenshots/Screenshot_2026-12-09_at_19.26.55.png) — Keigo forms · お〜になる／ご〜になる（お出かけになります／ご見学になります） · 〜れる／〜られる（読まれます／出られます） · お〜する／ご〜する（お持ちします／ご紹介します） · お〜いたす／ご〜いたす（お持ちいたします／ご紹介いたします） · 〜(さ)せていただきます（失礼させていただきます）
+- [Business cards and leaving（名刺 ➔ 辞去）](./images/screenshots/Screenshot_2026-12-09_at_19.30.17.png) — Business cards and leaving · ちょうだいいたします · 失礼ですが、お名前は何とお読みするんですか · 本日はお忙しいところお時間をとっていただいてありがとうございました · すっかり長居をいたしまして申し訳ございません · 本日はこれで失礼させていただきます。／今後も今まで同様、よろしくお願いいたします
+- [At reception（受付で取り次ぎを頼む · All-in-One p.86）](./images/screenshots/Screenshot_2026-12-09_at_19.31.27.png) — At reception · 私、[社名]の[名前]と申しますが、[部署]の[名前]様にお取り次ぎいただきたいんですが · 私、ABC商事の山田と申しますが、営業部の部長の田中様をお願いいたします (All-in-One p.86) · 11時にお約束をいただいております
+- [Short Kaiwa 3：取り次ぎを頼む（総務部・吉田様）](./images/screenshots/Screenshot_2026-12-09_at_19.33.54.png) — Short Kaiwa 3：取り次ぎを頼む · A: いらっしゃいませ · B: 私、ABCカンパニーの中野と申しますが、総務部の吉田様にお取り次ぎいただきたいんですが · A: かしこまりました
+- [Short Kaiwa 4：名前の読み方を聞く（武・たけし）](./images/screenshots/Screenshot_2026-12-09_at_19.34.06.png) — Short Kaiwa 4：名前の読み方を聞く · A: ABCカンパニーの中野と申します · B: ちょうだいいたします。中野様、失礼ですが、お名前は何とお読みするんですか · A: 武（たけし）と読むんです · B: ああ、武さんですか
+- [Short Kaiwa 5：辞去する（今後も今まで同様）](./images/screenshots/Screenshot_2026-12-09_at_19.34.18.png) — Short Kaiwa 5：辞去する · A: 本日はお忙しいところお時間をとっていただいてありがとうございました。今後も今まで同様、よろしくお願いいたします · B: こちらこそ、よろしくお願いいたします
+- [会話1 受付で取り次ぎを頼む (2/2)（来館者証・インターホン437）](./images/screenshots/Screenshot_2026-12-09_at_19.34.29.png) — 会話1 受付で取り次ぎを頼む (2/2) · 受付: 御社名とお名前をいただけますでしょうか。来館者証をお付けになって11階へいらっしゃってください。エレベーターホール右手のインターホンで437とお押しいただきますと、吉田が参ります · 中野: 437ですね。わかりました
+- [Role-play：reception, then the new person in charge（受付＆新担当引継ぎ）](./images/screenshots/Screenshot_2026-12-09_at_19.34.45.png) — Role-play: reception, then the new person in charge · 01 Round 1・A (X社社員: 受付であいさつ) · 02 Round 1・B (Y社社員: 来館者証を渡して案内) · 03 Round 2・A (X社新担当: 名刺を渡してあいさつ) · 04 Round 2・B (Y社社員: 新担当Aさんを迎える)
+- [会話2 応接室で面会する (1/3)（新担当モロゾバ紹介・名刺交換）](./images/screenshots/Screenshot_2026-12-09_at_19.35.45.png) — 会話2 応接室で面会する (1/3) · 中野: 今月より御社を担当させていただくことになりましたモロゾバをご紹介させていただきます · オリガ: はじめまして。モロゾバと申します。精いっぱいがんばります · 吉田: ちょうだいいたします。総務部の吉田と申します。お国はどちらですか · オリガ: ロシアです · 吉田: 日本語、お上手ですね
+- [会話2 応接室で面会する (2/3)（謙遜・お付き合い継続挨拶）](./images/screenshots/Screenshot_2026-12-09_at_19.36.03.png) — 会話2 応接室で面会する (2/3) · 中野: 仕事の上でも、全く問題ありません · オリガ: いえ、日本語の細かいニュアンスまでは、なかなか… · 吉田: いやいや、大したものですよ。これからいろいろおつきあいいただくことになると思いますので、どうぞよろしく · オリガ: こちらこそ、よろしくお願いいたします

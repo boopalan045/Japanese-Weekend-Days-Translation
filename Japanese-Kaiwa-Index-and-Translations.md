@@ -1,5 +1,5 @@
 # 日本語ビジネス会話・学習マスターインデックスと翻訳・教材集
-## Japanese Business Conversation: 31-Day Executive Mastery (Kanji & Hiragana Active Recall with JLPT N5-N1 Vocab)
+## Japanese Business Conversation: 32-Day Executive Mastery (Kanji & Hiragana Active Recall with JLPT N5-N1 Vocab)
 
 > 💡 **アクティブリコール学習モード (Active Recall Mode):**
 > 画面上には「漢字」「ひらがな」「JLPT級 (N5〜N1)」を表示しています。ローマ字および英語訳はクリックしてアコーディオン（`<details>`）を開くと確認できます。
